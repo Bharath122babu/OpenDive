@@ -4,6 +4,10 @@ OpenDive is a floating desktop assistant. Tap **Talk**, say “open calculator�
 
 The desktop app runs in Python and starts with local commands. You can enable a compatible local or hosted model when needed. The repository also includes a separate Rust core.
 
+## Voice and guidance
+
+Open **Type → Options** to configure voice, opt into short-term conversation memory or run a reviewed pointer and scrolling sequence. Use **Highlight** to mark a target before acting. [Local models and Windows controls](docs/LOCAL-VOICE.md)
+
 ## What OpenDive does
 
 - **Local interaction** includes launching a supported app, pointing, clicking, scrolling, pressing keys and typing short text. Windows supports Unicode typing.

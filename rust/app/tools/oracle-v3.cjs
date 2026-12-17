@@ -12,7 +12,7 @@ function layout(q){
   const callbacks={};const label={offsetWidth:q.size?.width,offsetHeight:q.size?.height,style:{},getBoundingClientRect:()=>q.bounds};let below=false;
   const el={style:{},append:()=>{},replaceChildren:()=>{},classList:{toggle:(_,value)=>below=value}};
   let created=0;const document={body:{append:()=>{},replaceChildren:()=>{}},createElement:()=>created++===0?el:label};
-  vm.runInNewContext(fs.readFileSync(path.join(source,'app/overlay.js'),'utf8'),{sky:{on:(event,fn)=>callbacks[event]=fn},document,innerWidth:q.viewport.width,innerHeight:q.viewport.height});
+  vm.runInNewContext(['label.js','overlay.js'].map(name=>fs.readFileSync(path.join(source,'app',name),'utf8')).join('\n'),{sky:{on:(event,fn)=>callbacks[event]=fn},document,innerWidth:q.viewport.width,innerHeight:q.viewport.height});
   callbacks.mark(q.op==='label_layout'?{action:'label',...q.step,text:'sample'}:{action:'box',x:0,y:0,w:20,h:20,text:'sample'});
   return {...(q.op==='label_layout'?{below}:{}),left:parseFloat(label.style.left),top:parseFloat(label.style.top)};
 }

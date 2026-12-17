@@ -81,6 +81,16 @@ class WindowsDesktop:
             for y in (0, image.height - edge):
                 image.paste((32,32,32), (x, y, x + edge, y + edge))
 
+    def last_input(self):
+        # Windows supplies a timestamp only. No keystrokes or cursor history are recorded.
+        class LastInput(ctypes.Structure):
+            _fields_ = [('size', wintypes.UINT), ('tick', wintypes.DWORD)]
+        value=LastInput()
+        value.size=ctypes.sizeof(value)
+        if not self.user32.GetLastInputInfo(ctypes.byref(value)):
+            raise DiveError('Could not check for manual input')
+        return value.tick
+
     def require_foreground_at(self, x, y):
         hwnd = self.user32.WindowFromPoint(wintypes.POINT(x, y))
         if not hwnd or self.user32.GetAncestor(hwnd, 2) != self.foreground():

@@ -404,106 +404,106 @@
 {"query":{"op":"translate","locale":"en","text":[],"values":{"provider":"Test","name":["a",null,5],"language":"Hindi","error":"Oops"}},"expected":{"ok":[]}}
 {"query":{"op":"translate","locale":"ko","text":{},"values":{"provider":"Test","name":["a",null,5],"language":"Hindi","error":"Oops"}},"expected":{"ok":{}}}
 {"query":{"op":"translate","locale":"en","text":{},"values":{"provider":"Test","name":["a",null,5],"language":"Hindi","error":"Oops"}},"expected":{"ok":{}}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":0},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":30},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":500},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":999},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
-{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":1000},"size":{"width":250,"height":90}},"expected":{"error":"placeLabel is not defined"}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":8,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":8,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":0,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":7.68,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":7.68,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":7.68,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":7.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":7.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-125,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-125,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":500,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-257.68,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-257.68,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-257.68,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-257.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":999,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-257.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-258,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-258,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":180},"step":{"x":1000,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":8,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":8,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":0,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":7.68,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":7.68,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":7.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":7.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":7.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-125,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-125,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":500,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-257.68,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-257.68,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-257.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-257.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":999,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-257.68,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-258,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-258,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":320,"height":1080},"step":{"x":1000,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":8,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":8,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":0,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":6.08,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":6.08,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":6.08,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":6.08,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":6.08,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-125,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-125,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":500,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-256.0799999999999,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-256.0799999999999,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-256.0799999999999,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-256.0799999999999,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":999,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-256.0799999999999,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-258,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-258,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-82}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":180},"step":{"x":1000,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":8,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":8,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":0,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":8,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":6.08,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":6.08,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":6.08,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":6.08,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":6.08,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-125,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-125,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":500,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-125,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-256.0799999999999,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-256.0799999999999,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-256.0799999999999,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-256.0799999999999,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":999,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-256.0799999999999,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":0},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-258,"top":32}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":30},"size":{"width":250,"height":90}},"expected":{"ok":{"below":true,"left":-258,"top":32.00000000000001}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":500},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":999},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
+{"query":{"op":"label_layout","viewport":{"width":1920,"height":1080},"step":{"x":1000,"y":1000},"size":{"width":250,"height":90}},"expected":{"ok":{"below":false,"left":-258,"top":-122}}}
 {"query":{"op":"mark_label_layout","viewport":{"width":320,"height":180},"bounds":{"top":-40,"right":10,"bottom":20}},"expected":{"ok":{"left":0,"top":48}}}
 {"query":{"op":"mark_label_layout","viewport":{"width":320,"height":180},"bounds":{"top":-40,"right":312,"bottom":20}},"expected":{"ok":{"left":0,"top":48}}}
 {"query":{"op":"mark_label_layout","viewport":{"width":320,"height":180},"bounds":{"top":-40,"right":330,"bottom":20}},"expected":{"ok":{"left":-18,"top":48}}}

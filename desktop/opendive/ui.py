@@ -6,6 +6,9 @@ from PIL import Image, ImageTk, ImageDraw
 from .core import Engine, DiveError, local
 from .voice import record, transcribe
 from .ocr import query
+from . import session, settings
+from .local_voice import LocalVoice
+from .guide import highlight
 
 
 
@@ -28,6 +31,18 @@ class App:
     def __init__(self, root, backend, provider=None, whisper=None, *, live=None, voice_engine=None):
         self.root=root; self.backend=backend; self.provider=provider; self.whisper=whisper
         self.voice_engine = voice_engine or speech
+        self.http_voice=whisper
+        self.dialogue=session.Dialogue()
+        self.history=tk.BooleanVar()
+        self.continuous=tk.BooleanVar()
+        self.automatic=tk.BooleanVar()
+        self.conversing=False
+        self.context_request=None
+        self.queue_steps=[]
+        self.progress=None
+        self.marker=None
+        self.resume_job=None
+        self.fragment=''
         self.live = live
         self.live_staged = None
         self.live_button = None
@@ -120,15 +135,18 @@ class App:
                            bg=bg,fg=ink,selectcolor='#273347',activebackground=bg,activeforeground=mint,
                            font=font).pack(fill='x')
         if sys.platform=='win32': check('Speak replies after Talk',self.read_aloud)
-        if self.provider:
-            check('Use model for other requests',self.api,self.update_route)
-            check('Review a screenshot before sharing',self.screen)
-            check('Interpret file workflows from text',self.workflow_cloud)
-            label(self.model_options,self.usage)
+        check('Use model for other requests',self.api,self.update_route)
+        check('Review a screenshot before sharing',self.screen)
+        check('Interpret file workflows from text',self.workflow_cloud)
+        check('Remember four text turns',self.history,self.memory_changed)
+        check('Conversation · use headphones',self.continuous,self.end_conversation)
+        check('Run reviewed scroll / point sequence',self.automatic)
+        more=tk.Frame(self.model_options,bg=bg)
+        more.pack(fill='x')
+        button(more,'Voice & models',lambda:settings.setup(self),mint).pack(side='left')
+        button(more,'Forget',self.forget).pack(side='right')
+        label(self.model_options,self.usage)
         if self.live: check('Include reviewed window in Live',self.live_window,self.live_scope_changed)
-        if not self.provider:
-            self.model_hint=tk.StringVar(value='For general questions, start with --config and enable your model here.')
-            label(self.model_options,self.model_hint)
         self.keys=tk.StringVar(value='Stop anywhere · Ctrl+Alt+Esc' if self.stop_hotkey and self.stop_hotkey.registered else 'Stop · Esc')
         label(self.model_options,self.keys)
         self.details=tk.Frame(panel,bg=bg)
@@ -137,6 +155,8 @@ class App:
         self.detail.pack(fill='x',pady=8)
         self.actions=tk.Frame(self.details,bg=bg)
         self.actions.pack(fill='x')
+        self.guide_btn=button(self.actions,'Highlight',self.mark,mint)
+        self.resume_btn=button(self.actions,'Next step',self.resume,mint)
         self.approve_btn=button(self.actions,'Approve',self.approve,bg,mint)
         self.share_btn=button(self.actions,'Send reviewed screen',self.send_screen,bg,mint)
         self.output_button=button(self.actions,'Open folder',self.open_workflow_output,mint)
@@ -147,6 +167,7 @@ class App:
         self.preview=tk.Label(stage,bg=bg,fg=ink)
         self.preview.pack(fill='both',expand=True)
         stage.bind('<Configure>',self.resize_preview)
+        self.update_route()
         self.update_status()
         self.status.trace_add('write',self.update_status)
         self.busy(False)
@@ -200,6 +221,52 @@ class App:
         self.speaker=threading.Thread(target=play,daemon=True)
         self.speaker.start()
 
+    def memory_changed(self):
+        if not self.history.get(): self.dialogue.clear()
+
+    def forget(self):
+        self.dialogue.clear()
+        self.context_request=None
+        self.status.set('Conversation memory cleared.')
+
+    def end_conversation(self):
+        self.conversing=False
+        self.fragment=''
+        if self.resume_job:
+            self.root.after_cancel(self.resume_job)
+            self.resume_job=None
+
+    def dismiss_marker(self):
+        if self.marker and self.marker.winfo_exists():
+            self.marker.destroy()
+        self.marker=None
+
+    def mark(self):
+        p=self.proposal
+        if self.active() or not p or not p.frame: return
+        self.dismiss_marker()
+        self.busy(True)
+        self.status.set('Switch to the reviewed window for a temporary highlight.')
+        def verify():
+            if self.backend.target()!=p.target: raise DiveError('Return to the reviewed window.')
+            current=self.backend.capture(encode=False)
+            if self.backend.target()!=p.target or not session.same_window(p.frame,current) or current.digest!=p.frame.digest:
+                raise DiveError('Screen changed. Prepare again.')
+            return p
+        self.hide_then(verify,'mark',p.target)
+
+    def resume(self):
+        if self.active() or not self.queue_steps: return
+        self.prepare_text(' then '.join(self.queue_steps))
+
+    def continue_voice(self):
+        self.resume_job=None
+        if not self.conversing or self.active() or self.closed: return
+        if not isinstance(self.voice_engine,LocalVoice) and self.speaker and self.speaker.is_alive():
+            self.resume_job=self.root.after(100,self.continue_voice)
+        else:
+            self.voice(followup=True)
+
     def prepare_shortcut(self, event):
         self.prepare()
         return 'break'
@@ -213,7 +280,7 @@ class App:
 
     def update_route(self):
         if not self.provider or not self.api.get():
-            self.route.set('Local commands')
+            self.route.set('Local commands · '+('Whisper + Kokoro' if isinstance(self.voice_engine,LocalVoice) else ('Whisper HTTP' if self.whisper else 'Windows speech' if sys.platform=='win32' else 'Keyboard')))
         else:
             self.route.set(f'Model enabled · {self.provider.cfg.model}')
 
@@ -239,6 +306,12 @@ class App:
     def busy(self, flag):
         state = 'disabled' if flag else 'normal'
         self.plan_btn.config(state=state)
+        self.guide_btn.pack_forget()
+        self.resume_btn.pack_forget()
+        if not flag and self.proposal and self.proposal.frame and self.proposal.action and self.proposal.action.kind in ('click','point') and sys.platform=='win32':
+            self.guide_btn.pack(side='left')
+        if not flag and self.progress and self.queue_steps:
+            self.resume_btn.pack(side='left')
         self.voice_btn.config(state='normal' if not flag and (self.whisper or sys.platform=='win32') else 'disabled')
         if not flag and self.proposal and self.proposal.action:
             self.approve_btn.pack(side='right')
@@ -265,6 +338,7 @@ class App:
             self.live_button.config(state=state,
                                     text='Talk live' if self.live_staged else 'Live')
     def clear(self):
+        self.dismiss_marker()
         self.proposal = None
         self.staged = None
         self.preview_data = None
@@ -410,6 +484,10 @@ class App:
         self.preview.configure(image=self.preview.image, text='')
     def prepare(self, *, spoken=False):
         if self.active(): return
+        if not spoken: self.end_conversation()
+        self.progress=None
+        self.queue_steps=[]
+        self.context_request=None
         self.silence.set()
         self.from_voice = spoken
         self.engine.cancel(); self.seq+=1; self.clear()
@@ -417,19 +495,42 @@ class App:
         seq=self.seq
         text=self.text.get('1.0','end-1c').strip(); cloud=self.api.get(); screen=self.screen.get()
         if not text: self.status.set('Enter a request.'); return
-        try: command=local(text); label=query(text)
+        if text.casefold().startswith('plan ') and cloud and self.provider:
+            self.end_conversation()
+            if not messagebox.askyesno('Draft navigation steps?',
+                    f'Send this text only to {self.provider.cfg.url()} for a draft? You can edit before preparing.',
+                    parent=self.root): return
+            if seq!=self.seq or self.keyboard_stop.is_set(): return
+            self.busy(True)
+            self.status.set('Drafting steps…')
+            self.launch(lambda:session.outline(self.provider,text[5:]),'outline')
+            return
+        try:
+            self.queue_steps=session.steps(text)
+            text=self.queue_steps[0]
+            command=local(text)
+            label=query(text)
         except DiveError as e: self.status.set(str(e)); return
         is_local=bool(command or label)
         workflow_cloud = not is_local and self.workflow_cloud.get()
         if not is_local and (not cloud or not self.provider):
-            self.status.set('No local match. Try “open calculator” or enable a configured model in Options.')
+            self.end_conversation()
+            self.status.set('No local match. Try “open calculator” or choose a profile under Options → Voice & models.')
             self.busy(False)
             return
         needs_frame=bool(label or (command and command.needs_frame) or (not is_local and screen and not workflow_cloud))
         if needs_frame and not is_local and not self.provider.cfg.vision:
             self.status.set('Selected provider is text-only. Disable screen sharing.'); return
-        if not is_local and not needs_frame and not messagebox.askyesno(
-            'Send request?', f'Send your request to {self.provider.cfg.url()}? This request sends text only.',
+        context=''
+        if not is_local and not needs_frame and not workflow_cloud and self.history.get():
+            context=self.dialogue.context()
+            self.context_request=text
+        local_chat=(self.conversing and self.provider and
+                    self.provider.cfg.url()=='http://127.0.0.1:18765/v1/chat/completions' and
+                    not needs_frame and not workflow_cloud)
+        sharing=' Includes recent conversation text.' if context else ''
+        if not is_local and not needs_frame and not local_chat and not messagebox.askyesno(
+            'Send request?', f'Send your request to {self.provider.cfg.url()}? This request sends text only.{sharing}',
             parent=self.root,
         ):
             return
@@ -444,7 +545,7 @@ class App:
                 frame = self.backend.capture() if needs_frame else None
             if frame and (not target or self.backend.target()!=target): raise DiveError('Window changed during capture')
             if needs_frame and not is_local: return (text,frame,target)
-            return self.engine.plan(text,frame=frame,target=target,cloud=cloud,workflow_cloud=workflow_cloud,
+            return self.engine.plan(text,frame=frame,target=target,cloud=cloud,workflow_cloud=workflow_cloud,context=context,
                                     cancelled=lambda:seq!=self.seq or self.keyboard_stop.is_set())
         if needs_frame: self.hide_then(task,'share' if not is_local else 'plan')
         else: self.launch(task,'plan')
@@ -466,6 +567,8 @@ class App:
     def approve(self):
         self.silence.set()
         if self.active() or not self.proposal or not self.proposal.action: return
+        self.dismiss_marker()
+        self.end_conversation()
         p=self.proposal
         token=self.seq
         if p.workflow is not None:
@@ -484,30 +587,58 @@ class App:
             if not messagebox.askyesno('Open application?', f'Open {p.action.app} locally?', parent=self.root): return
             if token != self.seq or self.keyboard_stop.is_set(): return
             self.clear(); self.busy(True); self.launch(lambda:self.engine.approve(p),'action'); return
+        commands=tuple(self.queue_steps)
+        auto=(len(commands)>1 and self.automatic.get() and
+              all((a:=local(cmd)) and a.kind in ('scroll','point') for cmd in commands))
+        review='Run these steps in order: '+ ' → '.join(commands) if auto else describe_action(p.action)
         if not messagebox.askyesno(
             'Approve desktop action?',
-            f'{describe_action(p.action)}\n\nSwitch to the reviewed window after confirming. OpenDive checks it again before acting.',
+            f'{review}\n\nSwitch to the reviewed window after confirming. OpenDive checks it again before acting.',
             parent=self.root,
         ): return
         if token != self.seq or self.keyboard_stop.is_set(): return
-        self.clear(); self.busy(True); self.hide_then(lambda:self.engine.approve(p),'action',p.target)
-    def voice(self):
+        self.clear()
+        self.busy(True)
+        if len(commands)>1:
+            self.hide_then(lambda:session.execute_steps(self.engine,p,commands,auto,
+                           lambda:token!=self.seq or self.keyboard_stop.is_set()),'sequence',p.target)
+        else:
+            self.hide_then(lambda:self.engine.approve(p),'action',p.target)
+    def voice(self,followup=False):
         if self.active(): return
-        self.silence.set()
+        if not followup:
+            initial=self.seq
+            self.end_conversation()
+            self.silence.set()
+            if self.continuous.get():
+                if not messagebox.askyesno('Start conversation?',
+                        'The microphone reopens after replies. With local Kokoro, speech can interrupt playback. '
+                        'Use headphones. When enabled, local Qwen receives text turns automatically. '
+                        'Stop ends the session.',parent=self.root): return
+                if self.closed or self.seq!=initial or self.keyboard_stop.is_set(): return
+                self.conversing=True
+        self.progress=None
+        self.queue_steps=[]
         self.engine.cancel(); self.seq+=1; self.clear(); self.busy(True)
         self.route.set('Local microphone')
         self.phase.set('Listening')
-        self.panel.pack_forget()
-        self.toggle.configure(text='Type')
+        if not followup:
+            self.panel.pack_forget()
+            self.toggle.configure(text='Type')
         token=self.seq
+        interrupt=self.silence.set if followup and isinstance(self.voice_engine,LocalVoice) else None
         def task():
-            if not self.whisper:
-                return self.voice_engine.listen(lambda:token!=self.seq or self.keyboard_stop.is_set())
-            audio=record(5,cancelled=lambda:token!=self.seq)
-            if token!=self.seq: raise DiveError('Cancelled')
+            cancelled=lambda:token!=self.seq or self.keyboard_stop.is_set()
+            if interrupt: return self.voice_engine.listen(cancelled,on_voice=interrupt)
+            if not self.whisper: return self.voice_engine.listen(cancelled)
+            audio=record(5,cancelled=cancelled)
+            if cancelled(): raise DiveError('Cancelled')
             return transcribe(audio,self.whisper)
         self.launch(task,'voice')
     def start_live(self):
+        self.end_conversation()
+        self.queue_steps=[]
+        self.progress=None
         self.silence.set()
         if self.active() or not self.live:
             return
@@ -577,6 +708,10 @@ class App:
         else:
             self.launch(talk, 'live_turn')
     def stop(self):
+        self.end_conversation()
+        self.queue_steps=[]
+        self.progress=None
+        self.context_request=None
         self.silence.set()
         self.seq+=1; self.engine.cancel(); self.clear()
         if self.timer is not None: self.root.after_cancel(self.timer); self.timer=None; self.root.deiconify()
@@ -618,7 +753,21 @@ class App:
                         self.status.set(result.message if result else 'Workflow stopped.')
                     if tag == 'live_turn': self.status.set('Gemini Live stopped.')
                     self.busy(False); continue
-                if error: self.status.set(error)
+                if error:
+                    self.end_conversation()
+                    self.status.set(error)
+                elif tag=='outline':
+                    self.text.delete('1.0','end')
+                    self.text.insert('1.0',result)
+                    self.status.set('Draft only. Review each step, edit and select Prepare.\n'+result)
+                elif tag=='mark':
+                    self.marker=highlight(self.root,result.frame,result.action)
+                    self.status.set('Target marked for 2.5 seconds. No input sent.')
+                elif tag=='sequence':
+                    self.progress=result
+                    self.queue_steps=self.queue_steps[result.completed:]
+                    suffix=' Next: '+self.queue_steps[0] if self.queue_steps else ''
+                    self.status.set(result.message+suffix)
                 elif tag=='share':
                     text,frame,target=result; self.show_frame(frame); self.staged=result
                     self.status.set('Review captured image (scaled preview). Click Send reviewed screen to transmit, or Stop to discard.')
@@ -626,6 +775,11 @@ class App:
                     self.proposal=result
                     detail = describe_action(result.action) if result.action and not result.workflow else ''
                     self.status.set(f'Awaiting approval. {detail}' if detail else result.message)
+                    if len(self.queue_steps)>1:
+                        self.status.set(self.status.get()+'\nSequence: '+' → '.join(self.queue_steps))
+                    if self.context_request and not result.action and not result.frame and self.history.get():
+                        self.dialogue.remember(self.context_request,result.message)
+                    self.context_request=None
                     if result.frame: self.show_frame(result.frame,result.action)
                 elif tag == 'live_review':
                     frame, _ = result
@@ -650,14 +804,36 @@ class App:
                     self.show_workflow(result)
                 elif tag=='action': self.status.set('Done. You can ask for another action.')
                 elif tag=='voice':
+                    if self.fragment:
+                        result=self.fragment+' '+result
+                        self.fragment=''
+                    mode,result=session.repair(result)
+                    if mode=='cancel':
+                        self.stop()
+                        continue
                     self.text.delete('1.0','end')
                     self.text.insert('1.0',result)
                     self.expand()
+                    if mode=='unfinished' and self.conversing and len(result)<500:
+                        self.fragment=result
+                        self.status.set('Listening for the rest of your request…')
+                        self.busy(False)
+                        self.resume_job=self.root.after(100,self.continue_voice)
+                        continue
+                    if mode!='ready':
+                        self.end_conversation()
+                        self.status.set('Paused. Check or finish the transcript before preparing.')
+                        self.busy(False)
+                        continue
                     self.prepare(spoken=True)
                     continue
                 self.busy(False)
                 if not error and self.from_voice and self.read_aloud.get() and tag in ('plan','action'):
                     self.read_reply()
+                if not error and self.conversing and tag=='plan' and not result.action and not result.frame:
+                    self.resume_job=self.root.after(180,self.continue_voice)
+                elif tag!='voice':
+                    self.end_conversation()
                 if error:
                     self.phase.set('Try again')
         except queue.Empty: pass

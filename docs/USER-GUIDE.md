@@ -10,7 +10,7 @@ Drag the waveform to move OpenDive. Tap **Talk** and speak once. Windows listens
 
 **Type** opens the editor. Press Enter or choose **Prepare**. **Read** speaks the current reply on Windows. Under **Options**, turn off **Speak replies after Talk** for silent responses. **Hide** collapses the panel and **×** closes OpenDive.
 
-Windows dictation and playback use System.Speech through Windows PowerShell. Local commands work without a key. General questions require a configured model. Talk prepares the transcript automatically, with a separate confirmation before sending text or sharing an image. Each tap starts one turn. Gemini Live is optional.
+Windows dictation and playback use System.Speech through Windows PowerShell. Local commands work without a key. General questions require a configured model. Talk prepares the transcript automatically, with a separate confirmation before sending text or sharing an image. By default, each tap starts one turn. [Conversation, corrections, memory, highlights and sequences](LOCAL-VOICE.md) are available under Options. Gemini Live is optional.
 
 ## Local interaction
 

@@ -47,3 +47,7 @@ python tools/evaluate_grounding.py --config config/gemini-flash-lite.example.jso
 ```
 
 The interactive smoke test sends mouse and keyboard input to its own Tk fixture. Run it without using the desktop during the test. The OCR lane needs `tesseract` and English language data. The Gemini lane needs `GEMINI_API_KEY` in the environment of the benchmark process and sends only generated fixtures.
+
+## Layout replay repair
+
+The baseline above describes the archived run. The JavaScript fixture generator loaded overlay.js without label.js. The repair loads both in renderer order. Only the 100 label cases containing the missing-function error were regenerated from the [original label renderer](https://github.com/saadkamal/opensky/blob/e3da243a09f201767f116b62b1c1880e1b5a03b5/app/label.js). Its SHA-256 matches the source inventory. The new Windows run passed 24 Rust tests and matched all 4,430 replay cases.

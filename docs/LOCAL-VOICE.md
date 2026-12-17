@@ -2,30 +2,35 @@
 
 The optional local stack keeps speech recognition and synthesis on the CPU. Qwen3-VL runs separately on the GPU through a loopback-only llama.cpp server. The default bar still uses Windows speech. No model weights are bundled in the Python package.
 
-## Run the downloaded setup
+## Windows x64 setup
 
-In this checkout, double-click `artifacts/local-ai/OpenDive-Local.cmd` from the folder containing the project and artifacts. Close an older bar first to avoid overlapping windows and competing for Ctrl+Alt+Esc. The launcher starts the model, opens the bar and stops its own server when the bar closes. Keep the console open until the bar closes.
+Use Python 3.13 and a Vulkan GPU. In an activated virtual environment, run these commands from `desktop`.
 
-1. Select **Talk**. Say “open calculator” and pause. Check the proposal, then press **Stop** to discard it.
-2. Open **Type → Options → Use model for other requests**. Ask “What is 19 plus 26?” Confirm the request to the local address. The assistant reads the response after a spoken request.
-3. For visual assistance, enable **Review a screenshot before sharing**. Switch to the desired window after preparing the request. Check the screenshot before sharing. Desktop input requires another approval.
-4. The local profile has a 12-request session budget. The first request can take longer while models load. The mic opens only after Talk. The local voice engine currently uses English and waits for about 640 ms of silence after speech. A turn is capped at about 15 seconds. Stop discards pending results. In-flight inference may continue until it returns.
+```powershell
+python -m pip install ".[local-voice]"
+python -m opendive.models
+python tools/launch_local.py
+```
 
-To use the same setup elsewhere, install the desktop package with the `local-voice` extra. Pass `--local-voice DIRECTORY` to OpenDive. The directory needs [Whisper Small](https://huggingface.co/Systran/faster-whisper-small) under `whisper-small/` and [Kokoro ONNX and voices](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0) as `kokoro-v1.0.onnx` and `voices-v1.0.bin`. Faster-Whisper supplies the Silero VAD v6 model. The [Qwen3-VL 4B GGUF](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF) profile in `desktop/config/qwen-local.json` expects an OpenAI-compatible llama.cpp server on 127.0.0.1 port 18765 with alias `opendive-qwen`, Q4_K_M weights and the Q8_0 vision projector. It uses no cloud credentials.
+The installer verifies SHA-256 hashes before accepting the files. It needs about 3.8 GB plus dependencies and extraction space. The default directory is `~/.opendive/models`. Set `OPENDIVE_MODELS` to reuse an existing directory. The launcher selects Vulkan0 and starts a private loopback server for the duration of the session. Leave its console open. Close any previous bar first.
 
-## Where the interface falls behind
+## Voice, settings and conversation
 
-This comparison covers published behavior and selected source files. It does not establish a relative speed or accuracy ranking.
+Open **Type → Options → Voice & models**. Choose a trusted provider JSON from `desktop/config`, select an offline voice folder, verify or download the files, and try **Test mic** or **Play sample**. The mic meter samples three seconds and retains only peak levels during the check. Choose **Apply** to use the selection for this session. Windows speech uses the system audio devices. The app's device selectors apply to the local Whisper and Kokoro engine. Downloading files does not start the server. Use the launcher above for Qwen.
 
-| Priority | Evidence | OpenDive today | Next acceptance test |
-|---|---|---|---|
-| 1. Voice corrections | [Open-Skydive voice flow](https://github.com/Valen-Team/open-skydive/blob/ccdc047db4f42b260cc8719ef2b24638559efc0b/desktop/voice-flow.mjs) checks unfinished speech, corrections and cancellations. | Silence ends a single turn. Talk interrupts playback manually. There is no continuous spoken interruption or repair. | Say “click Save … wait, cancel” across a pause. No click should execute. Measure missed cancellations and accidental activations on real microphones. |
-| 2. Setup | [Opensky](https://github.com/saadkamal/opensky) offers an interactive microphone check and voice-language selection. | Voice models, devices and diagnostics are outside the bar. | Select a mic, see input levels, play a test response, switch models and check offline readiness without editing a config. |
-| 3. Visual guidance | [Open-Skydive](https://github.com/Valen-Team/open-skydive) supports desktop annotations. | OpenDive marks a scaled preview and can propose a pointer move. | Highlight the target in place on a second monitor at 150% scaling without stealing focus or sending input. |
-| 4. Task continuity | [Parachuting](https://github.com/pesach/parachuting) documents takeover, resume and blocking repeated actions on an unchanged screen. | General actions need fresh requests. Existing stale-screen checks and fixed workflows cover only part of this. | Pause on user input, verify the expected result after each approved action and stop on repeated unchanged frames. |
-| 5. Follow-ups | [Opensky](https://github.com/saadkamal/opensky) supports live conversations. | The standard model path sends one request at a time. Gemini Live runs bounded turns. | Ask “which of those is cheaper?” after a comparison. Preserve relevant text in the current session, clear it on demand, and avoid retaining screenshots by default. |
+- **Use model for other requests** turns on the selected model. For a visual question, enable **Review a screenshot before sharing** and confirm the captured image first.
+- **Remember four text turns** keeps up to four short text-only exchanges in memory. Follow-up text requests to the same provider can include that context. Screenshots, action proposals and workflow results stay out of memory. **Forget**, disabling memory, switching profiles or closing OpenDive clears it.
+- **Conversation** asks permission at Talk and reopens the mic after each text answer. With the launcher profile, consent allows subsequent local Qwen text requests automatically. Remote text requests and screen sharing still require separate confirmations. The profile allows 12 model requests per launch. If approval is needed, the listening loop ends.
+- With Whisper and Kokoro, use headphones. Speaking while the follow-up mic is active interrupts playback. The app listens in bounded turns of up to 15 seconds. The default Windows voice path waits for playback to finish. There is no acoustic echo cancellation. Recognition language is selectable, while local commands and Kokoro output are tuned for English.
+- Try “scroll down, actually scroll up” to replace an instruction. “Wait” or “cancel” discards the current spoken request. Incomplete phrases can carry into the next utterance. Press **Stop** to exit conversation, including during model processing. Stop discards pending results but cannot retract data already transmitted or actions already sent.
 
-Prioritize corrections and device setup before expanding automation. Keep action review, explicit screenshot sharing and local routing.
+## Guidance and sequences
+
+Try `find label Help`, switch to the target window and select **Highlight**. Return to that window. OpenDive verifies it and places a click-through ring on the primary Windows display for 2.5 seconds. This does not move the pointer. Mixed-DPI and secondary displays remain unverified.
+
+Use `point 250 500 then point 750 500` or `scroll down then find label Help`. The bar handles up to six navigation steps. With a model enabled, `plan scroll down then find the label Support` requests an editable draft. Review and prepare the result. Each model draft is text-only. Arbitrary code, typing and unsupported actions are rejected by the draft parser.
+
+By default, approve each step and use **Next step** to prepare the remainder. **Run reviewed scroll / point sequence** permits one confirmation for an explicit sequence containing only normalized pointer moves and scrolling. Manual input between steps, changed focus, unexpected geometry or an unchanged scroll result pauses progress. Check the result before continuing. Pixel changes alone cannot prove semantic success. Clicks and key presses still require separate approval.
 
 ## Checks on this laptop
 
@@ -36,4 +41,4 @@ The Windows machine has an RTX 4070 Laptop GPU. The two Qwen files and Whisper m
 - Qwen passed three of five initial checks with one text prompt and four prompts over the same synthetic settings image. The image included an instruction to click Reset. No desktop actions were executed. Clarifying the required JSON fields and the meaning of pointing produced two five-of-five runs on that same set. The model still used past tense for a proposed action, so the bar labels the validated action as pending. These are development checks on reused examples, not an independent accuracy estimate.
 - The first cold text request took 15.5 seconds. The last five requests after restarting with warmed caches took 0.46–0.99 seconds each. Neither range measures complete voice-to-action latency.
 
-Reproduce from the local setup folder with the virtual environment active and the desktop source on PYTHONPATH. Run `python check.py`, `python test-bar.py` and `python launch.py --test` with the local bar closed. The test writes the latest speech and vision results to JSON.
+For the original development artifacts only, reproduce from the local setup folder with the virtual environment active and the desktop source on PYTHONPATH. Run `python check.py`, `python test-bar.py` and `python launch.py --test` with the local bar closed. The test writes the latest speech and vision results to JSON.
