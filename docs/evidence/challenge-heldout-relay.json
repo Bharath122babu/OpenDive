@@ -1,0 +1,66 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "fixture_seed": 94163,
+  "approval": "automated one-approval per plan",
+  "structured": false,
+  "baseline_local_default": [
+    {
+      "case": "polar-relay",
+      "error": "No local match; explicitly enable the configured API"
+    }
+  ],
+  "rows": [
+    {
+      "case": "polar-relay",
+      "strict_pass": false,
+      "kind": "mesh salvage",
+      "plan_seconds": 2.873,
+      "planned_parts": 12,
+      "error": "Blender could not build the assembly. ValueError: One or more referenced source meshes are missing.",
+      "calls": 1,
+      "seconds_through_grade": 3.456
+    }
+  ],
+  "first_pass_strict_successes": 0,
+  "attempts": [
+    [
+      {
+        "case": "polar-relay",
+        "strict_pass": false,
+        "kind": "mesh salvage",
+        "plan_seconds": 2.873,
+        "planned_parts": 12,
+        "error": "Blender could not build the assembly. ValueError: One or more referenced source meshes are missing.",
+        "calls": 1,
+        "seconds_through_grade": 3.456
+      },
+      {
+        "case": "polar-relay",
+        "strict_pass": false,
+        "kind": "mesh salvage",
+        "plan_seconds": 1.934,
+        "planned_parts": 14,
+        "error": "Blender could not build the assembly. ValueError: One or more referenced source meshes are missing.",
+        "calls": 1,
+        "seconds_through_grade": 2.503
+      }
+    ]
+  ],
+  "strict_successes": 0,
+  "completed_artifact_sets": 0,
+  "median_seconds_through_grade": 5.959,
+  "negative_wrong_export_rejected": null,
+  "usage": {
+    "calls": 2,
+    "image_bytes": 0,
+    "input_tokens": 3124,
+    "output_tokens": 1647,
+    "unknown_usage": 0,
+    "last_ms": 1922.4,
+    "request_bytes": 10013,
+    "reserved_output_tokens": 8192,
+    "reported_cost_credits": 0,
+    "cost_reports": 0
+  },
+  "estimated_paid_usd": 0.0032515
+}

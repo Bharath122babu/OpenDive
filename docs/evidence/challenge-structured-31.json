@@ -1,0 +1,455 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "structured": true,
+  "fixture_seed": 48371,
+  "approval": "automated one-approval per plan",
+  "rows": [
+    {
+      "case": "polar-relay",
+      "strict_pass": false,
+      "kind": "mesh salvage",
+      "plan_seconds": 4.635,
+      "planned_parts": 12,
+      "execution_seconds": 4.196,
+      "artifact": "polar-relay\\Assembly-6ol3rsir",
+      "checks": {
+        "mesh_reuse_chassis_and_dish": true,
+        "mesh_reuse_distinct_nacelles": true,
+        "assembled_layout": true,
+        "nacelles_symmetric_explosion_and_return": true,
+        "dish_lifts_and_returns": true,
+        "deck_struts_and_forward_sensor": true,
+        "four_amber_corner_markers": false,
+        "leftover_stock_excluded": true,
+        "brief_part_count_and_frame": true,
+        "two_framed_cameras": true,
+        "hero_contains_full_geometry": true,
+        "editable_meshes": true,
+        "glb_names_and_visible_extent": true,
+        "decoded_visible_distinct_renders": true,
+        "original_source_unchanged": true
+      },
+      "observations": {
+        "hero_x_range": [
+          0.145,
+          0.855
+        ],
+        "hero_y_range": [
+          0.32,
+          0.843
+        ]
+      },
+      "pass_checks": 14,
+      "total_checks": 15,
+      "calls": 1,
+      "seconds_through_grade": 9.609
+    },
+    {
+      "case": "cryogate",
+      "strict_pass": false,
+      "kind": "original asset",
+      "plan_seconds": 6.996,
+      "planned_parts": 22,
+      "execution_seconds": 6.124,
+      "artifact": "cryogate-repair\\Assembly-ls9ll2qp",
+      "checks": {
+        "main_ring_at_center_with_clear_hole": false,
+        "bilateral_support_and_platform": false,
+        "eight_even_cyan_beacons": true,
+        "inner_ring_animates_about_y": false,
+        "access_on_both_sides_and_ramp": false,
+        "warm_signal_accents": true,
+        "unobstructed_aperture": false,
+        "brief_part_count_and_frame": true,
+        "two_framed_cameras": true,
+        "hero_contains_full_geometry": true,
+        "editable_meshes": true,
+        "glb_names_and_visible_extent": true,
+        "decoded_visible_distinct_renders": true
+      },
+      "observations": {
+        "hero_x_range": [
+          0.167,
+          0.71
+        ],
+        "hero_y_range": [
+          0.078,
+          0.877
+        ],
+        "ramp_and_pedestal_names": [
+          "Ramp",
+          "AccessPedestalLeft",
+          "AccessPedestalRight"
+        ],
+        "inner_ring_y_rotation_at_1_37_73": [
+          null,
+          null,
+          null
+        ]
+      },
+      "pass_checks": 8,
+      "total_checks": 13,
+      "calls": 1,
+      "seconds_through_grade": 14.458
+    },
+    {
+      "case": "nereid-lab",
+      "strict_pass": true,
+      "kind": "original asset",
+      "plan_seconds": 5.54,
+      "planned_parts": 23,
+      "execution_seconds": 6.226,
+      "artifact": "nereid-lab-repair\\Assembly-af9i8tst",
+      "checks": {
+        "deck_dimensions_and_elevation": true,
+        "three_separated_science_modules": true,
+        "module_visual_distinction": true,
+        "four_amber_quadrant_lamps": true,
+        "corner_lamps_are_mounted": true,
+        "tubes_pylons_and_rear_mast": true,
+        "survey_pod_travels_and_returns": true,
+        "brief_part_count_and_frame": true,
+        "two_framed_cameras": true,
+        "hero_contains_full_geometry": true,
+        "editable_meshes": true,
+        "glb_names_and_visible_extent": true,
+        "decoded_visible_distinct_renders": true
+      },
+      "observations": {
+        "hero_x_range": [
+          0.205,
+          0.795
+        ],
+        "hero_y_range": [
+          0.265,
+          0.816
+        ],
+        "survey_pod_xyz_at_frames_1_48_96": [
+          [
+            0.0,
+            -4.0,
+            0.800000011920929
+          ],
+          [
+            3.0,
+            -4.0,
+            0.800000011920929
+          ],
+          [
+            0.0,
+            -4.0,
+            0.800000011920929
+          ]
+        ]
+      },
+      "pass_checks": 13,
+      "total_checks": 13,
+      "calls": 1,
+      "seconds_through_grade": 13.303
+    }
+  ],
+  "attempts": [
+    [
+      {
+        "case": "polar-relay",
+        "strict_pass": false,
+        "kind": "mesh salvage",
+        "plan_seconds": 4.635,
+        "planned_parts": 12,
+        "execution_seconds": 4.196,
+        "artifact": "polar-relay\\Assembly-6ol3rsir",
+        "checks": {
+          "mesh_reuse_chassis_and_dish": true,
+          "mesh_reuse_distinct_nacelles": true,
+          "assembled_layout": true,
+          "nacelles_symmetric_explosion_and_return": true,
+          "dish_lifts_and_returns": true,
+          "deck_struts_and_forward_sensor": true,
+          "four_amber_corner_markers": false,
+          "leftover_stock_excluded": true,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": true,
+          "hero_contains_full_geometry": true,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true,
+          "original_source_unchanged": true
+        },
+        "observations": {
+          "hero_x_range": [
+            0.145,
+            0.855
+          ],
+          "hero_y_range": [
+            0.32,
+            0.843
+          ]
+        },
+        "pass_checks": 14,
+        "total_checks": 15,
+        "calls": 1,
+        "seconds_through_grade": 9.609
+      },
+      {
+        "case": "polar-relay",
+        "strict_pass": false,
+        "kind": "mesh salvage",
+        "plan_seconds": 9.048,
+        "planned_parts": 20,
+        "execution_seconds": 3.878,
+        "artifact": "polar-relay-repair\\Assembly-1fuxr3_l",
+        "checks": {
+          "mesh_reuse_chassis_and_dish": true,
+          "mesh_reuse_distinct_nacelles": true,
+          "assembled_layout": true,
+          "nacelles_symmetric_explosion_and_return": true,
+          "dish_lifts_and_returns": true,
+          "deck_struts_and_forward_sensor": true,
+          "four_amber_corner_markers": false,
+          "leftover_stock_excluded": true,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": true,
+          "hero_contains_full_geometry": true,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true,
+          "original_source_unchanged": true
+        },
+        "observations": {
+          "hero_x_range": [
+            0.179,
+            0.821
+          ],
+          "hero_y_range": [
+            0.319,
+            0.75
+          ]
+        },
+        "pass_checks": 14,
+        "total_checks": 15,
+        "calls": 1,
+        "seconds_through_grade": 13.755
+      }
+    ],
+    [
+      {
+        "case": "cryogate",
+        "strict_pass": false,
+        "kind": "original asset",
+        "plan_seconds": 5.93,
+        "planned_parts": 20,
+        "execution_seconds": 3.959,
+        "artifact": "cryogate\\Assembly-fxt76v78",
+        "checks": {
+          "main_ring_at_center_with_clear_hole": false,
+          "bilateral_support_and_platform": false,
+          "eight_even_cyan_beacons": true,
+          "inner_ring_animates_about_y": false,
+          "access_on_both_sides_and_ramp": false,
+          "warm_signal_accents": false,
+          "unobstructed_aperture": false,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": true,
+          "hero_contains_full_geometry": false,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true
+        },
+        "observations": {
+          "hero_x_range": [
+            0.006,
+            0.812
+          ],
+          "hero_y_range": [
+            0.081,
+            0.991
+          ],
+          "ramp_and_pedestal_names": [
+            "Ramp",
+            "AccessPedestalLeft",
+            "AccessPedestalRight"
+          ],
+          "inner_ring_y_rotation_at_1_37_73": [
+            null,
+            null,
+            null
+          ]
+        },
+        "pass_checks": 6,
+        "total_checks": 13,
+        "calls": 1,
+        "seconds_through_grade": 10.716
+      },
+      {
+        "case": "cryogate",
+        "strict_pass": false,
+        "kind": "original asset",
+        "plan_seconds": 6.996,
+        "planned_parts": 22,
+        "execution_seconds": 6.124,
+        "artifact": "cryogate-repair\\Assembly-ls9ll2qp",
+        "checks": {
+          "main_ring_at_center_with_clear_hole": false,
+          "bilateral_support_and_platform": false,
+          "eight_even_cyan_beacons": true,
+          "inner_ring_animates_about_y": false,
+          "access_on_both_sides_and_ramp": false,
+          "warm_signal_accents": true,
+          "unobstructed_aperture": false,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": true,
+          "hero_contains_full_geometry": true,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true
+        },
+        "observations": {
+          "hero_x_range": [
+            0.167,
+            0.71
+          ],
+          "hero_y_range": [
+            0.078,
+            0.877
+          ],
+          "ramp_and_pedestal_names": [
+            "Ramp",
+            "AccessPedestalLeft",
+            "AccessPedestalRight"
+          ],
+          "inner_ring_y_rotation_at_1_37_73": [
+            null,
+            null,
+            null
+          ]
+        },
+        "pass_checks": 8,
+        "total_checks": 13,
+        "calls": 1,
+        "seconds_through_grade": 14.458
+      }
+    ],
+    [
+      {
+        "case": "nereid-lab",
+        "strict_pass": false,
+        "kind": "original asset",
+        "plan_seconds": 4.811,
+        "planned_parts": 20,
+        "execution_seconds": 5.911,
+        "artifact": "nereid-lab\\Assembly-eez1r7z4",
+        "checks": {
+          "deck_dimensions_and_elevation": true,
+          "three_separated_science_modules": true,
+          "module_visual_distinction": true,
+          "four_amber_quadrant_lamps": true,
+          "corner_lamps_are_mounted": true,
+          "tubes_pylons_and_rear_mast": true,
+          "survey_pod_travels_and_returns": true,
+          "brief_part_count_and_frame": false,
+          "two_framed_cameras": true,
+          "hero_contains_full_geometry": true,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true
+        },
+        "observations": {
+          "hero_x_range": [
+            0.146,
+            0.854
+          ],
+          "hero_y_range": [
+            0.265,
+            0.926
+          ],
+          "survey_pod_xyz_at_frames_1_48_96": [
+            [
+              0.0,
+              -4.0,
+              0.800000011920929
+            ],
+            [
+              3.0,
+              -4.0,
+              0.800000011920929
+            ],
+            [
+              0.0,
+              -4.0,
+              0.800000011920929
+            ]
+          ]
+        },
+        "pass_checks": 12,
+        "total_checks": 13,
+        "calls": 1,
+        "seconds_through_grade": 12.071
+      },
+      {
+        "case": "nereid-lab",
+        "strict_pass": true,
+        "kind": "original asset",
+        "plan_seconds": 5.54,
+        "planned_parts": 23,
+        "execution_seconds": 6.226,
+        "artifact": "nereid-lab-repair\\Assembly-af9i8tst",
+        "checks": {
+          "deck_dimensions_and_elevation": true,
+          "three_separated_science_modules": true,
+          "module_visual_distinction": true,
+          "four_amber_quadrant_lamps": true,
+          "corner_lamps_are_mounted": true,
+          "tubes_pylons_and_rear_mast": true,
+          "survey_pod_travels_and_returns": true,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": true,
+          "hero_contains_full_geometry": true,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true
+        },
+        "observations": {
+          "hero_x_range": [
+            0.205,
+            0.795
+          ],
+          "hero_y_range": [
+            0.265,
+            0.816
+          ],
+          "survey_pod_xyz_at_frames_1_48_96": [
+            [
+              0.0,
+              -4.0,
+              0.800000011920929
+            ],
+            [
+              3.0,
+              -4.0,
+              0.800000011920929
+            ],
+            [
+              0.0,
+              -4.0,
+              0.800000011920929
+            ]
+          ]
+        },
+        "pass_checks": 13,
+        "total_checks": 13,
+        "calls": 1,
+        "seconds_through_grade": 13.303
+      }
+    ]
+  ],
+  "first_pass_strict_successes": 0,
+  "strict_successes": 1,
+  "completed_artifact_sets": 3,
+  "median_seconds_through_grade": 25.174,
+  "negative_wrong_export_rejected": true,
+  "usage": {
+    "calls": 6
+  },
+  "estimated_paid_usd": null,
+  "report_note": "Recovered from saved case results after a grading report filename changed during the running benchmark. Provider token totals were not recorded before the summary error."
+}

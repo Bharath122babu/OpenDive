@@ -1,0 +1,1 @@
+{"protocol":"gemini","endpoint":"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent","model":"YOUR_MODEL_ID","key_env":"OPENDIVE_API_KEY"}

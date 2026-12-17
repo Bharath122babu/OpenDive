@@ -1,0 +1,1871 @@
+[
+  {
+    "id": "ab",
+    "label": "Abkhazian",
+    "native": "Abkhazian",
+    "whisper": false
+  },
+  {
+    "id": "ace",
+    "label": "Acehnese",
+    "native": "Acehnese",
+    "whisper": false
+  },
+  {
+    "id": "af",
+    "label": "Afrikaans",
+    "native": "Afrikaans",
+    "whisper": true,
+    "examples": [
+      "Rollees af",
+      "Rollees op",
+      "Maak die sakrekenaar oop",
+      "Maak die blaaier oop"
+    ],
+    "status": {
+      "listening": "Luister",
+      "working": "Besig",
+      "done": "Klaar"
+    }
+  },
+  {
+    "id": "ak",
+    "label": "Akan",
+    "native": "Akan",
+    "whisper": false
+  },
+  {
+    "id": "sq",
+    "label": "Albanian",
+    "native": "shqip",
+    "whisper": true
+  },
+  {
+    "id": "am",
+    "label": "Amharic",
+    "native": "አማርኛ",
+    "whisper": true,
+    "examples": [
+      "ወደ ታች ሸብልል",
+      "ወደ ላይ ሸብልል",
+      "ካልኩሌተር ክፈት",
+      "አሳሹን ክፈት"
+    ],
+    "status": {
+      "listening": "እየሰማሁ ነው",
+      "working": "በሂደት ላይ",
+      "done": "ተጠናቋል"
+    }
+  },
+  {
+    "id": "ar",
+    "label": "Arabic",
+    "native": "العربية",
+    "whisper": true,
+    "examples": [
+      "مرر للأسفل",
+      "مرر للأعلى",
+      "افتح الآلة الحاسبة",
+      "افتح المتصفح"
+    ],
+    "status": {
+      "listening": "أستمع",
+      "working": "جارٍ التنفيذ",
+      "done": "تم"
+    }
+  },
+  {
+    "id": "hy",
+    "label": "Armenian",
+    "native": "հայերեն",
+    "whisper": true
+  },
+  {
+    "id": "as",
+    "label": "Assamese",
+    "native": "অসমীয়া",
+    "whisper": true
+  },
+  {
+    "id": "ast",
+    "label": "Asturian",
+    "native": "asturianu",
+    "whisper": false
+  },
+  {
+    "id": "awa",
+    "label": "Awadhi",
+    "native": "Awadhi",
+    "whisper": false
+  },
+  {
+    "id": "az",
+    "label": "Azerbaijani",
+    "native": "azərbaycan",
+    "whisper": true,
+    "examples": [
+      "Aşağı sürüşdür",
+      "Yuxarı sürüşdür",
+      "Kalkulyatoru aç",
+      "Brauzeri aç"
+    ],
+    "status": {
+      "listening": "Dinləyirəm",
+      "working": "İcra olunur",
+      "done": "Hazırdır"
+    }
+  },
+  {
+    "id": "az-Arab",
+    "label": "Azerbaijani (Arabic script)",
+    "native": "cənubi azərbaycan",
+    "whisper": true
+  },
+  {
+    "id": "ban",
+    "label": "Balinese",
+    "native": "Balinese",
+    "whisper": false
+  },
+  {
+    "id": "bal",
+    "label": "Baluchi",
+    "native": "Baluchi",
+    "whisper": false
+  },
+  {
+    "id": "bm",
+    "label": "Bambara",
+    "native": "bamanakan",
+    "whisper": false
+  },
+  {
+    "id": "bn",
+    "label": "Bangla",
+    "native": "বাংলা",
+    "whisper": true,
+    "examples": [
+      "নিচে স্ক্রল করো",
+      "উপরে স্ক্রল করো",
+      "ক্যালকুলেটর খোলো",
+      "ব্রাউজার খোলো"
+    ],
+    "status": {
+      "listening": "শুনছি",
+      "working": "কাজ চলছে",
+      "done": "হয়েছে"
+    }
+  },
+  {
+    "id": "ba",
+    "label": "Bashkir",
+    "native": "Bashkir",
+    "whisper": true
+  },
+  {
+    "id": "eu",
+    "label": "Basque",
+    "native": "euskara",
+    "whisper": true
+  },
+  {
+    "id": "be",
+    "label": "Belarusian",
+    "native": "беларуская",
+    "whisper": true
+  },
+  {
+    "id": "bem",
+    "label": "Bemba",
+    "native": "Ichibemba",
+    "whisper": false
+  },
+  {
+    "id": "bho",
+    "label": "Bhojpuri",
+    "native": "भोजपुरी",
+    "whisper": false
+  },
+  {
+    "id": "brx",
+    "label": "Bodo",
+    "native": "बर’",
+    "whisper": false
+  },
+  {
+    "id": "bs",
+    "label": "Bosnian",
+    "native": "bosanski",
+    "whisper": true
+  },
+  {
+    "id": "pt-BR",
+    "label": "Brazilian Portuguese",
+    "native": "português (Brasil)",
+    "whisper": true,
+    "examples": [
+      "Role para baixo",
+      "Role para cima",
+      "Abra a calculadora",
+      "Abra o navegador"
+    ],
+    "status": {
+      "listening": "Ouvindo",
+      "working": "Processando",
+      "done": "Pronto"
+    }
+  },
+  {
+    "id": "br",
+    "label": "Breton",
+    "native": "brezhoneg",
+    "whisper": true
+  },
+  {
+    "id": "bg",
+    "label": "Bulgarian",
+    "native": "български",
+    "whisper": true,
+    "examples": [
+      "Превърти надолу",
+      "Превърти нагоре",
+      "Отвори калкулатора",
+      "Отвори браузъра"
+    ],
+    "status": {
+      "listening": "Слушам",
+      "working": "Работя",
+      "done": "Готово"
+    }
+  },
+  {
+    "id": "my",
+    "label": "Burmese",
+    "native": "မြန်မာ",
+    "whisper": true
+  },
+  {
+    "id": "yue",
+    "label": "Cantonese",
+    "native": "粵語",
+    "whisper": false,
+    "examples": [
+      "向下碌",
+      "向上碌",
+      "打開計數機",
+      "打開瀏覽器"
+    ],
+    "status": {
+      "listening": "聆聽中",
+      "working": "處理中",
+      "done": "完成"
+    }
+  },
+  {
+    "id": "ca",
+    "label": "Catalan",
+    "native": "català",
+    "whisper": true,
+    "examples": [
+      "Desplaça’t cap avall",
+      "Desplaça’t cap amunt",
+      "Obre la calculadora",
+      "Obre el navegador"
+    ],
+    "status": {
+      "listening": "Escoltant",
+      "working": "En curs",
+      "done": "Fet"
+    }
+  },
+  {
+    "id": "ckb",
+    "label": "Central Kurdish",
+    "native": "کوردیی ناوەندی",
+    "whisper": false
+  },
+  {
+    "id": "zh",
+    "label": "Chinese",
+    "native": "中文",
+    "whisper": true,
+    "examples": [
+      "向下滚动",
+      "向上滚动",
+      "打开计算器",
+      "打开浏览器"
+    ],
+    "status": {
+      "listening": "正在聆听",
+      "working": "正在处理",
+      "done": "完成"
+    }
+  },
+  {
+    "id": "cv",
+    "label": "Chuvash",
+    "native": "чӑваш",
+    "whisper": false
+  },
+  {
+    "id": "co",
+    "label": "Corsican",
+    "native": "Corsican",
+    "whisper": false
+  },
+  {
+    "id": "hr",
+    "label": "Croatian",
+    "native": "hrvatski",
+    "whisper": true,
+    "examples": [
+      "Pomakni se dolje",
+      "Pomakni se gore",
+      "Otvori kalkulator",
+      "Otvori preglednik"
+    ],
+    "status": {
+      "listening": "Slušam",
+      "working": "Radim",
+      "done": "Gotovo"
+    }
+  },
+  {
+    "id": "cs",
+    "label": "Czech",
+    "native": "čeština",
+    "whisper": true,
+    "examples": [
+      "Přejdi dolů",
+      "Přejdi nahoru",
+      "Otevři kalkulačku",
+      "Otevři prohlížeč"
+    ],
+    "status": {
+      "listening": "Poslouchám",
+      "working": "Pracuji",
+      "done": "Hotovo"
+    }
+  },
+  {
+    "id": "da",
+    "label": "Danish",
+    "native": "dansk",
+    "whisper": true,
+    "examples": [
+      "Rul ned",
+      "Rul op",
+      "Åbn lommeregneren",
+      "Åbn browseren"
+    ],
+    "status": {
+      "listening": "Lytter",
+      "working": "Arbejder",
+      "done": "Færdig"
+    }
+  },
+  {
+    "id": "dv",
+    "label": "Divehi",
+    "native": "Divehi",
+    "whisper": false
+  },
+  {
+    "id": "doi",
+    "label": "Dogri",
+    "native": "डोगरी",
+    "whisper": false
+  },
+  {
+    "id": "nl",
+    "label": "Dutch",
+    "native": "Nederlands",
+    "whisper": true,
+    "examples": [
+      "Scroll omlaag",
+      "Scroll omhoog",
+      "Open de rekenmachine",
+      "Open de browser"
+    ],
+    "status": {
+      "listening": "Luistert",
+      "working": "Bezig",
+      "done": "Klaar"
+    }
+  },
+  {
+    "id": "dz",
+    "label": "Dzongkha",
+    "native": "རྫོང་ཁ",
+    "whisper": false
+  },
+  {
+    "id": "en",
+    "label": "English",
+    "native": "English",
+    "whisper": true,
+    "examples": [
+      "Scroll down",
+      "Scroll up",
+      "Open calculator",
+      "Open browser"
+    ],
+    "status": {
+      "listening": "Listening",
+      "working": "Working",
+      "done": "Done"
+    }
+  },
+  {
+    "id": "eo",
+    "label": "Esperanto",
+    "native": "Esperanto",
+    "whisper": false
+  },
+  {
+    "id": "et",
+    "label": "Estonian",
+    "native": "eesti",
+    "whisper": true,
+    "examples": [
+      "Keri alla",
+      "Keri üles",
+      "Ava kalkulaator",
+      "Ava brauser"
+    ],
+    "status": {
+      "listening": "Kuulan",
+      "working": "Töötan",
+      "done": "Valmis"
+    }
+  },
+  {
+    "id": "pt-PT",
+    "label": "European Portuguese",
+    "native": "português europeu",
+    "whisper": true,
+    "examples": [
+      "Role para baixo",
+      "Role para cima",
+      "Abra a calculadora",
+      "Abra o navegador"
+    ],
+    "status": {
+      "listening": "A ouvir",
+      "working": "A processar",
+      "done": "Concluído"
+    }
+  },
+  {
+    "id": "ee",
+    "label": "Ewe",
+    "native": "eʋegbe",
+    "whisper": false
+  },
+  {
+    "id": "fo",
+    "label": "Faroese",
+    "native": "føroyskt",
+    "whisper": true
+  },
+  {
+    "id": "fil",
+    "label": "Filipino",
+    "native": "Filipino",
+    "whisper": true,
+    "examples": [
+      "Mag-scroll pababa",
+      "Mag-scroll pataas",
+      "Buksan ang calculator",
+      "Buksan ang browser"
+    ],
+    "status": {
+      "listening": "Nakikinig",
+      "working": "Ginagawa",
+      "done": "Tapos na"
+    }
+  },
+  {
+    "id": "fi",
+    "label": "Finnish",
+    "native": "suomi",
+    "whisper": true,
+    "examples": [
+      "Vieritä alas",
+      "Vieritä ylös",
+      "Avaa laskin",
+      "Avaa selain"
+    ],
+    "status": {
+      "listening": "Kuunnellaan",
+      "working": "Käsitellään",
+      "done": "Valmis"
+    }
+  },
+  {
+    "id": "fon",
+    "label": "Fon",
+    "native": "Fon",
+    "whisper": false
+  },
+  {
+    "id": "fr",
+    "label": "French",
+    "native": "français",
+    "whisper": true,
+    "examples": [
+      "Défile vers le bas",
+      "Défile vers le haut",
+      "Ouvre la calculatrice",
+      "Ouvre le navigateur"
+    ],
+    "status": {
+      "listening": "À l’écoute",
+      "working": "En cours",
+      "done": "Terminé"
+    }
+  },
+  {
+    "id": "ff",
+    "label": "Fula",
+    "native": "Pulaar",
+    "whisper": false
+  },
+  {
+    "id": "gl",
+    "label": "Galician",
+    "native": "galego",
+    "whisper": true
+  },
+  {
+    "id": "lg",
+    "label": "Ganda",
+    "native": "Luganda",
+    "whisper": false
+  },
+  {
+    "id": "ka",
+    "label": "Georgian",
+    "native": "ქართული",
+    "whisper": true
+  },
+  {
+    "id": "de",
+    "label": "German",
+    "native": "Deutsch",
+    "whisper": true,
+    "examples": [
+      "Scrolle nach unten",
+      "Scrolle nach oben",
+      "Öffne den Taschenrechner",
+      "Öffne den Browser"
+    ],
+    "status": {
+      "listening": "Hört zu",
+      "working": "In Arbeit",
+      "done": "Erledigt"
+    }
+  },
+  {
+    "id": "el",
+    "label": "Greek",
+    "native": "Ελληνικά",
+    "whisper": true,
+    "examples": [
+      "Κάνε κύλιση προς τα κάτω",
+      "Κάνε κύλιση προς τα πάνω",
+      "Άνοιξε την αριθμομηχανή",
+      "Άνοιξε το πρόγραμμα περιήγησης"
+    ],
+    "status": {
+      "listening": "Ακούω",
+      "working": "Επεξεργασία",
+      "done": "Έτοιμο"
+    }
+  },
+  {
+    "id": "gu",
+    "label": "Gujarati",
+    "native": "ગુજરાતી",
+    "whisper": true,
+    "examples": [
+      "નીચે સ્ક્રોલ કરો",
+      "ઉપર સ્ક્રોલ કરો",
+      "કેલ્ક્યુલેટર ખોલો",
+      "બ્રાઉઝર ખોલો"
+    ],
+    "status": {
+      "listening": "સાંભળું છું",
+      "working": "કામ ચાલુ છે",
+      "done": "થઈ ગયું"
+    }
+  },
+  {
+    "id": "ht",
+    "label": "Haitian Creole",
+    "native": "Haitian Creole",
+    "whisper": true
+  },
+  {
+    "id": "ha",
+    "label": "Hausa",
+    "native": "Hausa",
+    "whisper": true,
+    "examples": [
+      "Gungura ƙasa",
+      "Gungura sama",
+      "Buɗe kalkuleta",
+      "Buɗe burauza"
+    ],
+    "status": {
+      "listening": "Ina sauraro",
+      "working": "Ana aiki",
+      "done": "An gama"
+    }
+  },
+  {
+    "id": "haw",
+    "label": "Hawaiian",
+    "native": "ʻŌlelo Hawaiʻi",
+    "whisper": true
+  },
+  {
+    "id": "he",
+    "label": "Hebrew",
+    "native": "עברית",
+    "whisper": true,
+    "examples": [
+      "גלול למטה",
+      "גלול למעלה",
+      "פתח את המחשבון",
+      "פתח את הדפדפן"
+    ],
+    "status": {
+      "listening": "מקשיב",
+      "working": "בביצוע",
+      "done": "בוצע"
+    }
+  },
+  {
+    "id": "hil",
+    "label": "Hiligaynon",
+    "native": "Hiligaynon",
+    "whisper": false
+  },
+  {
+    "id": "hi",
+    "label": "Hindi",
+    "native": "हिन्दी",
+    "whisper": true,
+    "examples": [
+      "नीचे स्क्रॉल करो",
+      "ऊपर स्क्रॉल करो",
+      "कैलकुलेटर खोलो",
+      "ब्राउज़र खोलो"
+    ],
+    "status": {
+      "listening": "सुन रहा हूँ",
+      "working": "काम जारी है",
+      "done": "हो गया"
+    }
+  },
+  {
+    "id": "hmn",
+    "label": "Hmong",
+    "native": "Hmong",
+    "whisper": false
+  },
+  {
+    "id": "hu",
+    "label": "Hungarian",
+    "native": "magyar",
+    "whisper": true,
+    "examples": [
+      "Görgess lefelé",
+      "Görgess felfelé",
+      "Nyisd meg a számológépet",
+      "Nyisd meg a böngészőt"
+    ],
+    "status": {
+      "listening": "Figyelek",
+      "working": "Dolgozom",
+      "done": "Kész"
+    }
+  },
+  {
+    "id": "is",
+    "label": "Icelandic",
+    "native": "íslenska",
+    "whisper": true
+  },
+  {
+    "id": "ig",
+    "label": "Igbo",
+    "native": "Igbo",
+    "whisper": false,
+    "examples": [
+      "Pịgharịa gaa na ala",
+      "Pịgharịa gaa n’elu",
+      "Mepee kalkuleto",
+      "Mepee ihe nchọgharị"
+    ],
+    "status": {
+      "listening": "Ana m ege ntị",
+      "working": "Ana arụ ọrụ",
+      "done": "Emechara"
+    }
+  },
+  {
+    "id": "ilo",
+    "label": "Iloko",
+    "native": "Iloko",
+    "whisper": false
+  },
+  {
+    "id": "id",
+    "label": "Indonesian",
+    "native": "Indonesia",
+    "whisper": true,
+    "examples": [
+      "Gulir ke bawah",
+      "Gulir ke atas",
+      "Buka kalkulator",
+      "Buka peramban"
+    ],
+    "status": {
+      "listening": "Mendengarkan",
+      "working": "Memproses",
+      "done": "Selesai"
+    }
+  },
+  {
+    "id": "ga",
+    "label": "Irish",
+    "native": "Gaeilge",
+    "whisper": false
+  },
+  {
+    "id": "it",
+    "label": "Italian",
+    "native": "italiano",
+    "whisper": true,
+    "examples": [
+      "Scorri in basso",
+      "Scorri in alto",
+      "Apri la calcolatrice",
+      "Apri il browser"
+    ],
+    "status": {
+      "listening": "In ascolto",
+      "working": "In corso",
+      "done": "Fatto"
+    }
+  },
+  {
+    "id": "ja",
+    "label": "Japanese",
+    "native": "日本語",
+    "whisper": true,
+    "examples": [
+      "下にスクロール",
+      "上にスクロール",
+      "電卓を開いて",
+      "ブラウザを開いて"
+    ],
+    "status": {
+      "listening": "聞き取り中",
+      "working": "処理中",
+      "done": "完了"
+    }
+  },
+  {
+    "id": "jv",
+    "label": "Javanese",
+    "native": "Jawa",
+    "whisper": true
+  },
+  {
+    "id": "dyo",
+    "label": "Jola-Fonyi",
+    "native": "joola",
+    "whisper": false
+  },
+  {
+    "id": "kab",
+    "label": "Kabyle",
+    "native": "Taqbaylit",
+    "whisper": false
+  },
+  {
+    "id": "kam",
+    "label": "Kamba",
+    "native": "Kikamba",
+    "whisper": false
+  },
+  {
+    "id": "kn",
+    "label": "Kannada",
+    "native": "ಕನ್ನಡ",
+    "whisper": true,
+    "examples": [
+      "ಕೆಳಗೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ",
+      "ಮೇಲೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ",
+      "ಕ್ಯಾಲ್ಕುಲೇಟರ್ ತೆರೆಯಿರಿ",
+      "ಬ್ರೌಸರ್ ತೆರೆಯಿರಿ"
+    ],
+    "status": {
+      "listening": "ಕೇಳುತ್ತಿದ್ದೇನೆ",
+      "working": "ಕೆಲಸ ನಡೆಯುತ್ತಿದೆ",
+      "done": "ಮುಗಿದಿದೆ"
+    }
+  },
+  {
+    "id": "kr",
+    "label": "Kanuri",
+    "native": "Kanuri",
+    "whisper": false
+  },
+  {
+    "id": "ks",
+    "label": "Kashmiri",
+    "native": "کٲشُر",
+    "whisper": false
+  },
+  {
+    "id": "kk",
+    "label": "Kazakh",
+    "native": "қазақ тілі",
+    "whisper": true,
+    "examples": [
+      "Төмен айналдыр",
+      "Жоғары айналдыр",
+      "Калькуляторды аш",
+      "Браузерді аш"
+    ],
+    "status": {
+      "listening": "Тыңдап тұрмын",
+      "working": "Орындалуда",
+      "done": "Дайын"
+    }
+  },
+  {
+    "id": "km",
+    "label": "Khmer",
+    "native": "ខ្មែរ",
+    "whisper": true
+  },
+  {
+    "id": "ki",
+    "label": "Kikuyu",
+    "native": "Gikuyu",
+    "whisper": false
+  },
+  {
+    "id": "rw",
+    "label": "Kinyarwanda",
+    "native": "Ikinyarwanda",
+    "whisper": false
+  },
+  {
+    "id": "kg",
+    "label": "Kongo",
+    "native": "Kongo",
+    "whisper": false
+  },
+  {
+    "id": "gom",
+    "label": "Konkani",
+    "native": "कोंकणी",
+    "whisper": false
+  },
+  {
+    "id": "kok",
+    "label": "Konkani",
+    "native": "कोंकणी",
+    "whisper": false
+  },
+  {
+    "id": "ko",
+    "label": "Korean",
+    "native": "한국어",
+    "whisper": true,
+    "examples": [
+      "아래로 스크롤",
+      "위로 스크롤",
+      "계산기 열어 줘",
+      "브라우저 열어 줘"
+    ],
+    "status": {
+      "listening": "듣는 중",
+      "working": "작업 중",
+      "done": "완료"
+    }
+  },
+  {
+    "id": "ku",
+    "label": "Kurdish",
+    "native": "kurdî (kurmancî)",
+    "whisper": false
+  },
+  {
+    "id": "ky",
+    "label": "Kyrgyz",
+    "native": "кыргызча",
+    "whisper": false
+  },
+  {
+    "id": "lo",
+    "label": "Lao",
+    "native": "ລາວ",
+    "whisper": true
+  },
+  {
+    "id": "la",
+    "label": "Latin",
+    "native": "Latin",
+    "whisper": true
+  },
+  {
+    "id": "lv",
+    "label": "Latvian",
+    "native": "latviešu",
+    "whisper": true,
+    "examples": [
+      "Ritini uz leju",
+      "Ritini uz augšu",
+      "Atver kalkulatoru",
+      "Atver pārlūku"
+    ],
+    "status": {
+      "listening": "Klausos",
+      "working": "Strādāju",
+      "done": "Gatavs"
+    }
+  },
+  {
+    "id": "ln",
+    "label": "Lingala",
+    "native": "lingála",
+    "whisper": true
+  },
+  {
+    "id": "lt",
+    "label": "Lithuanian",
+    "native": "lietuvių",
+    "whisper": true,
+    "examples": [
+      "Slink žemyn",
+      "Slink aukštyn",
+      "Atidaryk skaičiuotuvą",
+      "Atidaryk naršyklę"
+    ],
+    "status": {
+      "listening": "Klausau",
+      "working": "Vykdoma",
+      "done": "Atlikta"
+    }
+  },
+  {
+    "id": "nds",
+    "label": "Low German",
+    "native": "Neddersass’sch",
+    "whisper": false
+  },
+  {
+    "id": "lu",
+    "label": "Luba-Katanga",
+    "native": "Tshiluba",
+    "whisper": false
+  },
+  {
+    "id": "lua",
+    "label": "Luba-Lulua",
+    "native": "Luba-Lulua",
+    "whisper": false
+  },
+  {
+    "id": "luo",
+    "label": "Luo",
+    "native": "Dholuo",
+    "whisper": false
+  },
+  {
+    "id": "lb",
+    "label": "Luxembourgish",
+    "native": "Lëtzebuergesch",
+    "whisper": true
+  },
+  {
+    "id": "mk",
+    "label": "Macedonian",
+    "native": "македонски",
+    "whisper": true
+  },
+  {
+    "id": "mai",
+    "label": "Maithili",
+    "native": "मैथिली",
+    "whisper": false
+  },
+  {
+    "id": "mg",
+    "label": "Malagasy",
+    "native": "Malagasy",
+    "whisper": true,
+    "examples": [
+      "Ahodino midina",
+      "Ahodino miakatra",
+      "Sokafy ny milina fanaovana kajy",
+      "Sokafy ny navigateur"
+    ],
+    "status": {
+      "listening": "Mihaino",
+      "working": "Miasa",
+      "done": "Vita"
+    }
+  },
+  {
+    "id": "ms",
+    "label": "Malay",
+    "native": "Melayu",
+    "whisper": true,
+    "examples": [
+      "Tatal ke bawah",
+      "Tatal ke atas",
+      "Buka kalkulator",
+      "Buka pelayar"
+    ],
+    "status": {
+      "listening": "Mendengar",
+      "working": "Memproses",
+      "done": "Selesai"
+    }
+  },
+  {
+    "id": "ml",
+    "label": "Malayalam",
+    "native": "മലയാളം",
+    "whisper": true,
+    "examples": [
+      "താഴേക്ക് സ്ക്രോൾ ചെയ്യൂ",
+      "മുകളിലേക്ക് സ്ക്രോൾ ചെയ്യൂ",
+      "കാൽക്കുലേറ്റർ തുറക്കൂ",
+      "ബ്രൗസർ തുറക്കൂ"
+    ],
+    "status": {
+      "listening": "കേൾക്കുന്നു",
+      "working": "പ്രവർത്തിക്കുന്നു",
+      "done": "പൂർത്തിയായി"
+    }
+  },
+  {
+    "id": "mt",
+    "label": "Maltese",
+    "native": "Malti",
+    "whisper": true
+  },
+  {
+    "id": "mni",
+    "label": "Manipuri",
+    "native": "মৈতৈলোন্",
+    "whisper": false
+  },
+  {
+    "id": "mi",
+    "label": "Māori",
+    "native": "Māori",
+    "whisper": true
+  },
+  {
+    "id": "mr",
+    "label": "Marathi",
+    "native": "मराठी",
+    "whisper": true,
+    "examples": [
+      "खाली स्क्रोल करा",
+      "वर स्क्रोल करा",
+      "कॅल्क्युलेटर उघडा",
+      "ब्राउझर उघडा"
+    ],
+    "status": {
+      "listening": "ऐकत आहे",
+      "working": "काम चालू आहे",
+      "done": "पूर्ण झाले"
+    }
+  },
+  {
+    "id": "mn",
+    "label": "Mongolian",
+    "native": "монгол",
+    "whisper": true
+  },
+  {
+    "id": "mos",
+    "label": "Mossi",
+    "native": "Mossi",
+    "whisper": false
+  },
+  {
+    "id": "ne",
+    "label": "Nepali",
+    "native": "नेपाली",
+    "whisper": true,
+    "examples": [
+      "तल स्क्रोल गर्नुहोस्",
+      "माथि स्क्रोल गर्नुहोस्",
+      "क्याल्कुलेटर खोल्नुहोस्",
+      "ब्राउजर खोल्नुहोस्"
+    ],
+    "status": {
+      "listening": "सुन्दै छु",
+      "working": "काम हुँदै छ",
+      "done": "पूरा भयो"
+    }
+  },
+  {
+    "id": "new",
+    "label": "Newari",
+    "native": "Newari",
+    "whisper": false
+  },
+  {
+    "id": "pcm",
+    "label": "Nigerian Pidgin",
+    "native": "Naijíriá Píjin",
+    "whisper": false
+  },
+  {
+    "id": "nd",
+    "label": "North Ndebele",
+    "native": "isiNdebele",
+    "whisper": false
+  },
+  {
+    "id": "se",
+    "label": "Northern Sami",
+    "native": "davvisámegiella",
+    "whisper": false
+  },
+  {
+    "id": "nso",
+    "label": "Northern Sotho",
+    "native": "Sesotho sa Leboa",
+    "whisper": false
+  },
+  {
+    "id": "nb",
+    "label": "Norwegian Bokmål",
+    "native": "norsk bokmål",
+    "whisper": true,
+    "examples": [
+      "Rull ned",
+      "Rull opp",
+      "Åpne kalkulatoren",
+      "Åpne nettleseren"
+    ],
+    "status": {
+      "listening": "Lytter",
+      "working": "Jobber",
+      "done": "Ferdig"
+    }
+  },
+  {
+    "id": "nn",
+    "label": "Norwegian Nynorsk",
+    "native": "norsk nynorsk",
+    "whisper": true
+  },
+  {
+    "id": "ny",
+    "label": "Nyanja",
+    "native": "Nyanja",
+    "whisper": false
+  },
+  {
+    "id": "oc",
+    "label": "Occitan",
+    "native": "occitan",
+    "whisper": true
+  },
+  {
+    "id": "or",
+    "label": "Odia",
+    "native": "ଓଡ଼ିଆ",
+    "whisper": false
+  },
+  {
+    "id": "om",
+    "label": "Oromo",
+    "native": "Oromoo",
+    "whisper": false
+  },
+  {
+    "id": "os",
+    "label": "Ossetic",
+    "native": "ирон",
+    "whisper": false
+  },
+  {
+    "id": "ps",
+    "label": "Pashto",
+    "native": "پښتو",
+    "whisper": true
+  },
+  {
+    "id": "fa",
+    "label": "Persian",
+    "native": "فارسی",
+    "whisper": true,
+    "examples": [
+      "به پایین برو",
+      "به بالا برو",
+      "ماشین حساب را باز کن",
+      "مرورگر را باز کن"
+    ],
+    "status": {
+      "listening": "در حال شنیدن",
+      "working": "در حال اجرا",
+      "done": "انجام شد"
+    }
+  },
+  {
+    "id": "pl",
+    "label": "Polish",
+    "native": "polski",
+    "whisper": true,
+    "examples": [
+      "Przewiń w dół",
+      "Przewiń w górę",
+      "Otwórz kalkulator",
+      "Otwórz przeglądarkę"
+    ],
+    "status": {
+      "listening": "Słucham",
+      "working": "Pracuję",
+      "done": "Gotowe"
+    }
+  },
+  {
+    "id": "pt",
+    "label": "Portuguese",
+    "native": "português",
+    "whisper": true,
+    "examples": [
+      "Role para baixo",
+      "Role para cima",
+      "Abra a calculadora",
+      "Abra o navegador"
+    ],
+    "status": {
+      "listening": "A ouvir",
+      "working": "A processar",
+      "done": "Concluído"
+    }
+  },
+  {
+    "id": "pa",
+    "label": "Punjabi",
+    "native": "ਪੰਜਾਬੀ",
+    "whisper": true,
+    "examples": [
+      "ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰੋ",
+      "ਉੱਪਰ ਸਕ੍ਰੋਲ ਕਰੋ",
+      "ਕੈਲਕੁਲੇਟਰ ਖੋਲ੍ਹੋ",
+      "ਬ੍ਰਾਊਜ਼ਰ ਖੋਲ੍ਹੋ"
+    ],
+    "status": {
+      "listening": "ਸੁਣ ਰਿਹਾ ਹਾਂ",
+      "working": "ਕੰਮ ਜਾਰੀ ਹੈ",
+      "done": "ਹੋ ਗਿਆ"
+    }
+  },
+  {
+    "id": "pa-Arab",
+    "label": "Punjabi (Shahmukhi)",
+    "native": "پنجابی (عربی)",
+    "whisper": true
+  },
+  {
+    "id": "raj",
+    "label": "Rajasthani",
+    "native": "राजस्थानी",
+    "whisper": false
+  },
+  {
+    "id": "ro",
+    "label": "Romanian",
+    "native": "română",
+    "whisper": true,
+    "examples": [
+      "Derulează în jos",
+      "Derulează în sus",
+      "Deschide calculatorul",
+      "Deschide browserul"
+    ],
+    "status": {
+      "listening": "Ascult",
+      "working": "Lucrez",
+      "done": "Gata"
+    }
+  },
+  {
+    "id": "rn",
+    "label": "Rundi",
+    "native": "Ikirundi",
+    "whisper": false
+  },
+  {
+    "id": "ru",
+    "label": "Russian",
+    "native": "русский",
+    "whisper": true,
+    "examples": [
+      "Прокрути вниз",
+      "Прокрути вверх",
+      "Открой калькулятор",
+      "Открой браузер"
+    ],
+    "status": {
+      "listening": "Слушаю",
+      "working": "Выполняю",
+      "done": "Готово"
+    }
+  },
+  {
+    "id": "sg",
+    "label": "Sango",
+    "native": "Sängö",
+    "whisper": false
+  },
+  {
+    "id": "sa",
+    "label": "Sanskrit",
+    "native": "संस्कृत भाषा",
+    "whisper": true
+  },
+  {
+    "id": "sat",
+    "label": "Santali",
+    "native": "ᱥᱟᱱᱛᱟᱲᱤ",
+    "whisper": false
+  },
+  {
+    "id": "sc",
+    "label": "Sardinian",
+    "native": "sardu",
+    "whisper": false
+  },
+  {
+    "id": "gd",
+    "label": "Scottish Gaelic",
+    "native": "Gàidhlig",
+    "whisper": false
+  },
+  {
+    "id": "sr",
+    "label": "Serbian",
+    "native": "српски",
+    "whisper": true,
+    "examples": [
+      "Помери се надоле",
+      "Помери се нагоре",
+      "Отвори калкулатор",
+      "Отвори прегледач"
+    ],
+    "status": {
+      "listening": "Слушам",
+      "working": "Радим",
+      "done": "Готово"
+    }
+  },
+  {
+    "id": "sr-Latn",
+    "label": "Serbian (Latin)",
+    "native": "srpski (latinica)",
+    "whisper": true,
+    "examples": [
+      "Pomeri se nadole",
+      "Pomeri se nagore",
+      "Otvori kalkulator",
+      "Otvori pregledač"
+    ],
+    "status": {
+      "listening": "Slušam",
+      "working": "Radim",
+      "done": "Gotovo"
+    }
+  },
+  {
+    "id": "sn",
+    "label": "Shona",
+    "native": "chiShona",
+    "whisper": true
+  },
+  {
+    "id": "scn",
+    "label": "Sicilian",
+    "native": "Sicilian",
+    "whisper": false
+  },
+  {
+    "id": "zh-Hans",
+    "label": "Simplified Chinese",
+    "native": "简体中文",
+    "whisper": true,
+    "examples": [
+      "向下滚动",
+      "向上滚动",
+      "打开计算器",
+      "打开浏览器"
+    ],
+    "status": {
+      "listening": "正在聆听",
+      "working": "正在处理",
+      "done": "完成"
+    }
+  },
+  {
+    "id": "sd",
+    "label": "Sindhi",
+    "native": "سنڌي",
+    "whisper": true
+  },
+  {
+    "id": "si",
+    "label": "Sinhala",
+    "native": "සිංහල",
+    "whisper": true
+  },
+  {
+    "id": "sk",
+    "label": "Slovak",
+    "native": "slovenčina",
+    "whisper": true,
+    "examples": [
+      "Posuň stránku nadol",
+      "Posuň stránku nahor",
+      "Otvor kalkulačku",
+      "Otvor prehliadač"
+    ],
+    "status": {
+      "listening": "Počúvam",
+      "working": "Pracujem",
+      "done": "Hotovo"
+    }
+  },
+  {
+    "id": "sl",
+    "label": "Slovenian",
+    "native": "slovenščina",
+    "whisper": true,
+    "examples": [
+      "Pomakni se navzdol",
+      "Pomakni se navzgor",
+      "Odpri kalkulator",
+      "Odpri brskalnik"
+    ],
+    "status": {
+      "listening": "Poslušam",
+      "working": "Delam",
+      "done": "Končano"
+    }
+  },
+  {
+    "id": "so",
+    "label": "Somali",
+    "native": "Soomaali",
+    "whisper": true,
+    "examples": [
+      "Hoos u rog",
+      "Kor u rog",
+      "Fur xisaabiyaha",
+      "Fur biraawsarka"
+    ],
+    "status": {
+      "listening": "Waan dhegeysanayaa",
+      "working": "Waa socotaa",
+      "done": "Waa la dhammeeyay"
+    }
+  },
+  {
+    "id": "st",
+    "label": "Southern Sotho",
+    "native": "Sesotho",
+    "whisper": false
+  },
+  {
+    "id": "es",
+    "label": "Spanish",
+    "native": "español",
+    "whisper": true,
+    "examples": [
+      "Desplázate hacia abajo",
+      "Desplázate hacia arriba",
+      "Abre la calculadora",
+      "Abre el navegador"
+    ],
+    "status": {
+      "listening": "Escuchando",
+      "working": "En curso",
+      "done": "Listo"
+    }
+  },
+  {
+    "id": "zgh",
+    "label": "Standard Moroccan Tamazight",
+    "native": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+    "whisper": false
+  },
+  {
+    "id": "su",
+    "label": "Sundanese",
+    "native": "Basa Sunda",
+    "whisper": true
+  },
+  {
+    "id": "sw",
+    "label": "Swahili",
+    "native": "Kiswahili",
+    "whisper": true,
+    "examples": [
+      "Sogeza chini",
+      "Sogeza juu",
+      "Fungua kikokotoo",
+      "Fungua kivinjari"
+    ],
+    "status": {
+      "listening": "Ninasikiliza",
+      "working": "Ninafanya kazi",
+      "done": "Imekamilika"
+    }
+  },
+  {
+    "id": "ss",
+    "label": "Swati",
+    "native": "Swati",
+    "whisper": false
+  },
+  {
+    "id": "sv",
+    "label": "Swedish",
+    "native": "svenska",
+    "whisper": true,
+    "examples": [
+      "Rulla nedåt",
+      "Rulla uppåt",
+      "Öppna miniräknaren",
+      "Öppna webbläsaren"
+    ],
+    "status": {
+      "listening": "Lyssnar",
+      "working": "Arbetar",
+      "done": "Klart"
+    }
+  },
+  {
+    "id": "gsw",
+    "label": "Swiss German",
+    "native": "Schwiizertüütsch",
+    "whisper": false
+  },
+  {
+    "id": "syr",
+    "label": "Syriac",
+    "native": "ܣܘܪܝܝܐ",
+    "whisper": false
+  },
+  {
+    "id": "tg",
+    "label": "Tajik",
+    "native": "тоҷикӣ",
+    "whisper": true
+  },
+  {
+    "id": "ta",
+    "label": "Tamil",
+    "native": "தமிழ்",
+    "whisper": true,
+    "examples": [
+      "கீழே உருட்டு",
+      "மேலே உருட்டு",
+      "கணிப்பானைத் திற",
+      "உலாவியைத் திற"
+    ],
+    "status": {
+      "listening": "கேட்கிறேன்",
+      "working": "செயல்படுகிறது",
+      "done": "முடிந்தது"
+    }
+  },
+  {
+    "id": "tt",
+    "label": "Tatar",
+    "native": "татар",
+    "whisper": true
+  },
+  {
+    "id": "te",
+    "label": "Telugu",
+    "native": "తెలుగు",
+    "whisper": true,
+    "examples": [
+      "కిందికి స్క్రోల్ చేయి",
+      "పైకి స్క్రోల్ చేయి",
+      "కాలిక్యులేటర్ తెరువు",
+      "బ్రౌజర్ తెరువు"
+    ],
+    "status": {
+      "listening": "వింటున్నాను",
+      "working": "పని జరుగుతోంది",
+      "done": "పూర్తయింది"
+    }
+  },
+  {
+    "id": "th",
+    "label": "Thai",
+    "native": "ไทย",
+    "whisper": true,
+    "examples": [
+      "เลื่อนลง",
+      "เลื่อนขึ้น",
+      "เปิดเครื่องคิดเลข",
+      "เปิดเบราว์เซอร์"
+    ],
+    "status": {
+      "listening": "กำลังฟัง",
+      "working": "กำลังทำงาน",
+      "done": "เสร็จแล้ว"
+    }
+  },
+  {
+    "id": "bo",
+    "label": "Tibetan",
+    "native": "བོད་སྐད་",
+    "whisper": true
+  },
+  {
+    "id": "ti",
+    "label": "Tigrinya",
+    "native": "ትግርኛ",
+    "whisper": false
+  },
+  {
+    "id": "zh-Hant",
+    "label": "Traditional Chinese",
+    "native": "繁體中文",
+    "whisper": true,
+    "examples": [
+      "向下捲動",
+      "向上捲動",
+      "打開計算機",
+      "打開瀏覽器"
+    ],
+    "status": {
+      "listening": "正在聆聽",
+      "working": "正在處理",
+      "done": "完成"
+    }
+  },
+  {
+    "id": "ts",
+    "label": "Tsonga",
+    "native": "Tsonga",
+    "whisper": false
+  },
+  {
+    "id": "tn",
+    "label": "Tswana",
+    "native": "Setswana",
+    "whisper": false
+  },
+  {
+    "id": "tr",
+    "label": "Turkish",
+    "native": "Türkçe",
+    "whisper": true,
+    "examples": [
+      "Aşağı kaydır",
+      "Yukarı kaydır",
+      "Hesap makinesini aç",
+      "Tarayıcıyı aç"
+    ],
+    "status": {
+      "listening": "Dinliyor",
+      "working": "Çalışıyor",
+      "done": "Tamamlandı"
+    }
+  },
+  {
+    "id": "tk",
+    "label": "Turkmen",
+    "native": "türkmen dili",
+    "whisper": true
+  },
+  {
+    "id": "uk",
+    "label": "Ukrainian",
+    "native": "українська",
+    "whisper": true,
+    "examples": [
+      "Прокрути вниз",
+      "Прокрути вгору",
+      "Відкрий калькулятор",
+      "Відкрий браузер"
+    ],
+    "status": {
+      "listening": "Слухаю",
+      "working": "Виконую",
+      "done": "Готово"
+    }
+  },
+  {
+    "id": "ur",
+    "label": "Urdu",
+    "native": "اردو",
+    "whisper": true,
+    "examples": [
+      "نیچے اسکرول کرو",
+      "اوپر اسکرول کرو",
+      "کیلکولیٹر کھولو",
+      "براؤزر کھولو"
+    ],
+    "status": {
+      "listening": "سن رہا ہوں",
+      "working": "کام جاری ہے",
+      "done": "مکمل"
+    }
+  },
+  {
+    "id": "ug",
+    "label": "Uyghur",
+    "native": "ئۇيغۇرچە",
+    "whisper": false
+  },
+  {
+    "id": "uz",
+    "label": "Uzbek",
+    "native": "o‘zbek",
+    "whisper": true,
+    "examples": [
+      "Pastga aylantir",
+      "Yuqoriga aylantir",
+      "Kalkulyatorni och",
+      "Brauzerni och"
+    ],
+    "status": {
+      "listening": "Tinglayapman",
+      "working": "Bajarilmoqda",
+      "done": "Tayyor"
+    }
+  },
+  {
+    "id": "ve",
+    "label": "Venda",
+    "native": "Venda",
+    "whisper": false
+  },
+  {
+    "id": "vi",
+    "label": "Vietnamese",
+    "native": "Tiếng Việt",
+    "whisper": true,
+    "examples": [
+      "Cuộn xuống",
+      "Cuộn lên",
+      "Mở máy tính",
+      "Mở trình duyệt"
+    ],
+    "status": {
+      "listening": "Đang nghe",
+      "working": "Đang xử lý",
+      "done": "Xong"
+    }
+  },
+  {
+    "id": "cy",
+    "label": "Welsh",
+    "native": "Cymraeg",
+    "whisper": true
+  },
+  {
+    "id": "fy",
+    "label": "Western Frisian",
+    "native": "Frysk",
+    "whisper": false
+  },
+  {
+    "id": "wal",
+    "label": "Wolaytta",
+    "native": "Wolaytta",
+    "whisper": false
+  },
+  {
+    "id": "wo",
+    "label": "Wolof",
+    "native": "Wolof",
+    "whisper": false
+  },
+  {
+    "id": "xh",
+    "label": "Xhosa",
+    "native": "IsiXhosa",
+    "whisper": false,
+    "examples": [
+      "Skrolela ezantsi",
+      "Skrolela phezulu",
+      "Vula isixhobo sokubala",
+      "Vula ibhrawuza"
+    ],
+    "status": {
+      "listening": "Ndimamele",
+      "working": "Kuyasetyenzwa",
+      "done": "Kugqityiwe"
+    }
+  },
+  {
+    "id": "yi",
+    "label": "Yiddish",
+    "native": "ייִדיש",
+    "whisper": true
+  },
+  {
+    "id": "yo",
+    "label": "Yoruba",
+    "native": "Èdè Yorùbá",
+    "whisper": true,
+    "examples": [
+      "Yi lọ sí ìsàlẹ̀",
+      "Yi lọ sí òkè",
+      "Ṣí ẹ̀rọ ìṣirò",
+      "Ṣí aṣàwákiri"
+    ],
+    "status": {
+      "listening": "Mo ń gbọ́",
+      "working": "Mo ń ṣiṣẹ́",
+      "done": "Ó ti parí"
+    }
+  },
+  {
+    "id": "za",
+    "label": "Zhuang",
+    "native": "Vahcuengh",
+    "whisper": false
+  },
+  {
+    "id": "zu",
+    "label": "Zulu",
+    "native": "isiZulu",
+    "whisper": false,
+    "examples": [
+      "Skrolela phansi",
+      "Skrolela phezulu",
+      "Vula isibali",
+      "Vula isiphequluli"
+    ],
+    "status": {
+      "listening": "Ngilalele",
+      "working": "Kuyasetshenzwa",
+      "done": "Kuqediwe"
+    }
+  }
+]

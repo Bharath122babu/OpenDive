@@ -1,0 +1,1 @@
+{"protocol":"openai","endpoint":"https://api.openai.com/v1/chat/completions","model":"YOUR_MODEL_ID","key_env":"OPENDIVE_API_KEY","token_field":"max_completion_tokens"}

@@ -1,0 +1,7 @@
+// Verify stored evidence against the exact supplied original (not the Rust port).
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.resolve(process.argv[2]||'');process.env.OPENSKY_ORIGINAL=root;
+const inventory=require('../../SOURCE_INVENTORY.json');
+for(const f of inventory){const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,f.source))).digest('hex');assert.equal(hash,f.sha256,`Original source differs: ${f.source}`);}
+const v2=require('./oracle-extra.cjs'),v3=require('./oracle-v3.cjs'),v4=require('./realtime-oracle.cjs');
+(async()=>{let total=0;for(const file of ['oracle.jsonl','extra.jsonl','held-out.jsonl','v3-sync.jsonl','v3-effects.jsonl','realtime-simulation.jsonl']){const rows=fs.readFileSync(path.join(__dirname,'../fixtures',file),'utf8').trim().split('\n').map(JSON.parse);for(const row of rows){const actual=file==='realtime-simulation.jsonl'?{expected:{ok:await v4.trace(row.query)}}:file.startsWith('v3-')?await v3.record(row.query):v2.record(row.query);assert.deepEqual(JSON.parse(JSON.stringify(actual.expected)),row.expected,`${file}: ${JSON.stringify(row.query)}`);total++;}console.log(`${file}: ${rows.length}/${rows.length} original-side matches`);}console.log(`Source hashes verified; ${total} original-side matches. This is not a Rust test.`);})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,0 +1,51 @@
+[package]
+name = "opensky-rust"
+version = "0.6.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "OpenDive Rust migration core (unverified until gates pass)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+regex = "1"
+unicode-normalization = "0.1"
+url = "2"
+[[bin]]
+name = "opensky-core"
+path = "src/bin/core.rs"
+required-features = ["replay-tools"]
+
+[features]
+default = []
+replay-tools = []
+live-minicpm = ["dep:tokio", "dep:tokio-tungstenite", "dep:futures-util", "dep:reqwest"]
+
+[dependencies.tokio]
+version = "1"
+features = ["rt", "macros", "net", "sync", "time", "io-util"]
+optional = true
+[dependencies.tokio-tungstenite]
+version = "0.26"
+optional = true
+[dependencies.futures-util]
+version = "0.3"
+features = ["sink"]
+optional = true
+[dependencies.reqwest]
+version = "0.12"
+default-features = false
+features = ["json", "multipart"]
+optional = true
+
+[dependencies.sha2]
+version = "0.10"
+[dependencies.tempfile]
+version = "3"
+
+[[bin]]
+name = "opendive"
+path = "src/bin/opendive.rs"
+required-features = ["live-minicpm"]

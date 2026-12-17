@@ -1,0 +1,11 @@
+{
+  "protocol": "openai",
+  "endpoint": "http://127.0.0.1:18765/v1/chat/completions",
+  "model": "opendive-qwen",
+  "key_env": "OPENDIVE_LLAMA_LOCAL_KEY",
+  "vision": true,
+  "chat_json_mode": true,
+  "read_timeout_seconds": 60,
+  "capture_max_edge": 768,
+  "max_output": 256
+}

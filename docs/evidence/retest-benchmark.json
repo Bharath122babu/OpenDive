@@ -1,0 +1,34 @@
+{
+  "python": "3.13.5",
+  "local_open_parser": {
+    "samples": 5000,
+    "p50_ms": 0.00132,
+    "p95_ms": 0.00145
+  },
+  "fast_jpeg": {
+    "samples": 40,
+    "p50_ms": 47.4494,
+    "p95_ms": 51.44283
+  },
+  "fast_jpeg_bytes": 197232,
+  "local_parser": {
+    "samples": 5000,
+    "p50_ms": 0.00178,
+    "p95_ms": 0.0019
+  },
+  "hash_resize_encode": {
+    "samples": 40,
+    "p50_ms": 63.99358,
+    "p95_ms": 71.08442
+  },
+  "hash_only_recheck": {
+    "samples": 40,
+    "p50_ms": 4.73584,
+    "p95_ms": 5.77526
+  },
+  "source_png_bytes": 67549,
+  "compressed_bytes": 91140,
+  "selected_mime": "image/png",
+  "raw_rgb_bytes": 6220800,
+  "note": "synthetic frame; PNG can be smaller than JPEG for flat UI; image byte savings do not establish token or latency savings"
+}

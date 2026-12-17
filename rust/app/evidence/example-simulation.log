@@ -1,0 +1,12 @@
+000 | connect | generation=0 | pending=False | closed=False
+001 | send | generation=0 | pending=False | closed=False
+002 | cancel, arm, status, frame | generation=1 | pending=False | closed=False
+003 | send, send, status | generation=1 | pending=True | closed=False
+004 | no effects | generation=1 | pending=True | closed=False
+005 | act | generation=1 | pending=True | closed=False
+006 | no effects | generation=1 | pending=True | closed=False
+007 | no effects | generation=1 | pending=False | closed=False
+008 | send, act | generation=1 | pending=False | closed=False
+009 | send, arm, status, frame | generation=1 | pending=False | closed=False
+010 | send, send, status | generation=1 | pending=True | closed=False
+011 | done | generation=1 | pending=False | closed=False

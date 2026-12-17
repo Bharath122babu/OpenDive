@@ -1,0 +1,1 @@
+{"protocol":"responses","endpoint":"https://api.openai.com/v1/responses","model":"YOUR_MODEL_ID","key_env":"OPENDIVE_API_KEY","vision":true}

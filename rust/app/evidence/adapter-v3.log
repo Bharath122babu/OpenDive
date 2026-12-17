@@ -1,0 +1,20 @@
+Prepared 18 adapters at /tmp/opensky-v3-adapter-check/migration-oracles
+catalog 8
+commands 1405
+config 239
+gateway 17
+gemini-wire 50
+i18n 406
+languages 586
+linux 20
+overlay 112
+permission-policy 33
+pointer 466
+pointing 16
+providers 76
+services 408
+speech 54
+updates 42
+visibility 16
+vision-marker 26
+Original adapter matches: 3980

@@ -1,0 +1,1106 @@
+{"query":{"op":"local","input":"Hey Opensky, can you open Chrome?","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"chrome"}}}
+{"query":{"op":"local","input":"Hey, Open Sky, can you open Chrome?","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"chrome"}}}
+{"query":{"op":"local","input":"Opensky, please open my Downloads folder.","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"downloads"}}}
+{"query":{"op":"local","input":"Open the desktop","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"desktop"}}}
+{"query":{"op":"local","input":"Open my documents","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"documents"}}}
+{"query":{"op":"local","input":"Could you open pictures, please?","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"pictures"}}}
+{"query":{"op":"local","input":"open videos","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"videos"}}}
+{"query":{"op":"local","input":"open ../Documents","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open the chrome folder","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open https://example.com","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"don't open Chrome","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open constructor","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"click and scroll down","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"press enter then click","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll more","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll up if needed","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open downloads and erase them","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"double click the second one","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open my work folder","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"go to the next tab and close it","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"switch to the previous tab if it is open","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"switch to tab 3","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+3"}}}
+{"query":{"op":"local","input":"tab 10","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"go to last tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+9"}}}
+{"query":{"op":"local","input":"press the right arrow key","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"right"}}}
+{"query":{"op":"local","input":"press primary+.","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+."}}}
+{"query":{"op":"local","input":"Right-click","language":"en","platform":"linux"},"expected":{"ok":{"action":"right_click"}}}
+{"query":{"op":"local","input":"Double click","language":"en","platform":"linux"},"expected":{"ok":{"action":"double_click"}}}
+{"query":{"op":"local","input":"Take a screenshot.","language":"en","platform":"linux"},"expected":{"ok":{"action":"copy_region","x":0,"y":0,"w":1000,"h":1000}}}
+{"query":{"op":"local","input":"type Hello,   please?","language":"en","platform":"linux"},"expected":{"ok":{"action":"type","text":"Hello,   please?"}}}
+{"query":{"op":"local","input":"label Already\nDone!","language":"en","platform":"linux"},"expected":{"ok":{"action":"label","text":"Already\nDone!","x":500,"y":400}}}
+{"query":{"op":"local","input":"scroll down 3001","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":3001}}}
+{"query":{"op":"local","input":"scroll up a little bit more","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-200}}}
+{"query":{"op":"local","input":"scroll down a bit","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":200}}}
+{"query":{"op":"local","input":"scroll down again","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"click","language":"en","platform":"linux"},"expected":{"ok":{"action":"click"}}}
+{"query":{"op":"local","input":"record 3 seconds","language":"en","platform":"linux"},"expected":{"ok":{"action":"record","seconds":3}}}
+{"query":{"op":"local","input":"record 16","language":"en","platform":"linux"},"expected":{"ok":{"action":"record","seconds":16}}}
+{"query":{"op":"local","input":"","language":"en","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll down 0","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":0}}}
+{"query":{"op":"local","input":"go to tab 1","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+1"}}}
+{"query":{"op":"local","input":"  press CTRL + A  ","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"CTRL + A"}}}
+{"query":{"op":"local","input":"Open calculator.   ","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Type  spaced  text","language":"en","platform":"linux"},"expected":{"ok":{"action":"type","text":" spaced  text"}}}
+{"query":{"op":"local","input":"new tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"open a new tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"open new tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"next tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"ctrl+tab"}}}
+{"query":{"op":"local","input":"previous tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"ctrl+shift+tab"}}}
+{"query":{"op":"local","input":"last tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+9"}}}
+{"query":{"op":"local","input":"reopen closed tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+shift+t"}}}
+{"query":{"op":"local","input":"reopen the last tab","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+shift+t"}}}
+{"query":{"op":"local","input":"address bar","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"select the address bar","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"focus the address bar","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"find on page","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+f"}}}
+{"query":{"op":"local","input":"find on this page","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+f"}}}
+{"query":{"op":"local","input":"zoom in","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+="}}}
+{"query":{"op":"local","input":"zoom out","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+-"}}}
+{"query":{"op":"local","input":"reset zoom","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+0"}}}
+{"query":{"op":"local","input":"actual size","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+0"}}}
+{"query":{"op":"local","input":"page down","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"pagedown"}}}
+{"query":{"op":"local","input":"page up","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"pageup"}}}
+{"query":{"op":"local","input":"select all","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+a"}}}
+{"query":{"op":"local","input":"copy selection","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"copy the selection","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"copy selected text","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"bold the selection","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+b"}}}
+{"query":{"op":"local","input":"bold selected text","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+b"}}}
+{"query":{"op":"local","input":"italicize the selection","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+i"}}}
+{"query":{"op":"local","input":"italicize selected text","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+i"}}}
+{"query":{"op":"local","input":"underline the selection","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+u"}}}
+{"query":{"op":"local","input":"underline selected text","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"primary+u"}}}
+{"query":{"op":"local","input":"go back","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"alt+left"}}}
+{"query":{"op":"local","input":"go forward","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"alt+right"}}}
+{"query":{"op":"local","input":"switch apps","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"alt+tab"}}}
+{"query":{"op":"local","input":"scroll to the top","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"ctrl+home"}}}
+{"query":{"op":"local","input":"scroll to the bottom","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"ctrl+end"}}}
+{"query":{"op":"local","input":"start of line","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"home"}}}
+{"query":{"op":"local","input":"end of line","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"end"}}}
+{"query":{"op":"local","input":"select to the start of the line","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"shift+home"}}}
+{"query":{"op":"local","input":"select to the end of the line","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"shift+end"}}}
+{"query":{"op":"local","input":"select previous word","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"ctrl+shift+left"}}}
+{"query":{"op":"local","input":"select next word","language":"en","platform":"linux"},"expected":{"ok":{"action":"press","text":"ctrl+shift+right"}}}
+{"query":{"op":"local","input":"Hey Opensky, can you open Chrome?","language":"en","platform":"win32"},"expected":{"ok":{"action":"open","text":"chrome"}}}
+{"query":{"op":"local","input":"Hey, Open Sky, can you open Chrome?","language":"en","platform":"win32"},"expected":{"ok":{"action":"open","text":"chrome"}}}
+{"query":{"op":"local","input":"Opensky, please open my Downloads folder.","language":"en","platform":"win32"},"expected":{"ok":{"action":"open","text":"downloads"}}}
+{"query":{"op":"local","input":"Open the desktop","language":"en","platform":"win32"},"expected":{"ok":{"action":"open","text":"desktop"}}}
+{"query":{"op":"local","input":"Open my documents","language":"en","platform":"win32"},"expected":{"ok":{"action":"open","text":"documents"}}}
+{"query":{"op":"local","input":"Could you open pictures, please?","language":"en","platform":"win32"},"expected":{"ok":{"action":"open","text":"pictures"}}}
+{"query":{"op":"local","input":"open videos","language":"en","platform":"win32"},"expected":{"ok":{"action":"open","text":"videos"}}}
+{"query":{"op":"local","input":"open ../Documents","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open the chrome folder","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open https://example.com","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"don't open Chrome","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open constructor","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"click and scroll down","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"press enter then click","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll more","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll up if needed","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open downloads and erase them","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"double click the second one","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open my work folder","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"go to the next tab and close it","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"switch to the previous tab if it is open","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"switch to tab 3","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+3"}}}
+{"query":{"op":"local","input":"tab 10","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"go to last tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+9"}}}
+{"query":{"op":"local","input":"press the right arrow key","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"right"}}}
+{"query":{"op":"local","input":"press primary+.","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+."}}}
+{"query":{"op":"local","input":"Right-click","language":"en","platform":"win32"},"expected":{"ok":{"action":"right_click"}}}
+{"query":{"op":"local","input":"Double click","language":"en","platform":"win32"},"expected":{"ok":{"action":"double_click"}}}
+{"query":{"op":"local","input":"Take a screenshot.","language":"en","platform":"win32"},"expected":{"ok":{"action":"copy_region","x":0,"y":0,"w":1000,"h":1000}}}
+{"query":{"op":"local","input":"type Hello,   please?","language":"en","platform":"win32"},"expected":{"ok":{"action":"type","text":"Hello,   please?"}}}
+{"query":{"op":"local","input":"label Already\nDone!","language":"en","platform":"win32"},"expected":{"ok":{"action":"label","text":"Already\nDone!","x":500,"y":400}}}
+{"query":{"op":"local","input":"scroll down 3001","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":3001}}}
+{"query":{"op":"local","input":"scroll up a little bit more","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-200}}}
+{"query":{"op":"local","input":"scroll down a bit","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":200}}}
+{"query":{"op":"local","input":"scroll down again","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"click","language":"en","platform":"win32"},"expected":{"ok":{"action":"click"}}}
+{"query":{"op":"local","input":"record 3 seconds","language":"en","platform":"win32"},"expected":{"ok":{"action":"record","seconds":3}}}
+{"query":{"op":"local","input":"record 16","language":"en","platform":"win32"},"expected":{"ok":{"action":"record","seconds":16}}}
+{"query":{"op":"local","input":"","language":"en","platform":"win32"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll down 0","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":0}}}
+{"query":{"op":"local","input":"go to tab 1","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+1"}}}
+{"query":{"op":"local","input":"  press CTRL + A  ","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"CTRL + A"}}}
+{"query":{"op":"local","input":"Open calculator.   ","language":"en","platform":"win32"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Type  spaced  text","language":"en","platform":"win32"},"expected":{"ok":{"action":"type","text":" spaced  text"}}}
+{"query":{"op":"local","input":"new tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"open a new tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"open new tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"next tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"ctrl+tab"}}}
+{"query":{"op":"local","input":"previous tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"ctrl+shift+tab"}}}
+{"query":{"op":"local","input":"last tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+9"}}}
+{"query":{"op":"local","input":"reopen closed tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+shift+t"}}}
+{"query":{"op":"local","input":"reopen the last tab","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+shift+t"}}}
+{"query":{"op":"local","input":"address bar","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"select the address bar","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"focus the address bar","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"find on page","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+f"}}}
+{"query":{"op":"local","input":"find on this page","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+f"}}}
+{"query":{"op":"local","input":"zoom in","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+="}}}
+{"query":{"op":"local","input":"zoom out","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+-"}}}
+{"query":{"op":"local","input":"reset zoom","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+0"}}}
+{"query":{"op":"local","input":"actual size","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+0"}}}
+{"query":{"op":"local","input":"page down","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"pagedown"}}}
+{"query":{"op":"local","input":"page up","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"pageup"}}}
+{"query":{"op":"local","input":"select all","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+a"}}}
+{"query":{"op":"local","input":"copy selection","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"copy the selection","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"copy selected text","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"bold the selection","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+b"}}}
+{"query":{"op":"local","input":"bold selected text","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+b"}}}
+{"query":{"op":"local","input":"italicize the selection","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+i"}}}
+{"query":{"op":"local","input":"italicize selected text","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+i"}}}
+{"query":{"op":"local","input":"underline the selection","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+u"}}}
+{"query":{"op":"local","input":"underline selected text","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"primary+u"}}}
+{"query":{"op":"local","input":"go back","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"alt+left"}}}
+{"query":{"op":"local","input":"go forward","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"alt+right"}}}
+{"query":{"op":"local","input":"switch apps","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"alt+tab"}}}
+{"query":{"op":"local","input":"scroll to the top","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"ctrl+home"}}}
+{"query":{"op":"local","input":"scroll to the bottom","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"ctrl+end"}}}
+{"query":{"op":"local","input":"start of line","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"home"}}}
+{"query":{"op":"local","input":"end of line","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"end"}}}
+{"query":{"op":"local","input":"select to the start of the line","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"shift+home"}}}
+{"query":{"op":"local","input":"select to the end of the line","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"shift+end"}}}
+{"query":{"op":"local","input":"select previous word","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"ctrl+shift+left"}}}
+{"query":{"op":"local","input":"select next word","language":"en","platform":"win32"},"expected":{"ok":{"action":"press","text":"ctrl+shift+right"}}}
+{"query":{"op":"local","input":"Hey Opensky, can you open Chrome?","language":"en","platform":"darwin"},"expected":{"ok":{"action":"open","text":"chrome"}}}
+{"query":{"op":"local","input":"Hey, Open Sky, can you open Chrome?","language":"en","platform":"darwin"},"expected":{"ok":{"action":"open","text":"chrome"}}}
+{"query":{"op":"local","input":"Opensky, please open my Downloads folder.","language":"en","platform":"darwin"},"expected":{"ok":{"action":"open","text":"downloads"}}}
+{"query":{"op":"local","input":"Open the desktop","language":"en","platform":"darwin"},"expected":{"ok":{"action":"open","text":"desktop"}}}
+{"query":{"op":"local","input":"Open my documents","language":"en","platform":"darwin"},"expected":{"ok":{"action":"open","text":"documents"}}}
+{"query":{"op":"local","input":"Could you open pictures, please?","language":"en","platform":"darwin"},"expected":{"ok":{"action":"open","text":"pictures"}}}
+{"query":{"op":"local","input":"open videos","language":"en","platform":"darwin"},"expected":{"ok":{"action":"open","text":"videos"}}}
+{"query":{"op":"local","input":"open ../Documents","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open the chrome folder","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open https://example.com","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"don't open Chrome","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open constructor","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"click and scroll down","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"press enter then click","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll more","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll up if needed","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open downloads and erase them","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"double click the second one","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"open my work folder","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"go to the next tab and close it","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"switch to the previous tab if it is open","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"switch to tab 3","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+3"}}}
+{"query":{"op":"local","input":"tab 10","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"go to last tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+9"}}}
+{"query":{"op":"local","input":"press the right arrow key","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"right"}}}
+{"query":{"op":"local","input":"press primary+.","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+."}}}
+{"query":{"op":"local","input":"Right-click","language":"en","platform":"darwin"},"expected":{"ok":{"action":"right_click"}}}
+{"query":{"op":"local","input":"Double click","language":"en","platform":"darwin"},"expected":{"ok":{"action":"double_click"}}}
+{"query":{"op":"local","input":"Take a screenshot.","language":"en","platform":"darwin"},"expected":{"ok":{"action":"copy_region","x":0,"y":0,"w":1000,"h":1000}}}
+{"query":{"op":"local","input":"type Hello,   please?","language":"en","platform":"darwin"},"expected":{"ok":{"action":"type","text":"Hello,   please?"}}}
+{"query":{"op":"local","input":"label Already\nDone!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"label","text":"Already\nDone!","x":500,"y":400}}}
+{"query":{"op":"local","input":"scroll down 3001","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":3001}}}
+{"query":{"op":"local","input":"scroll up a little bit more","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-200}}}
+{"query":{"op":"local","input":"scroll down a bit","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":200}}}
+{"query":{"op":"local","input":"scroll down again","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"click","language":"en","platform":"darwin"},"expected":{"ok":{"action":"click"}}}
+{"query":{"op":"local","input":"record 3 seconds","language":"en","platform":"darwin"},"expected":{"ok":{"action":"record","seconds":3}}}
+{"query":{"op":"local","input":"record 16","language":"en","platform":"darwin"},"expected":{"ok":{"action":"record","seconds":16}}}
+{"query":{"op":"local","input":"","language":"en","platform":"darwin"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"scroll down 0","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":0}}}
+{"query":{"op":"local","input":"go to tab 1","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+1"}}}
+{"query":{"op":"local","input":"  press CTRL + A  ","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"CTRL + A"}}}
+{"query":{"op":"local","input":"Open calculator.   ","language":"en","platform":"darwin"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Type  spaced  text","language":"en","platform":"darwin"},"expected":{"ok":{"action":"type","text":" spaced  text"}}}
+{"query":{"op":"local","input":"new tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"open a new tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"open new tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+t"}}}
+{"query":{"op":"local","input":"next tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"ctrl+tab"}}}
+{"query":{"op":"local","input":"previous tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"ctrl+shift+tab"}}}
+{"query":{"op":"local","input":"last tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+9"}}}
+{"query":{"op":"local","input":"reopen closed tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+shift+t"}}}
+{"query":{"op":"local","input":"reopen the last tab","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+shift+t"}}}
+{"query":{"op":"local","input":"address bar","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"select the address bar","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"focus the address bar","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+l"}}}
+{"query":{"op":"local","input":"find on page","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+f"}}}
+{"query":{"op":"local","input":"find on this page","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+f"}}}
+{"query":{"op":"local","input":"zoom in","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+="}}}
+{"query":{"op":"local","input":"zoom out","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+-"}}}
+{"query":{"op":"local","input":"reset zoom","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+0"}}}
+{"query":{"op":"local","input":"actual size","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+0"}}}
+{"query":{"op":"local","input":"page down","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"pagedown"}}}
+{"query":{"op":"local","input":"page up","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"pageup"}}}
+{"query":{"op":"local","input":"select all","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+a"}}}
+{"query":{"op":"local","input":"copy selection","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"copy the selection","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"copy selected text","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+c"}}}
+{"query":{"op":"local","input":"bold the selection","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+b"}}}
+{"query":{"op":"local","input":"bold selected text","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+b"}}}
+{"query":{"op":"local","input":"italicize the selection","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+i"}}}
+{"query":{"op":"local","input":"italicize selected text","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+i"}}}
+{"query":{"op":"local","input":"underline the selection","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+u"}}}
+{"query":{"op":"local","input":"underline selected text","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+u"}}}
+{"query":{"op":"local","input":"go back","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+["}}}
+{"query":{"op":"local","input":"go forward","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+]"}}}
+{"query":{"op":"local","input":"switch apps","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+tab"}}}
+{"query":{"op":"local","input":"scroll to the top","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+up"}}}
+{"query":{"op":"local","input":"scroll to the bottom","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+down"}}}
+{"query":{"op":"local","input":"start of line","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+left"}}}
+{"query":{"op":"local","input":"end of line","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+right"}}}
+{"query":{"op":"local","input":"select to the start of the line","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+shift+left"}}}
+{"query":{"op":"local","input":"select to the end of the line","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"primary+shift+right"}}}
+{"query":{"op":"local","input":"select previous word","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"alt+shift+left"}}}
+{"query":{"op":"local","input":"select next word","language":"en","platform":"darwin"},"expected":{"ok":{"action":"press","text":"alt+shift+right"}}}
+{"query":{"op":"local","input":"Rollees op","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rollees op。  ","language":"af","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Blaai op","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Blaai op。  ","language":"af","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rollees af","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Rollees af。  ","language":"af","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Blaai af","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Blaai af。  ","language":"af","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Maak die blaaier oop","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Maak die blaaier oop。  ","language":"af","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Maak die sakrekenaar oop","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Maak die sakrekenaar oop。  ","language":"af","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ወደ ላይ ሸብልል","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ወደ ላይ ሸብልል。  ","language":"am","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ወደ ታች ሸብልል","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ወደ ታች ሸብልል。  ","language":"am","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"አሳሹን ክፈት","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"አሳሹን ክፈት。  ","language":"am","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ካልኩሌተር ክፈት","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ካልኩሌተር ክፈት。  ","language":"am","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"مرر للأعلى","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"مرر للأعلى。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"مرر لأعلى","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"مرر لأعلى。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"مرر إلى الأعلى","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"مرر إلى الأعلى。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"اصعد للأعلى","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"اصعد للأعلى。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"مرر للأسفل","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"مرر للأسفل。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"مرر لأسفل","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"مرر لأسفل。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"مرر إلى الأسفل","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"مرر إلى الأسفل。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"انزل للأسفل","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"انزل للأسفل。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"افتح المتصفح","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"افتح المتصفح。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"افتح الآلة الحاسبة","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"افتح الآلة الحاسبة。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"افتح الحاسبة","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"افتح الحاسبة。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"افتح الالة الحاسبة","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"افتح الالة الحاسبة。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"إفتح الآلة الحاسبة","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"إفتح الآلة الحاسبة。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"إفتح الحاسبة","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"إفتح الحاسبة。  ","language":"ar","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Yuxarı sürüşdür","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yuxarı sürüşdür。  ","language":"az","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Aşağı sürüşdür","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Aşağı sürüşdür。  ","language":"az","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Brauzeri aç","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Brauzeri aç。  ","language":"az","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Kalkulyatoru aç","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Kalkulyatoru aç。  ","language":"az","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Превърти нагоре","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Превърти нагоре。  ","language":"bg","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Превърти надолу","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Превърти надолу。  ","language":"bg","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Отвори браузъра","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Отвори браузъра。  ","language":"bg","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Отвори калкулатора","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Отвори калкулатора。  ","language":"bg","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"উপরে স্ক্রল করো","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"উপরে স্ক্রল করো。  ","language":"bn","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"উপরে স্ক্রল করুন","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"উপরে স্ক্রল করুন。  ","language":"bn","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"নিচে স্ক্রল করো","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"নিচে স্ক্রল করো。  ","language":"bn","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"নিচে স্ক্রল করুন","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"নিচে স্ক্রল করুন。  ","language":"bn","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ব্রাউজার খোলো","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ব্রাউজার খোলো。  ","language":"bn","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ব্রাউজার খুলুন","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ব্রাউজার খুলুন。  ","language":"bn","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ক্যালকুলেটর খোলো","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ক্যালকুলেটর খোলো。  ","language":"bn","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ক্যালকুলেটর খুলুন","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ক্যালকুলেটর খুলুন。  ","language":"bn","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Desplaça’t cap amunt","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desplaça’t cap amunt。  ","language":"ca","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desplaça’t cap avall","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Desplaça’t cap avall。  ","language":"ca","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Obre el navegador","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Obre el navegador。  ","language":"ca","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Obre la calculadora","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Obre la calculadora。  ","language":"ca","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Přejdi nahoru","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Přejdi nahoru。  ","language":"cs","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Posuň stránku nahoru","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Posuň stránku nahoru。  ","language":"cs","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Přejdi dolů","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Přejdi dolů。  ","language":"cs","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Posuň stránku dolů","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Posuň stránku dolů。  ","language":"cs","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Otevři prohlížeč","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otevři prohlížeč。  ","language":"cs","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otevři kalkulačku","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Otevři kalkulačku。  ","language":"cs","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Rul op","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rul op。  ","language":"da","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rul ned","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Rul ned。  ","language":"da","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Åbn browseren","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Åbn browseren。  ","language":"da","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Åbn lommeregneren","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Åbn lommeregneren。  ","language":"da","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Scrolle nach oben","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scrolle nach oben。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scroll nach oben","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scroll nach oben。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Nach oben scrollen","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Nach oben scrollen。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scrolle nach unten","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scrolle nach unten。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scroll nach unten","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scroll nach unten。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Nach unten scrollen","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Nach unten scrollen。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Öffne den Browser","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Öffne den Browser。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Browser öffnen","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Browser öffnen。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Öffne den Taschenrechner","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Öffne den Taschenrechner。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Rechner öffnen","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Rechner öffnen。  ","language":"de","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Κάνε κύλιση προς τα πάνω","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Κάνε κύλιση προς τα πάνω。  ","language":"el","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Κύλιση προς τα πάνω","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Κύλιση προς τα πάνω。  ","language":"el","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Κάνε κύλιση προς τα κάτω","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Κάνε κύλιση προς τα κάτω。  ","language":"el","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Κύλιση προς τα κάτω","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Κύλιση προς τα κάτω。  ","language":"el","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Άνοιξε το πρόγραμμα περιήγησης","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Άνοιξε το πρόγραμμα περιήγησης。  ","language":"el","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Άνοιξε την αριθμομηχανή","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Άνοιξε την αριθμομηχανή。  ","language":"el","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Scroll up","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scroll up。  ","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scroll down","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scroll down。  ","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Open browser","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Open browser。  ","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Open calculator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Open calculator。  ","language":"en","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Desplázate hacia arriba","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desplázate hacia arriba。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desplázate arriba","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desplázate arriba。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desplaza hacia arriba","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desplaza hacia arriba。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Sube la página","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Sube la página。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desplázate hacia abajo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Desplázate hacia abajo。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Desplázate abajo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Desplázate abajo。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Desplaza hacia abajo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Desplaza hacia abajo。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Baja la página","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Baja la página。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Abre el navegador","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abre el navegador。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abre la calculadora","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Abre la calculadora。  ","language":"es","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Keri üles","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Keri üles。  ","language":"et","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Keri alla","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Keri alla。  ","language":"et","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Ava brauser","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Ava brauser。  ","language":"et","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Ava kalkulaator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Ava kalkulaator。  ","language":"et","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"به بالا برو","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"به بالا برو。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"به بالا پیمایش کن","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"به بالا پیمایش کن。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"به بالا اسکرول کن","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"به بالا اسکرول کن。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"به پایین برو","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"به پایین برو。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"به پایین پیمایش کن","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"به پایین پیمایش کن。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"به پایین اسکرول کن","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"به پایین اسکرول کن。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"مرورگر را باز کن","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"مرورگر را باز کن。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ماشین حساب را باز کن","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ماشین حساب را باز کن。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ماشین‌حساب را باز کن","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ماشین‌حساب را باز کن。  ","language":"fa","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Vieritä ylös","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Vieritä ylös。  ","language":"fi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Vieritä alas","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Vieritä alas。  ","language":"fi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Avaa selain","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Avaa selain。  ","language":"fi","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Avaa laskin","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Avaa laskin。  ","language":"fi","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Mag-scroll pataas","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Mag-scroll pataas。  ","language":"fil","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Mag-scroll pababa","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Mag-scroll pababa。  ","language":"fil","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Buksan ang browser","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buksan ang browser。  ","language":"fil","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buksan ang calculator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Buksan ang calculator。  ","language":"fil","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Défile vers le haut","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Défile vers le haut。  ","language":"fr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Fais défiler vers le haut","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Fais défiler vers le haut。  ","language":"fr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Faites défiler vers le haut","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Faites défiler vers le haut。  ","language":"fr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Défile vers le bas","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Défile vers le bas。  ","language":"fr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Fais défiler vers le bas","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Fais défiler vers le bas。  ","language":"fr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Faites défiler vers le bas","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Faites défiler vers le bas。  ","language":"fr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Ouvre le navigateur","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Ouvre le navigateur。  ","language":"fr","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Ouvre la calculatrice","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Ouvre la calculatrice。  ","language":"fr","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ઉપર સ્ક્રોલ કરો","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ઉપર સ્ક્રોલ કરો。  ","language":"gu","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"નીચે સ્ક્રોલ કરો","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"નીચે સ્ક્રોલ કરો。  ","language":"gu","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"બ્રાઉઝર ખોલો","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"બ્રાઉઝર ખોલો。  ","language":"gu","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"કેલ્ક્યુલેટર ખોલો","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"કેલ્ક્યુલેટર ખોલો。  ","language":"gu","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Gungura sama","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Gungura sama。  ","language":"ha","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Gungura ƙasa","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Gungura ƙasa。  ","language":"ha","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Gungura kasa","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Gungura kasa。  ","language":"ha","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Buɗe burauza","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buɗe burauza。  ","language":"ha","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buɗe kalkuleta","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Buɗe kalkuleta。  ","language":"ha","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Bude kalkuleta","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Bude kalkuleta。  ","language":"ha","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"גלול למעלה","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"גלול למעלה。  ","language":"he","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"גלול למטה","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"גלול למטה。  ","language":"he","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"פתח את הדפדפן","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"פתח את הדפדפן。  ","language":"he","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"פתח את המחשבון","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"פתח את המחשבון。  ","language":"he","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ऊपर स्क्रॉल करो","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ऊपर स्क्रॉल करो。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ऊपर स्क्रॉल करें","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ऊपर स्क्रॉल करें。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ऊपर स्क्रोल करो","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ऊपर स्क्रोल करो。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"नीचे स्क्रॉल करो","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"नीचे स्क्रॉल करो。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"नीचे स्क्रॉल करें","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"नीचे स्क्रॉल करें。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"नीचे स्क्रोल करो","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"नीचे स्क्रोल करो。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ब्राउज़र खोलो","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ब्राउज़र खोलो。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ब्राउजर खोलो","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ब्राउजर खोलो。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ब्राउज़र खोलें","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ब्राउज़र खोलें。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"कैलकुलेटर खोलो","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"कैलकुलेटर खोलो。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"कैलकुलेटर खोलें","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"कैलकुलेटर खोलें。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"कैलकुलेटर खोल दो","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"कैलकुलेटर खोल दो。  ","language":"hi","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Pomakni se gore","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pomakni se gore。  ","language":"hr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pomakni se dolje","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Pomakni se dolje。  ","language":"hr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Otvori preglednik","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otvori preglednik。  ","language":"hr","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otvori kalkulator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Otvori kalkulator。  ","language":"hr","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Görgess felfelé","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Görgess felfelé。  ","language":"hu","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Görgess fel","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Görgess fel。  ","language":"hu","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Görgess lefelé","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Görgess lefelé。  ","language":"hu","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Görgess le","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Görgess le。  ","language":"hu","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Nyisd meg a böngészőt","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Nyisd meg a böngészőt。  ","language":"hu","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Nyisd meg a számológépet","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Nyisd meg a számológépet。  ","language":"hu","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Gulir ke atas","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Gulir ke atas。  ","language":"id","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Gulir naik","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Gulir naik。  ","language":"id","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Gulir ke bawah","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Gulir ke bawah。  ","language":"id","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Gulir turun","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Gulir turun。  ","language":"id","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Buka peramban","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buka peramban。  ","language":"id","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buka browser","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buka browser。  ","language":"id","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buka kalkulator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Buka kalkulator。  ","language":"id","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Pịgharịa gaa n’elu","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pịgharịa gaa n’elu。  ","language":"ig","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pịgharịa gaa na ala","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Pịgharịa gaa na ala。  ","language":"ig","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Mepee ihe nchọgharị","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Mepee ihe nchọgharị。  ","language":"ig","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Mepee kalkuleto","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Mepee kalkuleto。  ","language":"ig","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Scorri in alto","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scorri in alto。  ","language":"it","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scorri verso l’alto","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scorri verso l’alto。  ","language":"it","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scorri su","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scorri su。  ","language":"it","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scorri in basso","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scorri in basso。  ","language":"it","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scorri verso il basso","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scorri verso il basso。  ","language":"it","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scorri giù","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scorri giù。  ","language":"it","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Apri il browser","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Apri il browser。  ","language":"it","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Apri la calcolatrice","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Apri la calcolatrice。  ","language":"it","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"上にスクロール","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"上にスクロール。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"上にスクロールして","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"上にスクロールして。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"上へスクロールして","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"上へスクロールして。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"下にスクロール","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"下にスクロール。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"下にスクロールして","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"下にスクロールして。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"下へスクロールして","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"下へスクロールして。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ブラウザを開いて","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ブラウザを開いて。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ブラウザーを開いて","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ブラウザーを開いて。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"電卓を開いて","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"電卓を開いて。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"電卓を開く","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"電卓を開く。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"電卓を開いてください","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"電卓を開いてください。  ","language":"ja","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Жоғары айналдыр","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Жоғары айналдыр。  ","language":"kk","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Төмен айналдыр","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Төмен айналдыр。  ","language":"kk","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Браузерді аш","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Браузерді аш。  ","language":"kk","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Калькуляторды аш","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Калькуляторды аш。  ","language":"kk","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ಮೇಲೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ಮೇಲೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ。  ","language":"kn","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ಕೆಳಗೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ಕೆಳಗೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ。  ","language":"kn","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ಬ್ರೌಸರ್ ತೆರೆಯಿರಿ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ಬ್ರೌಸರ್ ತೆರೆಯಿರಿ。  ","language":"kn","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ಕ್ಯಾಲ್ಕುಲೇಟರ್ ತೆರೆಯಿರಿ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ಕ್ಯಾಲ್ಕುಲೇಟರ್ ತೆರೆಯಿರಿ。  ","language":"kn","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"위로 스크롤","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"위로 스크롤。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"위로 스크롤해 줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"위로 스크롤해 줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"위로 스크롤해줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"위로 스크롤해줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"아래로 스크롤","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"아래로 스크롤。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"아래로 스크롤해 줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"아래로 스크롤해 줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"아래로 스크롤해줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"아래로 스크롤해줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"브라우저 열어 줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"브라우저 열어 줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"브라우저 열어줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"브라우저 열어줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"계산기 열어 줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"계산기 열어 줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"계산기 열어줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"계산기 열어줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"계산기를 열어줘","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"계산기를 열어줘。  ","language":"ko","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Slink aukštyn","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Slink aukštyn。  ","language":"lt","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Slink žemyn","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Slink žemyn。  ","language":"lt","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Atidaryk naršyklę","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Atidaryk naršyklę。  ","language":"lt","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Atidaryk skaičiuotuvą","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Atidaryk skaičiuotuvą。  ","language":"lt","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Ritini uz augšu","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Ritini uz augšu。  ","language":"lv","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Ritini uz leju","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Ritini uz leju。  ","language":"lv","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Atver pārlūku","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Atver pārlūku。  ","language":"lv","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Atver kalkulatoru","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Atver kalkulatoru。  ","language":"lv","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Ahodino miakatra","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Ahodino miakatra。  ","language":"mg","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Ahodino midina","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Ahodino midina。  ","language":"mg","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Sokafy ny navigateur","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Sokafy ny navigateur。  ","language":"mg","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Sokafy ny milina fanaovana kajy","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Sokafy ny milina fanaovana kajy。  ","language":"mg","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"മുകളിലേക്ക് സ്ക്രോൾ ചെയ്യൂ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"മുകളിലേക്ക് സ്ക്രോൾ ചെയ്യൂ。  ","language":"ml","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"താഴേക്ക് സ്ക്രോൾ ചെയ്യൂ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"താഴേക്ക് സ്ക്രോൾ ചെയ്യൂ。  ","language":"ml","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ബ്രൗസർ തുറക്കൂ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ബ്രൗസർ തുറക്കൂ。  ","language":"ml","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"കാൽക്കുലേറ്റർ തുറക്കൂ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"കാൽക്കുലേറ്റർ തുറക്കൂ。  ","language":"ml","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"वर स्क्रोल करा","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"वर स्क्रोल करा。  ","language":"mr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"खाली स्क्रोल करा","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"खाली स्क्रोल करा。  ","language":"mr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ब्राउझर उघडा","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ब्राउझर उघडा。  ","language":"mr","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"कॅल्क्युलेटर उघडा","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"कॅल्क्युलेटर उघडा。  ","language":"mr","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Tatal ke atas","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Tatal ke atas。  ","language":"ms","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Tatal ke bawah","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Tatal ke bawah。  ","language":"ms","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Buka pelayar","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buka pelayar。  ","language":"ms","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Buka kalkulator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Buka kalkulator。  ","language":"ms","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Rull opp","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rull opp。  ","language":"nb","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Bla opp","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Bla opp。  ","language":"nb","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rull ned","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Rull ned。  ","language":"nb","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Bla ned","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Bla ned。  ","language":"nb","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Åpne nettleseren","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Åpne nettleseren。  ","language":"nb","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Åpne kalkulatoren","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Åpne kalkulatoren。  ","language":"nb","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"माथि स्क्रोल गर्नुहोस्","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"माथि स्क्रोल गर्नुहोस्。  ","language":"ne","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"तल स्क्रोल गर्नुहोस्","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"तल स्क्रोल गर्नुहोस्。  ","language":"ne","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ब्राउजर खोल्नुहोस्","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ब्राउजर खोल्नुहोस्。  ","language":"ne","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"क्याल्कुलेटर खोल्नुहोस्","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"क्याल्कुलेटर खोल्नुहोस्。  ","language":"ne","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Scroll omhoog","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scroll omhoog。  ","language":"nl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scroll naar boven","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scroll naar boven。  ","language":"nl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Scroll omlaag","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scroll omlaag。  ","language":"nl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scroll naar beneden","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Scroll naar beneden。  ","language":"nl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Open de browser","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Open de browser。  ","language":"nl","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Open de rekenmachine","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Open de rekenmachine。  ","language":"nl","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ਉੱਪਰ ਸਕ੍ਰੋਲ ਕਰੋ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ਉੱਪਰ ਸਕ੍ਰੋਲ ਕਰੋ。  ","language":"pa","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰੋ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰੋ。  ","language":"pa","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"ਬ੍ਰਾਊਜ਼ਰ ਖੋਲ੍ਹੋ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ਬ੍ਰਾਊਜ਼ਰ ਖੋਲ੍ਹੋ。  ","language":"pa","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"ਕੈਲਕੁਲੇਟਰ ਖੋਲ੍ਹੋ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"ਕੈਲਕੁਲੇਟਰ ਖੋਲ੍ਹੋ。  ","language":"pa","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Przewiń w górę","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Przewiń w górę。  ","language":"pl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Przewiń stronę w górę","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Przewiń stronę w górę。  ","language":"pl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Przewiń w dół","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Przewiń w dół。  ","language":"pl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Przewiń stronę w dół","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Przewiń stronę w dół。  ","language":"pl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Otwórz przeglądarkę","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otwórz przeglądarkę。  ","language":"pl","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otwórz kalkulator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Otwórz kalkulator。  ","language":"pl","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Role para cima","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Role para cima。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rola para cima","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rola para cima。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desloca para cima","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Desloca para cima。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Role para baixo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Role para baixo。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Rola para baixo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Rola para baixo。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Desloca para baixo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Desloca para baixo。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Abra o navegador","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abra o navegador。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abre o navegador","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abre o navegador。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abra a calculadora","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Abra a calculadora。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Abre a calculadora","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Abre a calculadora。  ","language":"pt","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Role para cima","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Role para cima。  ","language":"pt-BR","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rola para cima","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rola para cima。  ","language":"pt-BR","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Role para baixo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Role para baixo。  ","language":"pt-BR","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Rola para baixo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Rola para baixo。  ","language":"pt-BR","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Abra o navegador","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abra o navegador。  ","language":"pt-BR","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abre o navegador","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abre o navegador。  ","language":"pt-BR","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Abra a calculadora","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Abra a calculadora。  ","language":"pt-BR","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Abre a calculadora","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Abre a calculadora。  ","language":"pt-BR","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Derulează în sus","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Derulează în sus。  ","language":"ro","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Derulează în jos","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Derulează în jos。  ","language":"ro","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Deschide browserul","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Deschide browserul。  ","language":"ro","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Deschide calculatorul","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Deschide calculatorul。  ","language":"ro","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Прокрути вверх","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Прокрути вверх。  ","language":"ru","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Прокрути страницу вверх","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Прокрути страницу вверх。  ","language":"ru","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Листай вверх","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Листай вверх。  ","language":"ru","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Прокрути вниз","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Прокрути вниз。  ","language":"ru","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Прокрути страницу вниз","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Прокрути страницу вниз。  ","language":"ru","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Листай вниз","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Листай вниз。  ","language":"ru","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Открой браузер","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Открой браузер。  ","language":"ru","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Открой калькулятор","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Открой калькулятор。  ","language":"ru","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Posuň stránku nahor","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Posuň stránku nahor。  ","language":"sk","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Posuň stránku nadol","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Posuň stránku nadol。  ","language":"sk","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Otvor prehliadač","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otvor prehliadač。  ","language":"sk","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otvor kalkulačku","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Otvor kalkulačku。  ","language":"sk","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Pomakni se navzgor","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pomakni se navzgor。  ","language":"sl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pomakni se navzdol","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Pomakni se navzdol。  ","language":"sl","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Odpri brskalnik","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Odpri brskalnik。  ","language":"sl","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Odpri kalkulator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Odpri kalkulator。  ","language":"sl","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Kor u rog","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Kor u rog。  ","language":"so","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Hoos u rog","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Hoos u rog。  ","language":"so","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Fur biraawsarka","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Fur biraawsarka。  ","language":"so","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Fur xisaabiyaha","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Fur xisaabiyaha。  ","language":"so","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Помери се нагоре","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Помери се нагоре。  ","language":"sr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Помери се надоле","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Помери се надоле。  ","language":"sr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Отвори прегледач","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Отвори прегледач。  ","language":"sr","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Отвори калкулатор","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Отвори калкулатор。  ","language":"sr","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Pomeri se nagore","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pomeri se nagore。  ","language":"sr-Latn","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pomeri se nadole","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Pomeri se nadole。  ","language":"sr-Latn","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Otvori pregledač","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otvori pregledač。  ","language":"sr-Latn","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Otvori kalkulator","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Otvori kalkulator。  ","language":"sr-Latn","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Rulla uppåt","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rulla uppåt。  ","language":"sv","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Skrolla upp","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Skrolla upp。  ","language":"sv","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Rulla nedåt","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Rulla nedåt。  ","language":"sv","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Skrolla ner","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Skrolla ner。  ","language":"sv","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Öppna webbläsaren","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Öppna webbläsaren。  ","language":"sv","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Öppna miniräknaren","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Öppna miniräknaren。  ","language":"sv","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Sogeza juu","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Sogeza juu。  ","language":"sw","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Sogeza ukurasa juu","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Sogeza ukurasa juu。  ","language":"sw","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Sogeza chini","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Sogeza chini。  ","language":"sw","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Sogeza ukurasa chini","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Sogeza ukurasa chini。  ","language":"sw","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Fungua kivinjari","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Fungua kivinjari。  ","language":"sw","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Fungua kikokotoo","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Fungua kikokotoo。  ","language":"sw","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"மேலே உருட்டு","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"மேலே உருட்டு。  ","language":"ta","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"மேலே ஸ்க்ரோல் செய்","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"மேலே ஸ்க்ரோல் செய்。  ","language":"ta","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"கீழே உருட்டு","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"கீழே உருட்டு。  ","language":"ta","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"கீழே ஸ்க்ரோல் செய்","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"கீழே ஸ்க்ரோல் செய்。  ","language":"ta","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"உலாவியைத் திற","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"உலாவியைத் திற。  ","language":"ta","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"கணிப்பானைத் திற","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"கணிப்பானைத் திற。  ","language":"ta","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"పైకి స్క్రోల్ చేయి","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"పైకి స్క్రోల్ చేయి。  ","language":"te","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"కిందికి స్క్రోల్ చేయి","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"కిందికి స్క్రోల్ చేయి。  ","language":"te","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"బ్రౌజర్ తెరువు","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"బ్రౌజర్ తెరువు。  ","language":"te","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"కాలిక్యులేటర్ తెరువు","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"కాలిక్యులేటర్ తెరువు。  ","language":"te","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"เลื่อนขึ้น","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"เลื่อนขึ้น。  ","language":"th","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"เลื่อนหน้าขึ้น","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"เลื่อนหน้าขึ้น。  ","language":"th","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"เลื่อนลง","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"เลื่อนลง。  ","language":"th","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"เลื่อนหน้าลง","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"เลื่อนหน้าลง。  ","language":"th","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"เปิดเบราว์เซอร์","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"เปิดเบราว์เซอร์。  ","language":"th","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"เปิดเครื่องคิดเลข","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"เปิดเครื่องคิดเลข。  ","language":"th","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Yukarı kaydır","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yukarı kaydır。  ","language":"tr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yukarıya kaydır","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yukarıya kaydır。  ","language":"tr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Aşağı kaydır","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Aşağı kaydır。  ","language":"tr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Aşağıya kaydır","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Aşağıya kaydır。  ","language":"tr","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Tarayıcıyı aç","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Tarayıcıyı aç。  ","language":"tr","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Hesap makinesini aç","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Hesap makinesini aç。  ","language":"tr","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Прокрути вгору","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Прокрути вгору。  ","language":"uk","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Прокрути сторінку вгору","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Прокрути сторінку вгору。  ","language":"uk","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Прокрути вниз","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Прокрути вниз。  ","language":"uk","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Прокрути сторінку вниз","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Прокрути сторінку вниз。  ","language":"uk","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Відкрий браузер","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Відкрий браузер。  ","language":"uk","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Відкрий калькулятор","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Відкрий калькулятор。  ","language":"uk","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"اوپر اسکرول کرو","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"اوپر اسکرول کرو。  ","language":"ur","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"اوپر سکرول کریں","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"اوپر سکرول کریں。  ","language":"ur","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"نیچے اسکرول کرو","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"نیچے اسکرول کرو。  ","language":"ur","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"نیچے سکرول کریں","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"نیچے سکرول کریں。  ","language":"ur","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"براؤزر کھولو","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"براؤزر کھولو。  ","language":"ur","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"کیلکولیٹر کھولو","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"کیلکولیٹر کھولو。  ","language":"ur","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Yuqoriga aylantir","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yuqoriga aylantir。  ","language":"uz","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Pastga aylantir","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Pastga aylantir。  ","language":"uz","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Brauzerni och","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Brauzerni och。  ","language":"uz","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Kalkulyatorni och","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Kalkulyatorni och。  ","language":"uz","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Cuộn lên","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Cuộn lên。  ","language":"vi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Cuộn trang lên","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Cuộn trang lên。  ","language":"vi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Cuộn xuống","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Cuộn xuống。  ","language":"vi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Cuộn trang xuống","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Cuộn trang xuống。  ","language":"vi","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Mở trình duyệt","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Mở trình duyệt。  ","language":"vi","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Mở máy tính","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Mở máy tính。  ","language":"vi","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Skrolela phezulu","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Skrolela phezulu。  ","language":"xh","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Skrolela ezantsi","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Skrolela ezantsi。  ","language":"xh","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Vula ibhrawuza","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Vula ibhrawuza。  ","language":"xh","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Vula isixhobo sokubala","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Vula isixhobo sokubala。  ","language":"xh","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Yi lọ sí òkè","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yi lọ sí òkè。  ","language":"yo","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yi lọ si oke","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yi lọ si oke。  ","language":"yo","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Yi lọ sí ìsàlẹ̀","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Yi lọ sí ìsàlẹ̀。  ","language":"yo","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Yi lọ si isalẹ","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Yi lọ si isalẹ。  ","language":"yo","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Ṣí aṣàwákiri","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Ṣí aṣàwákiri。  ","language":"yo","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Ṣí ẹ̀rọ ìṣirò","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Ṣí ẹ̀rọ ìṣirò。  ","language":"yo","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"向上碌","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向上碌。  ","language":"yue","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"碌上去","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"碌上去。  ","language":"yue","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向下碌","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"向下碌。  ","language":"yue","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"碌落去","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"碌落去。  ","language":"yue","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"打開瀏覽器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"打開瀏覽器。  ","language":"yue","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"打開計數機","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打開計數機。  ","language":"yue","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"開計數機","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"開計數機。  ","language":"yue","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"向上滚动","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向上滚动。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"往上滚动","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"往上滚动。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"往上滚","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"往上滚。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"上滑","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"上滑。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向上滾動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向上滾動。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"往上滾動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"往上滾動。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向下滚动","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"向下滚动。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"往下滚动","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"往下滚动。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"往下滚","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"往下滚。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"下滑","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"下滑。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"向下滾動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"向下滾動。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"往下滾動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"往下滾動。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"打开浏览器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"打开浏览器。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"打開瀏覽器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"打開瀏覽器。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"打开计算器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打开计算器。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打開計算器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打開計算器。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打開計算機","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打開計算機。  ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"向上捲動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向上捲動。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向上滾動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向上滾動。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"往上捲動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"往上捲動。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"向下捲動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"向下捲動。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"向下滾動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"向下滾動。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"往下捲動","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"往下捲動。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"打開瀏覽器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"打開瀏覽器。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"開啟瀏覽器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"開啟瀏覽器。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"打開計算機","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打開計算機。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打開計算器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打開計算器。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"開啟計算機","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"開啟計算機。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打开计算器","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"打开计算器。  ","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Skrolela phezulu","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Skrolela phezulu。  ","language":"zu","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-600}}}
+{"query":{"op":"local","input":"Skrolela phansi","language":"auto","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Skrolela phansi。  ","language":"zu","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"Vula isiphequluli","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Vula isiphequluli。  ","language":"zu","platform":"linux"},"expected":{"ok":{"action":"open","text":"browser"}}}
+{"query":{"op":"local","input":"Vula isibali","language":"auto","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Vula isibali。  ","language":"zu","platform":"linux"},"expected":{"ok":{"action":"open","text":"calculator"}}}
+{"query":{"op":"local","input":"Desplázate hacia abajo.","language":"zh-Hans","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"向下滚动。   ","language":"zh-Hans","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"向下捲動。　","language":"zh-Hant","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"local","input":"No te desplaces; desplázate hacia abajo.","language":"es","platform":"linux"},"expected":{"ok":null}}
+{"query":{"op":"local","input":"Desplázate hacia abajo.","language":"invalid","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":600}}}
+{"query":{"op":"validate","steps":null},"expected":{"error":"Expected 1–8 actions"}}
+{"query":{"op":"validate","steps":{}},"expected":{"error":"Expected 1–8 actions"}}
+{"query":{"op":"validate","steps":[]},"expected":{"error":"Expected 1–8 actions"}}
+{"query":{"op":"validate","steps":[{"action":"wait"},{"action":"wait"},{"action":"wait"},{"action":"wait"},{"action":"wait"},{"action":"wait"},{"action":"wait"},{"action":"wait"},{"action":"wait"}]},"expected":{"error":"Expected 1–8 actions"}}
+{"query":{"op":"validate","steps":[{}]},"expected":{"error":"Unsupported action"}}
+{"query":{"op":"validate","steps":[null]},"expected":{"error":"Unsupported action"}}
+{"query":{"op":"validate","steps":[{"action":"open","text":"calculator"}]},"expected":{"ok":[{"action":"open","text":"calculator"}]}}
+{"query":{"op":"validate","steps":[{"action":"open","text":"/tmp"}]},"expected":{"error":"Unsupported app"}}
+{"query":{"op":"validate","steps":[{"action":"type","text":""}]},"expected":{"error":"Invalid text"}}
+{"query":{"op":"validate","steps":[{"action":"type","text":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}]},"expected":{"error":"Invalid text"}}
+{"query":{"op":"validate","steps":[{"action":"scroll","dy":3000}]},"expected":{"ok":[{"action":"scroll","dy":3000}]}}
+{"query":{"op":"validate","steps":[{"action":"scroll","dy":-3001}]},"expected":{"error":"Invalid scroll amount"}}
+{"query":{"op":"validate","steps":[{"action":"scroll","dy":1.5}]},"expected":{"error":"Invalid scroll amount"}}
+{"query":{"op":"validate","steps":[{"action":"scroll","dy":"20"}]},"expected":{"error":"Invalid scroll amount"}}
+{"query":{"op":"validate","steps":[{"action":"record","seconds":15}]},"expected":{"ok":[{"action":"record","seconds":15}]}}
+{"query":{"op":"validate","steps":[{"action":"record","seconds":16}]},"expected":{"error":"Record 1–15 seconds"}}
+{"query":{"op":"validate","steps":[{"action":"click"}]},"expected":{"ok":[{"action":"click"}]}}
+{"query":{"op":"validate","steps":[{"action":"move","x":0,"y":1000}]},"expected":{"ok":[{"action":"move","x":0,"y":1000}]}}
+{"query":{"op":"validate","steps":[{"action":"move","x":1001,"y":1}]},"expected":{"error":"Invalid position"}}
+{"query":{"op":"validate","steps":[{"action":"click","x":1}]},"expected":{"error":"Invalid position"}}
+{"query":{"op":"validate","steps":[{"action":"box","x":500,"y":500,"w":500,"h":500}]},"expected":{"ok":[{"action":"box","x":500,"y":500,"w":500,"h":500}]}}
+{"query":{"op":"validate","steps":[{"action":"box","x":500,"y":500,"w":501,"h":500}]},"expected":{"error":"Invalid region"}}
+{"query":{"op":"validate","steps":[{"action":"box","x":0,"y":0,"w":0,"h":2}]},"expected":{"error":"Invalid region"}}
+{"query":{"op":"validate","steps":[{"action":"wait"}]},"expected":{"ok":[{"action":"wait"}]}}
+{"query":{"op":"gateway","input":"https://gateway.example.com/v1"},"expected":{"ok":"https://gateway.example.com/v1"}}
+{"query":{"op":"gateway","input":" https://gateway.example.com/v1/chat/completions/ "},"expected":{"ok":"https://gateway.example.com/v1"}}
+{"query":{"op":"gateway","input":"http://localhost:11434/v1/"},"expected":{"ok":"http://localhost:11434/v1"}}
+{"query":{"op":"gateway","input":"http://127.0.0.1:8000"},"expected":{"ok":"http://127.0.0.1:8000"}}
+{"query":{"op":"gateway","input":"http://[::1]:8000/v1"},"expected":{"ok":"http://[::1]:8000/v1"}}
+{"query":{"op":"gateway","input":"http://example.com"},"expected":{"error":"Use HTTPS for remote gateways. HTTP is only allowed on this computer."}}
+{"query":{"op":"gateway","input":"https://user:pass@example.com/v1"},"expected":{"error":"Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment."}}
+{"query":{"op":"gateway","input":"https://example.com/v1?a=1"},"expected":{"error":"Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment."}}
+{"query":{"op":"gateway","input":"https://example.com/v1#x"},"expected":{"error":"Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment."}}
+{"query":{"op":"gateway","input":"https://example.com/v1/chat/completions/chat/completions"},"expected":{"error":"Enter the base URL without repeated /chat/completions paths."}}
+{"query":{"op":"gateway","input":"https://EXAMPLE.com:443"},"expected":{"ok":"https://example.com"}}
+{"query":{"op":"gateway","input":"ftp://example.com"},"expected":{"error":"Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment."}}
+{"query":{"op":"gateway","input":"https:///example.com"},"expected":{"error":"Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment."}}
+{"query":{"op":"gateway","input":"https://example.com/a/../v1"},"expected":{"ok":"https://example.com/v1"}}
+{"query":{"op":"gateway","input":"https://example.com/a b"},"expected":{"error":"Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment."}}
+{"query":{"op":"gateway","input":"https://example.com//chat/completions"},"expected":{"ok":"https://example.com"}}
+{"query":{"op":"gateway","input":""},"expected":{"error":"Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment."}}

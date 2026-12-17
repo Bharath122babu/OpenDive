@@ -1,0 +1,5 @@
+cargo missing
+rustc missing
+rust-anything missing
+curl: (6) Could not resolve host: static.rust-lang.org
+curl: (28) Resolving timed out after 5001 milliseconds

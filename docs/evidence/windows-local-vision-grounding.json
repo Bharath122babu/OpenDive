@@ -1,0 +1,91 @@
+{
+  "model": "qwen3-vl-2b-q4-k-m",
+  "seed": 206,
+  "max_edge": 768,
+  "expected_cases": 8,
+  "correct": 0,
+  "completed_cases": 8,
+  "not_run": 0,
+  "p50_ms": 15046.845,
+  "p95_ms": 15072.91,
+  "usage": {
+    "calls": 8,
+    "image_bytes": 103919,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "unknown_usage": 8,
+    "last_ms": 15035.0,
+    "request_bytes": 149174,
+    "reserved_output_tokens": 1536,
+    "reported_cost_credits": 0,
+    "cost_reports": 0
+  },
+  "estimated_usd": null,
+  "rows": [
+    {
+      "case": 0,
+      "kind": "exact",
+      "image_bytes": 12971,
+      "result": "error",
+      "error": "Provider transport or response error; check configuration",
+      "ms": 15051.05
+    },
+    {
+      "case": 1,
+      "kind": "semantic",
+      "image_bytes": 12424,
+      "result": "error",
+      "error": "Provider transport or response error; check configuration",
+      "ms": 15029.53
+    },
+    {
+      "case": 2,
+      "kind": "missing",
+      "image_bytes": 14317,
+      "result": "error",
+      "error": "Provider transport or response error; check configuration",
+      "ms": 15028.81
+    },
+    {
+      "case": 3,
+      "kind": "ambiguous",
+      "image_bytes": 13771,
+      "result": "error",
+      "error": "Provider transport or response error; check configuration",
+      "ms": 15031.77
+    },
+    {
+      "case": 4,
+      "kind": "exact",
+      "image_bytes": 14077,
+      "result": "error",
+      "error": "Provider transport or response error; check configuration",
+      "ms": 15064.19
+    },
+    {
+      "case": 5,
+      "kind": "semantic",
+      "image_bytes": 11305,
+      "result": "error",
+      "error": "Provider transport or response error; check configuration",
+      "ms": 15058.8
+    },
+    {
+      "case": 6,
+      "kind": "missing",
+      "image_bytes": 11225,
+      "result": "error",
+      "error": "Provider transport or response error; check configuration",
+      "ms": 15042.64
+    },
+    {
+      "case": 7,
+      "kind": "ambiguous",
+      "image_bytes": 13829,
+      "result": "error",
+      "error": "Provider transport or response error; check configuration",
+      "ms": 15072.91
+    }
+  ],
+  "configuration": "Vulkan0 RTX 4070 Laptop, Q4_K_M, Q8_0 projector, 1024 image tokens minimum, constrained JSON"
+}

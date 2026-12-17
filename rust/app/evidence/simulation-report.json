@@ -1,0 +1,15 @@
+{
+  "scenarios": 224,
+  "snapshots": 2935,
+  "model_matches": 224,
+  "model_mismatches": 0,
+  "mutations_detected": {
+    "stale-frame": 1,
+    "stale-act": 2,
+    "duplicate-act": 66,
+    "preview-boundary": 2,
+    "round-cap": 1
+  },
+  "rust_verified": false,
+  "scope": "Offline Live class, scripted frame/action/transport callbacks; not native execution"
+}

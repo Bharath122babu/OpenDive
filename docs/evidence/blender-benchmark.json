@@ -1,0 +1,367 @@
+{
+  "showcase": {
+    "profile": "studio",
+    "cases": 1,
+    "passed": 1,
+    "negative_control_rejected": true,
+    "cloud_calls": 0,
+    "median_creation_seconds": 12.79,
+    "results": [
+      {
+        "case": "case-01",
+        "brief": {
+          "rings": 4,
+          "palette": "aurora",
+          "tilt": 28,
+          "seed": 719
+        },
+        "creation_seconds": 12.79,
+        "render_mean_pixel_delta": 32.67,
+        "checks": {
+          "correct_ring_count": true,
+          "closed_editable_ring_meshes": true,
+          "ordered_orbital_radii": true,
+          "planet_inside_rings": true,
+          "requested_tilt": true,
+          "requested_seed": true,
+          "all_rings_have_motion": true,
+          "matching_signal_palette": true,
+          "two_framed_camera_angles": true,
+          "studio_and_identification": true,
+          "six_second_timeline": true,
+          "portable_project": true,
+          "render_dimensions": true,
+          "render_has_subject_contrast": true,
+          "camera_renders_are_distinct": true,
+          "waits_for_approval": true
+        },
+        "passed": true,
+        "worker": {
+          "checks": {
+            "correct_ring_count": true,
+            "closed_editable_ring_meshes": true,
+            "ordered_orbital_radii": true,
+            "planet_inside_rings": true,
+            "requested_tilt": true,
+            "requested_seed": true,
+            "all_rings_have_motion": true,
+            "matching_signal_palette": true,
+            "two_framed_camera_angles": true,
+            "studio_and_identification": true,
+            "six_second_timeline": true,
+            "portable_project": true
+          },
+          "ring_radii": [
+            1.24,
+            1.427,
+            1.65,
+            1.837
+          ],
+          "ring_tilt_degrees": 28.0,
+          "mesh_objects": 83,
+          "planet_center": [
+            0.0,
+            0.0,
+            2.75
+          ],
+          "blender": "4.5.18 LTS",
+          "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+          "build_seconds": 0.712,
+          "render_seconds": {
+            "hero": 5.747,
+            "reverse": 5.533
+          },
+          "blender_seconds": 12.048,
+          "job_seconds": 12.784
+        },
+        "total_seconds": 13.399
+      }
+    ],
+    "median_verified_seconds": 13.399
+  },
+  "parameter_matrix": {
+    "profile": "preview",
+    "cases": 4,
+    "passed": 4,
+    "negative_control_rejected": true,
+    "cloud_calls": 0,
+    "median_creation_seconds": 4.252,
+    "results": [
+      {
+        "case": "case-01",
+        "brief": {
+          "rings": 2,
+          "palette": "ember",
+          "tilt": 15,
+          "seed": 17
+        },
+        "creation_seconds": 4.124,
+        "render_mean_pixel_delta": 23.68,
+        "checks": {
+          "correct_ring_count": true,
+          "closed_editable_ring_meshes": true,
+          "ordered_orbital_radii": true,
+          "planet_inside_rings": true,
+          "requested_tilt": true,
+          "requested_seed": true,
+          "all_rings_have_motion": true,
+          "matching_signal_palette": true,
+          "two_framed_camera_angles": true,
+          "studio_and_identification": true,
+          "six_second_timeline": true,
+          "portable_project": true,
+          "render_dimensions": true,
+          "render_has_subject_contrast": true,
+          "camera_renders_are_distinct": true,
+          "waits_for_approval": true
+        },
+        "passed": true,
+        "worker": {
+          "checks": {
+            "correct_ring_count": true,
+            "closed_editable_ring_meshes": true,
+            "ordered_orbital_radii": true,
+            "planet_inside_rings": true,
+            "requested_tilt": true,
+            "requested_seed": true,
+            "all_rings_have_motion": true,
+            "matching_signal_palette": true,
+            "two_framed_camera_angles": true,
+            "studio_and_identification": true,
+            "six_second_timeline": true,
+            "portable_project": true
+          },
+          "ring_radii": [
+            1.24,
+            1.427
+          ],
+          "ring_tilt_degrees": 15.0,
+          "mesh_objects": 73,
+          "planet_center": [
+            0.0,
+            0.0,
+            2.75
+          ],
+          "blender": "4.5.18 LTS",
+          "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+          "build_seconds": 0.633,
+          "render_seconds": {
+            "hero": 1.546,
+            "reverse": 1.262
+          },
+          "blender_seconds": 3.47,
+          "job_seconds": 4.118
+        },
+        "total_seconds": 4.667
+      },
+      {
+        "case": "case-02",
+        "brief": {
+          "rings": 5,
+          "palette": "ice",
+          "tilt": 55,
+          "seed": 9843
+        },
+        "creation_seconds": 4.327,
+        "render_mean_pixel_delta": 36.76,
+        "checks": {
+          "correct_ring_count": true,
+          "closed_editable_ring_meshes": true,
+          "ordered_orbital_radii": true,
+          "planet_inside_rings": true,
+          "requested_tilt": true,
+          "requested_seed": true,
+          "all_rings_have_motion": true,
+          "matching_signal_palette": true,
+          "two_framed_camera_angles": true,
+          "studio_and_identification": true,
+          "six_second_timeline": true,
+          "portable_project": true,
+          "render_dimensions": true,
+          "render_has_subject_contrast": true,
+          "camera_renders_are_distinct": true,
+          "waits_for_approval": true
+        },
+        "passed": true,
+        "worker": {
+          "checks": {
+            "correct_ring_count": true,
+            "closed_editable_ring_meshes": true,
+            "ordered_orbital_radii": true,
+            "planet_inside_rings": true,
+            "requested_tilt": true,
+            "requested_seed": true,
+            "all_rings_have_motion": true,
+            "matching_signal_palette": true,
+            "two_framed_camera_angles": true,
+            "studio_and_identification": true,
+            "six_second_timeline": true,
+            "portable_project": true
+          },
+          "ring_radii": [
+            1.24,
+            1.427,
+            1.65,
+            1.837,
+            2.06
+          ],
+          "ring_tilt_degrees": 55.0,
+          "mesh_objects": 88,
+          "planet_center": [
+            0.0,
+            0.0,
+            2.75
+          ],
+          "blender": "4.5.18 LTS",
+          "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+          "build_seconds": 0.735,
+          "render_seconds": {
+            "hero": 1.58,
+            "reverse": 1.3
+          },
+          "blender_seconds": 3.656,
+          "job_seconds": 4.325
+        },
+        "total_seconds": 4.861
+      },
+      {
+        "case": "case-03",
+        "brief": {
+          "rings": 3,
+          "palette": "aurora",
+          "tilt": 43,
+          "seed": 602
+        },
+        "creation_seconds": 4.178,
+        "render_mean_pixel_delta": 29.12,
+        "checks": {
+          "correct_ring_count": true,
+          "closed_editable_ring_meshes": true,
+          "ordered_orbital_radii": true,
+          "planet_inside_rings": true,
+          "requested_tilt": true,
+          "requested_seed": true,
+          "all_rings_have_motion": true,
+          "matching_signal_palette": true,
+          "two_framed_camera_angles": true,
+          "studio_and_identification": true,
+          "six_second_timeline": true,
+          "portable_project": true,
+          "render_dimensions": true,
+          "render_has_subject_contrast": true,
+          "camera_renders_are_distinct": true,
+          "waits_for_approval": true
+        },
+        "passed": true,
+        "worker": {
+          "checks": {
+            "correct_ring_count": true,
+            "closed_editable_ring_meshes": true,
+            "ordered_orbital_radii": true,
+            "planet_inside_rings": true,
+            "requested_tilt": true,
+            "requested_seed": true,
+            "all_rings_have_motion": true,
+            "matching_signal_palette": true,
+            "two_framed_camera_angles": true,
+            "studio_and_identification": true,
+            "six_second_timeline": true,
+            "portable_project": true
+          },
+          "ring_radii": [
+            1.24,
+            1.427,
+            1.65
+          ],
+          "ring_tilt_degrees": 43.0,
+          "mesh_objects": 78,
+          "planet_center": [
+            0.0,
+            0.0,
+            2.75
+          ],
+          "blender": "4.5.18 LTS",
+          "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+          "build_seconds": 0.654,
+          "render_seconds": {
+            "hero": 1.566,
+            "reverse": 1.278
+          },
+          "blender_seconds": 3.53,
+          "job_seconds": 4.176
+        },
+        "total_seconds": 4.749
+      },
+      {
+        "case": "case-04",
+        "brief": {
+          "rings": 4,
+          "palette": "ember",
+          "tilt": 27,
+          "seed": 3141
+        },
+        "creation_seconds": 4.329,
+        "render_mean_pixel_delta": 31.05,
+        "checks": {
+          "correct_ring_count": true,
+          "closed_editable_ring_meshes": true,
+          "ordered_orbital_radii": true,
+          "planet_inside_rings": true,
+          "requested_tilt": true,
+          "requested_seed": true,
+          "all_rings_have_motion": true,
+          "matching_signal_palette": true,
+          "two_framed_camera_angles": true,
+          "studio_and_identification": true,
+          "six_second_timeline": true,
+          "portable_project": true,
+          "render_dimensions": true,
+          "render_has_subject_contrast": true,
+          "camera_renders_are_distinct": true,
+          "waits_for_approval": true
+        },
+        "passed": true,
+        "worker": {
+          "checks": {
+            "correct_ring_count": true,
+            "closed_editable_ring_meshes": true,
+            "ordered_orbital_radii": true,
+            "planet_inside_rings": true,
+            "requested_tilt": true,
+            "requested_seed": true,
+            "all_rings_have_motion": true,
+            "matching_signal_palette": true,
+            "two_framed_camera_angles": true,
+            "studio_and_identification": true,
+            "six_second_timeline": true,
+            "portable_project": true
+          },
+          "ring_radii": [
+            1.24,
+            1.427,
+            1.65,
+            1.837
+          ],
+          "ring_tilt_degrees": 27.0,
+          "mesh_objects": 83,
+          "planet_center": [
+            0.0,
+            0.0,
+            2.75
+          ],
+          "blender": "4.5.18 LTS",
+          "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+          "build_seconds": 0.702,
+          "render_seconds": {
+            "hero": 1.639,
+            "reverse": 1.28
+          },
+          "blender_seconds": 3.661,
+          "job_seconds": 4.327
+        },
+        "total_seconds": 4.901
+      }
+    ],
+    "median_verified_seconds": 4.805
+  }
+}

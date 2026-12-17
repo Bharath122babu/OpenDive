@@ -1,0 +1,23 @@
+{
+  "python": "3.13.5",
+  "local_parser": {
+    "samples": 5000,
+    "p50_ms": 0.00127,
+    "p95_ms": 0.00134
+  },
+  "hash_resize_encode": {
+    "samples": 40,
+    "p50_ms": 63.20121,
+    "p95_ms": 71.74699
+  },
+  "hash_only_recheck": {
+    "samples": 40,
+    "p50_ms": 4.76911,
+    "p95_ms": 8.73791
+  },
+  "source_png_bytes": 67549,
+  "compressed_bytes": 91140,
+  "selected_mime": "image/png",
+  "raw_rgb_bytes": 6220800,
+  "note": "synthetic frame; PNG can be smaller than JPEG for flat UI; image byte savings do not establish token or latency savings"
+}

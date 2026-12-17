@@ -1,0 +1,14 @@
+{
+  "protocol": "gemini",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+  "model": "gemini-3.1-flash-lite",
+  "key_env": "GEMINI_API_KEY",
+  "vision": false,
+  "max_output": 4096,
+  "max_calls": 6,
+  "max_input_chars": 15000,
+  "max_session_output_tokens": 24576,
+  "gemini_thinking_level": "minimal",
+  "input_usd_per_million": 0.25,
+  "output_usd_per_million": 1.50
+}

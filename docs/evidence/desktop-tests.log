@@ -1,0 +1,31 @@
+test_bad_actions (test_core.Core.test_bad_actions) ... ok
+test_cancel (test_core.Core.test_cancel) ... ok
+test_changed_screen (test_core.Core.test_changed_screen) ... ok
+test_changed_target (test_core.Core.test_changed_target) ... ok
+test_exact_parser (test_core.Core.test_exact_parser) ... ok
+test_expired (test_core.Core.test_expired) ... ok
+test_frame_compression (test_core.Core.test_frame_compression) ... ok
+test_inflight_cancel (test_core.Core.test_inflight_cancel) ... ok
+test_json (test_core.Core.test_json) ... ok
+test_model_one_action (test_core.Core.test_model_one_action) ... ok
+test_no_api_permission (test_core.Core.test_no_api_permission) ... ok
+test_no_frame (test_core.Core.test_no_frame) ... ok
+test_no_target (test_core.Core.test_no_target) ... ok
+test_ocr_query (test_core.Core.test_ocr_query) ... ok
+test_old_proposal (test_core.Core.test_old_proposal) ... ok
+test_zero_api_local_and_once (test_core.Core.test_zero_api_local_and_once) ... ok
+test_all_three_dialects (test_providers.Providers.test_all_three_dialects) ... ok
+test_budget (test_providers.Providers.test_budget) ... ok
+test_endpoint (test_providers.Providers.test_endpoint) ... ok
+test_failures_no_retry (test_providers.Providers.test_failures_no_retry) ... ok
+test_image_budget (test_providers.Providers.test_image_budget) ... ok
+test_price_estimate (test_providers.Providers.test_price_estimate) ... ok
+test_session_image_budget (test_providers.Providers.test_session_image_budget) ... ok
+test_text_only (test_providers.Providers.test_text_only) ... ok
+test_unknown_usage (test_providers.Providers.test_unknown_usage) ... ok
+test_whisper (test_providers.Providers.test_whisper) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.665s
+
+OK

@@ -1,0 +1,977 @@
+[
+  {
+    "source": "app/audio.js",
+    "line_count": 19,
+    "sha256": "8364493b7e799c6abf100fd65ca4d45e87aa6df06e790c2bce234ae938a69d31",
+    "status": "partial",
+    "rust_target_or_gap": "audio.rs: PCM packing; native stream/renderer bridge unported Borrowed PCM callback added.",
+    "declarations": [
+      {
+        "line": 1,
+        "declaration": "class PCM extends AudioWorkletProcessor {"
+      }
+    ]
+  },
+  {
+    "source": "app/bar.html",
+    "line_count": 317,
+    "sha256": "ca89d492fe24f011ddb9cfb65a7620fbcb7fed76179e79cf568ed94d46321509",
+    "status": "open",
+    "rust_target_or_gap": "desktop floating bar design and layout",
+    "declarations": []
+  },
+  {
+    "source": "app/bar.js",
+    "line_count": 256,
+    "sha256": "a505be9b8b1634cc88e6161badbdcb8483025514a6a8c80ec1b781ec1d55cd11",
+    "status": "open",
+    "rust_target_or_gap": "renderer state, microphone/audio device and capture UI",
+    "declarations": [
+      {
+        "line": 5,
+        "declaration": "function applyLanguage(settings) {"
+      },
+      {
+        "line": 28,
+        "declaration": "function refresh() {"
+      },
+      {
+        "line": 48,
+        "declaration": "function status(text) {"
+      },
+      {
+        "line": 58,
+        "declaration": "function fail(e) {"
+      },
+      {
+        "line": 68,
+        "declaration": "function release() {"
+      },
+      {
+        "line": 77,
+        "declaration": "function reset() {"
+      },
+      {
+        "line": 86,
+        "declaration": "async function startVoice(automatic) {"
+      },
+      {
+        "line": 127,
+        "declaration": "async function beginVoice(automatic = false) {"
+      },
+      {
+        "line": 151,
+        "declaration": "function capture() {"
+      },
+      {
+        "line": 173,
+        "declaration": "async function media(kind, arg) {"
+      }
+    ]
+  },
+  {
+    "source": "app/chat-completions.js",
+    "line_count": 158,
+    "sha256": "5fe6219cb501e87d4b4e7500b10ebb999623bb841bcd2a955932442867350575",
+    "status": "partial",
+    "rust_target_or_gap": "chat_protocol.rs: typed/direct-audio ask request and response traces, history, limit, cancellation; live HTTP, speech orchestration and actual action host open",
+    "declarations": [
+      {
+        "line": 5,
+        "declaration": "class ChatCompletions {"
+      },
+      {
+        "line": 158,
+        "declaration": "module.exports = ChatCompletions;"
+      }
+    ]
+  },
+  {
+    "source": "app/codex.js",
+    "line_count": 403,
+    "sha256": "c534a58935aad20273868267a71e189629d4569327e1f297da3cb293f717a826",
+    "status": "open",
+    "rust_target_or_gap": "subscription subprocess and protocol",
+    "declarations": [
+      {
+        "line": 11,
+        "declaration": "function command() {"
+      },
+      {
+        "line": 42,
+        "declaration": "class Server {"
+      },
+      {
+        "line": 153,
+        "declaration": "function navigation(step) {"
+      },
+      {
+        "line": 164,
+        "declaration": "class Subscription {"
+      },
+      {
+        "line": 403,
+        "declaration": "module.exports = { Subscription, Server };"
+      }
+    ]
+  },
+  {
+    "source": "app/commands.js",
+    "line_count": 193,
+    "sha256": "c8f0cb9e0147c7860b672973b1ea799b643455748c23a85454feb53da72f6bfc",
+    "status": "partial",
+    "rust_target_or_gap": "commands.rs: local, validate, LocalCommands; schema captured; platform app tables not integrated Immutable pattern and normalized phrase indexes added.",
+    "declarations": [
+      {
+        "line": 22,
+        "declaration": "function spoken(input) {"
+      },
+      {
+        "line": 34,
+        "declaration": "function local(input, language, platform = process.platform) {"
+      },
+      {
+        "line": 65,
+        "declaration": "class LocalCommands {"
+      },
+      {
+        "line": 147,
+        "declaration": "function validate(steps) {"
+      },
+      {
+        "line": 185,
+        "declaration": "module.exports = {"
+      }
+    ]
+  },
+  {
+    "source": "app/gateway-url.js",
+    "line_count": 32,
+    "sha256": "37802e64862bb6c716fef2f0bd75094b940a1d15084f39e51522d1747e05bb8b",
+    "status": "draft",
+    "rust_target_or_gap": "gateway.rs: normalize_base_url; URL edge cases unverified",
+    "declarations": [
+      {
+        "line": 2,
+        "declaration": "function normalizeBaseUrl(value) {"
+      }
+    ]
+  },
+  {
+    "source": "app/gemini-wire.js",
+    "line_count": 182,
+    "sha256": "fcf8beb88f761946221974830e4da920317274536453edf155831dc7b090956e",
+    "status": "draft",
+    "rust_target_or_gap": "gemini_wire.rs: pure wire codecs, with input domain gaps; no live WebSocket",
+    "declarations": [
+      {
+        "line": 6,
+        "declaration": "function prompt(preferences) {"
+      },
+      {
+        "line": 14,
+        "declaration": "function google(key, model, preferences) {"
+      },
+      {
+        "line": 99,
+        "declaration": "function router(key, model, preferences) {"
+      },
+      {
+        "line": 182,
+        "declaration": "module.exports = { google, router };"
+      }
+    ]
+  },
+  {
+    "source": "app/gemini.js",
+    "line_count": 479,
+    "sha256": "e1b2159847645c07e9688bcf8ce4bdcfa9dfb046ef33b8ac73e24add97ca04be",
+    "status": "open",
+    "rust_target_or_gap": "live session lifecycle and cancellation",
+    "declarations": [
+      {
+        "line": 15,
+        "declaration": "class ScreenStream {"
+      },
+      {
+        "line": 73,
+        "declaration": "class Gemini {"
+      },
+      {
+        "line": 479,
+        "declaration": "module.exports = { Gemini };"
+      }
+    ]
+  },
+  {
+    "source": "app/i18n.js",
+    "line_count": 309,
+    "sha256": "86ec2f36b8ad6b5e3092a2c90f72b4506ee8436343bf3ecb67e20bf4b2826a9f",
+    "status": "partial",
+    "rust_target_or_gap": "i18n.rs: locale selection, translation and 191-entry dictionary; DOM/UI walk open",
+    "declarations": [
+      {
+        "line": 259,
+        "declaration": "function language(locale) {"
+      },
+      {
+        "line": 263,
+        "declaration": "function translate(locale, text, values = {}) {"
+      },
+      {
+        "line": 274,
+        "declaration": "function translateDocument(doc, locale) {"
+      },
+      {
+        "line": 299,
+        "declaration": "function tr(text, values) {"
+      },
+      {
+        "line": 303,
+        "declaration": "function setUiLanguage(locale) {"
+      }
+    ]
+  },
+  {
+    "source": "app/input-guard.js",
+    "line_count": 77,
+    "sha256": "dfe0c1d8e43e1d00f08bf10e9d7f70e76256e1f108e158e2ab4ca1c23cd5c317",
+    "status": "draft",
+    "rust_target_or_gap": "guard.rs: pure guard and callback abstractions; native integration unported",
+    "declarations": [
+      {
+        "line": 3,
+        "declaration": "function pointerMode(value, platform = process.platform) {"
+      },
+      {
+        "line": 12,
+        "declaration": "function movedDuringAction(mode, expected, current) {"
+      },
+      {
+        "line": 19,
+        "declaration": "function watchMovement(mode) {"
+      },
+      {
+        "line": 47,
+        "declaration": "function alignWindowsPointer(target, current, screen, move, mode) {"
+      },
+      {
+        "line": 61,
+        "declaration": "function windowsTyping(held) {"
+      },
+      {
+        "line": 71,
+        "declaration": "module.exports = {"
+      }
+    ]
+  },
+  {
+    "source": "app/label-worker.js",
+    "line_count": 72,
+    "sha256": "057a1e575fd07dacc86e45d8fecd55dad5214b75b0d1ca307c3aa84a51aefb5b",
+    "status": "partial",
+    "rust_target_or_gap": "ocr_mask.rs: BGRA preprocessing; original bitmap output recorded, OCR engine/model and worker timeout lifecycle still absent Reusable OCR workspace added.",
+    "declarations": [
+      {
+        "line": 8,
+        "declaration": "function mask({ data, width: w, height: h }) {"
+      },
+      {
+        "line": 43,
+        "declaration": "async function locate() {"
+      }
+    ]
+  },
+  {
+    "source": "app/label.css",
+    "line_count": 44,
+    "sha256": "498f4feff3f0c98956b6e14a805cf3b67228b6c99470adb58601625610d80352",
+    "status": "open",
+    "rust_target_or_gap": "overlay label styling",
+    "declarations": []
+  },
+  {
+    "source": "app/label.js",
+    "line_count": 17,
+    "sha256": "befb384fa4006bd18a2fd59ace001bcfa4e6b5890158ed30a153b12eb9c95a4a",
+    "status": "open",
+    "rust_target_or_gap": "overlay label renderer",
+    "declarations": [
+      {
+        "line": 1,
+        "declaration": "function placeLabel(el, step) {"
+      }
+    ]
+  },
+  {
+    "source": "app/languages.js",
+    "line_count": 146,
+    "sha256": "1675c51eaeb20d2f86d4d24f56d3abf0a186a22c00277e44f49c2926e4858764",
+    "status": "draft",
+    "rust_target_or_gap": "languages.rs and commands.rs: catalog captured from Node Intl, codes, instructions, phrase matching; runtime Intl not equivalent for new catalogs",
+    "declarations": [
+      {
+        "line": 37,
+        "declaration": "function languageCode(value) {"
+      },
+      {
+        "line": 40,
+        "declaration": "function whisperLanguage(value) {"
+      },
+      {
+        "line": 47,
+        "declaration": "function languageInstructions(value) {"
+      },
+      {
+        "line": 63,
+        "declaration": "function phraseId(id) {"
+      },
+      {
+        "line": 68,
+        "declaration": "function normalize(text) {"
+      },
+      {
+        "line": 94,
+        "declaration": "function quickCommand(text, language) {"
+      },
+      {
+        "line": 109,
+        "declaration": "function languageCatalog() {"
+      },
+      {
+        "line": 140,
+        "declaration": "module.exports = {"
+      }
+    ]
+  },
+  {
+    "source": "app/linux.js",
+    "line_count": 202,
+    "sha256": "f55c79d3df49935e7ae5e1bce23dfa6919536a544f1d9d4a5aac32733b607b20",
+    "status": "partial",
+    "rust_target_or_gap": "linux.rs: chord lines 55–70; run/launch/desktop platform adapter unported",
+    "declarations": [
+      {
+        "line": 5,
+        "declaration": "function run(file, args, stdin) {"
+      },
+      {
+        "line": 55,
+        "declaration": "function chord(value) {"
+      },
+      {
+        "line": 85,
+        "declaration": "function launch(name) {"
+      },
+      {
+        "line": 99,
+        "declaration": "function linux(env = process.env, exec = run) {"
+      },
+      {
+        "line": 202,
+        "declaration": "module.exports = { linux, chord };"
+      }
+    ]
+  },
+  {
+    "source": "app/local-services.js",
+    "line_count": 213,
+    "sha256": "2d9d9d1c328264ff4af1306bb7f1741dd2d3d8951895592777e575c8e7a44fad",
+    "status": "partial",
+    "rust_target_or_gap": "local_services.rs + service_protocol.rs + local_http.rs: live loopback health, metadata, discovery, vision verification and Whisper multipart; precise JS failure/cancellation semantics and desktop integration unverified Bounded JSON and WAV input in live HTTP.",
+    "declarations": [
+      {
+        "line": 5,
+        "declaration": "function endpoint(name, env = process.env) {"
+      },
+      {
+        "line": 13,
+        "declaration": "async function get(service, path, request = fetch, signal, data) {"
+      },
+      {
+        "line": 32,
+        "declaration": "function localModel(model) {"
+      },
+      {
+        "line": 39,
+        "declaration": "function studioId(id) {"
+      },
+      {
+        "line": 45,
+        "declaration": "async function studioModel(request = fetch, signal) {"
+      },
+      {
+        "line": 62,
+        "declaration": "async function verifyOllama(model, request = fetch, signal) {"
+      },
+      {
+        "line": 77,
+        "declaration": "async function ready(name, request = fetch, signal) {"
+      },
+      {
+        "line": 97,
+        "declaration": "async function localSetup(request = fetch) {"
+      },
+      {
+        "line": 119,
+        "declaration": "function whisperReady(request) {"
+      },
+      {
+        "line": 125,
+        "declaration": "async function discover(provider, request = fetch, checkSpeech = true) {"
+      },
+      {
+        "line": 159,
+        "declaration": "async function transcribe(wav, request, signal, language) {"
+      },
+      {
+        "line": 203,
+        "declaration": "module.exports = {"
+      }
+    ]
+  },
+  {
+    "source": "app/local-vision.js",
+    "line_count": 239,
+    "sha256": "9dd5d7c88ba2b7d4e450860f1a6287674f22ffad2db0738a14a8cfd7d9964e95",
+    "status": "partial",
+    "rust_target_or_gap": "local_vision.rs: marker validation and complete() request/reply codec; ask() loop, live transport and voice open",
+    "declarations": [
+      {
+        "line": 26,
+        "declaration": "function marker(content, text) {"
+      },
+      {
+        "line": 42,
+        "declaration": "class LocalVision {"
+      },
+      {
+        "line": 239,
+        "declaration": "module.exports = LocalVision;"
+      }
+    ]
+  },
+  {
+    "source": "app/main.js",
+    "line_count": 946,
+    "sha256": "7d8af6fbe696dcbc5fb649fc3c6635697a8ccc4cf05ff38c2abf495a137650eb",
+    "status": "open",
+    "rust_target_or_gap": "orchestration, capture, safety, IPC, native input, tray, lifecycle",
+    "declarations": [
+      {
+        "line": 65,
+        "declaration": "async function account(login) {"
+      },
+      {
+        "line": 161,
+        "declaration": "function settings() {"
+      },
+      {
+        "line": 239,
+        "declaration": "function position(height) {"
+      },
+      {
+        "line": 248,
+        "declaration": "function show() {"
+      },
+      {
+        "line": 255,
+        "declaration": "async function release() {"
+      },
+      {
+        "line": 269,
+        "declaration": "function watchEscape() {"
+      },
+      {
+        "line": 287,
+        "declaration": "function cancel() {"
+      },
+      {
+        "line": 296,
+        "declaration": "function stop(message = \"\") {"
+      },
+      {
+        "line": 309,
+        "declaration": "function listeningTip() {"
+      },
+      {
+        "line": 314,
+        "declaration": "function finish(message) {"
+      },
+      {
+        "line": 335,
+        "declaration": "function disarm() {"
+      },
+      {
+        "line": 339,
+        "declaration": "function arm() {"
+      },
+      {
+        "line": 369,
+        "declaration": "async function media(kind, arg) {"
+      },
+      {
+        "line": 408,
+        "declaration": "function mark(s) {"
+      },
+      {
+        "line": 418,
+        "declaration": "async function openProgram(name) {"
+      },
+      {
+        "line": 441,
+        "declaration": "async function act(steps, localOnly = false) {"
+      },
+      {
+        "line": 578,
+        "declaration": "function configured() {"
+      },
+      {
+        "line": 581,
+        "declaration": "function connect() {"
+      },
+      {
+        "line": 827,
+        "declaration": "function windowFor(file, options) {"
+      }
+    ]
+  },
+  {
+    "source": "app/minicpm.js",
+    "line_count": 162,
+    "sha256": "4a5522eb9bc0c0fcb4406ed2c7e7b350bd38244c7ad577e7f9311002e69f8eb1",
+    "status": "partial",
+    "rust_target_or_gap": "minicpm.rs + minicpm_transport.rs: session, audio batching, PCM conversion, captions, cancellation and loopback WebSocket; native frame/audio host and exact transport timing parity open; ungated Bounded writer and sample reuse added; saturation differences pending verification.",
+    "declarations": [
+      {
+        "line": 6,
+        "declaration": "class MiniCPM {"
+      },
+      {
+        "line": 162,
+        "declaration": "module.exports = MiniCPM;"
+      }
+    ]
+  },
+  {
+    "source": "app/native.js",
+    "line_count": 180,
+    "sha256": "2512193e84cb51eba9ccfa8173a089d74649134beabef646ef91723ca6e25d00",
+    "status": "open",
+    "rust_target_or_gap": "macOS/Windows native input, pointer, key state",
+    "declarations": [
+      {
+        "line": 41,
+        "declaration": "function quartz() {"
+      },
+      {
+        "line": 104,
+        "declaration": "function windows() {"
+      },
+      {
+        "line": 180,
+        "declaration": "module.exports = driver;"
+      }
+    ]
+  },
+  {
+    "source": "app/openrouter.js",
+    "line_count": 30,
+    "sha256": "cc77bd51401dc1ebd8f951095df0cf9efd7730138b5ef59aa130ef11258e577f",
+    "status": "partial",
+    "rust_target_or_gap": "catalog.rs + chat_protocol.rs: catalog filtering, model options and request codec; actual HTTP and voiceReady open",
+    "declarations": [
+      {
+        "line": 4,
+        "declaration": "async function catalog(request = fetch) {"
+      },
+      {
+        "line": 13,
+        "declaration": "class OpenRouter extends ChatCompletions {"
+      },
+      {
+        "line": 30,
+        "declaration": "module.exports = { OpenRouter, catalog };"
+      }
+    ]
+  },
+  {
+    "source": "app/overlay.html",
+    "line_count": 32,
+    "sha256": "838568903250d20e1d567cc719e75d43010a7cc455ba0bd898add81493f12fec",
+    "status": "open",
+    "rust_target_or_gap": "highlight overlay view",
+    "declarations": []
+  },
+  {
+    "source": "app/overlay.js",
+    "line_count": 31,
+    "sha256": "4bb2a9e651022fea8ffd33a80719ef6818a70c1f629a4546faac5ad94fa926ab",
+    "status": "partial",
+    "rust_target_or_gap": "overlay.rs: measured label and mark layout; DOM/SVG, window and drawing host open",
+    "declarations": []
+  },
+  {
+    "source": "app/permissions.js",
+    "line_count": 78,
+    "sha256": "7e0a1321d75c85876bef944cb091348cb97c7ffda84bd7238cb586e232d95a94",
+    "status": "partial",
+    "rust_target_or_gap": "permissions.rs: status policy and microphone decision trace; OS access checks and prompts open",
+    "declarations": [
+      {
+        "line": 3,
+        "declaration": "function available(file) {"
+      },
+      {
+        "line": 14,
+        "declaration": "function permissions("
+      },
+      {
+        "line": 66,
+        "declaration": "async function requestMicrophone(system, openSettings) {"
+      },
+      {
+        "line": 78,
+        "declaration": "module.exports = { permissions, requestMicrophone };"
+      }
+    ]
+  },
+  {
+    "source": "app/phrases.json",
+    "line_count": 629,
+    "sha256": "c02448918a42eb4bd0dd28104bb71c31edb050ff61ed8ae73882f8ce4b04843f",
+    "status": "data",
+    "rust_target_or_gap": "fixtures/phrases.json: unchanged data",
+    "declarations": []
+  },
+  {
+    "source": "app/pointing.js",
+    "line_count": 82,
+    "sha256": "b805d8a8ddfb95a8511ebc2b354cd2d79e13f87815d17aec1d86095597454144",
+    "status": "partial",
+    "rust_target_or_gap": "pointing.rs: matchLabel lines 4–45; OCR mask in ocr_mask.rs; readLabel image decoding/worker lifecycle 47–81 unported",
+    "declarations": [
+      {
+        "line": 4,
+        "declaration": "function matchLabel(words, target, width, height) {"
+      },
+      {
+        "line": 47,
+        "declaration": "function readLabel(frame, target, signal) {"
+      },
+      {
+        "line": 82,
+        "declaration": "module.exports = { matchLabel, readLabel };"
+      }
+    ]
+  },
+  {
+    "source": "app/preload.js",
+    "line_count": 37,
+    "sha256": "2043f9bebfdd20e206baed4ad8bfd01643da82fd7fd224c416192b4aff56365a",
+    "status": "open",
+    "rust_target_or_gap": "IPC contracts and renderer isolation",
+    "declarations": []
+  },
+  {
+    "source": "app/providers.js",
+    "line_count": 226,
+    "sha256": "907d8a3be7e0685d7a40cb8a6971e3fda2580601690bef87ceb56f6b40633ecd",
+    "status": "partial",
+    "rust_target_or_gap": "providers.rs + catalog.rs: config defaults, save/read policy, key binding, injectable storage and catalog filtering; real OS encryption and complete Intl order open Separate typed local-only settings store; credential migration still absent.",
+    "declarations": [
+      {
+        "line": 46,
+        "declaration": "function availableKey(config, env = process.env) {"
+      },
+      {
+        "line": 51,
+        "declaration": "function modelSettings(config, env = process.env) {"
+      },
+      {
+        "line": 60,
+        "declaration": "function customEnvRoot(env) {"
+      },
+      {
+        "line": 68,
+        "declaration": "function activeVariable(id, config, env) {"
+      },
+      {
+        "line": 76,
+        "declaration": "function credentials(config, env = process.env) {"
+      },
+      {
+        "line": 89,
+        "declaration": "function readKey(id, config, storage, env = process.env) {"
+      },
+      {
+        "line": 102,
+        "declaration": "function validModel(id, model) {"
+      },
+      {
+        "line": 111,
+        "declaration": "function saveConfig(config, prefs, storage, env = process.env) {"
+      },
+      {
+        "line": 183,
+        "declaration": "function codexModels(data) {"
+      },
+      {
+        "line": 200,
+        "declaration": "function routerModels(data) {"
+      },
+      {
+        "line": 216,
+        "declaration": "module.exports = {"
+      }
+    ]
+  },
+  {
+    "source": "app/realtime.js",
+    "line_count": 256,
+    "sha256": "f308b32868cfe4a974193ebd506b99210e3ec980b2a5d737d3151531acbe00ff",
+    "status": "partial",
+    "rust_target_or_gap": "realtime_sim.rs: offline event/state/effect model for Live with scripted host completions and virtual clock; real WebSocket, async concurrency beyond scenario domain, and OS host absent Separate hardened replay mode rejects stale frame failures and prunes slots; original replay remains authoritative.",
+    "declarations": [
+      {
+        "line": 5,
+        "declaration": "class Live {"
+      },
+      {
+        "line": 255,
+        "declaration": "module.exports = Live;"
+      }
+    ]
+  },
+  {
+    "source": "app/setup-guide.js",
+    "line_count": 187,
+    "sha256": "e031f14cca764141324220b9b4a7146c432e4389052a55c7c9dd9b1635120d8c",
+    "status": "open",
+    "rust_target_or_gap": "local setup guide renderer",
+    "declarations": [
+      {
+        "line": 6,
+        "declaration": "function showChoices() {"
+      },
+      {
+        "line": 21,
+        "declaration": "function keyAvailable(id) {"
+      },
+      {
+        "line": 28,
+        "declaration": "async function suggest(route, choice) {"
+      }
+    ]
+  },
+  {
+    "source": "app/setup.js",
+    "line_count": 785,
+    "sha256": "552c75740e44fe546a38dbef9bfae946a0fb5d7330e3703fb1cc0599d820e752",
+    "status": "open",
+    "rust_target_or_gap": "onboarding, settings, configuration UI",
+    "declarations": [
+      {
+        "line": 63,
+        "declaration": "function loadLanguages() {"
+      },
+      {
+        "line": 74,
+        "declaration": "function updateLanguage() {"
+      },
+      {
+        "line": 110,
+        "declaration": "function warning(text = \"\") {"
+      },
+      {
+        "line": 115,
+        "declaration": "function displayModel(provider, id) {"
+      },
+      {
+        "line": 120,
+        "declaration": "function buttons() {"
+      },
+      {
+        "line": 140,
+        "declaration": "function tabs(name) {"
+      },
+      {
+        "line": 161,
+        "declaration": "function capabilities() {"
+      },
+      {
+        "line": 174,
+        "declaration": "function updateCustomRoot() {"
+      },
+      {
+        "line": 211,
+        "declaration": "function refreshVoice() {"
+      },
+      {
+        "line": 257,
+        "declaration": "function populate(list, custom = false) {"
+      },
+      {
+        "line": 292,
+        "declaration": "async function checkChatSpeech() {"
+      },
+      {
+        "line": 319,
+        "declaration": "async function loadProvider(login = false, detect = false, refresh = false) {"
+      },
+      {
+        "line": 498,
+        "declaration": "function isReady(name, state) {"
+      },
+      {
+        "line": 502,
+        "declaration": "async function refreshPermissions() {"
+      },
+      {
+        "line": 528,
+        "declaration": "async function checkPermission(name) {"
+      },
+      {
+        "line": 572,
+        "declaration": "async function checkAccess(names) {"
+      },
+      {
+        "line": 619,
+        "declaration": "function closeSettings() {"
+      },
+      {
+        "line": 627,
+        "declaration": "async function openSettings(saved, reconnect = false) {"
+      },
+      {
+        "line": 657,
+        "declaration": "async function save(listen) {"
+      }
+    ]
+  },
+  {
+    "source": "app/shortcuts.js",
+    "line_count": 80,
+    "sha256": "e531e16582d47fedee28bcecad28c51e671d5f558ae07aecc2ec18bdd914e103",
+    "status": "draft",
+    "rust_target_or_gap": "commands.rs: shortcut rules and fixture keys",
+    "declarations": [
+      {
+        "line": 47,
+        "declaration": "function shortcut(text, platform) {"
+      },
+      {
+        "line": 80,
+        "declaration": "module.exports = { shortcut };"
+      }
+    ]
+  },
+  {
+    "source": "app/speech.js",
+    "line_count": 101,
+    "sha256": "67c511e30270d4443a57f1e700ee28b5e477769dac04111da3ae8db46da0e004",
+    "status": "partial",
+    "rust_target_or_gap": "speech.rs: wave, isLoud, segmentation, cancellation token events; async recognize/transcript host and callback side effects unported Contiguous ring buffer and two-slice WAV assembly.",
+    "declarations": [
+      {
+        "line": 2,
+        "declaration": "function wave(data, rate = 24000) {"
+      },
+      {
+        "line": 18,
+        "declaration": "function isLoud(data) {"
+      },
+      {
+        "line": 23,
+        "declaration": "class Speech {"
+      },
+      {
+        "line": 101,
+        "declaration": "module.exports = { Speech, wave, isLoud };"
+      }
+    ]
+  },
+  {
+    "source": "app/style.css",
+    "line_count": 537,
+    "sha256": "6a2a9d3ca20e54d9f3ba85519f1489a82cfb1652f44025f441b5c0be929ba0d7",
+    "status": "open",
+    "rust_target_or_gap": "settings UI styling",
+    "declarations": []
+  },
+  {
+    "source": "app/updates.js",
+    "line_count": 270,
+    "sha256": "b85420eb561c9e17d9356a55db541184416670e9d53f51fd31d10ff6f03aed62",
+    "status": "partial",
+    "rust_target_or_gap": "updates.rs: version, findUpdate, verifyManifest lines 1–76; updater class lines 77–269 unported Streaming SHA-512 verification helper; publisher trust and updater remain absent.",
+    "declarations": [
+      {
+        "line": 7,
+        "declaration": "function newer(a, b) {"
+      },
+      {
+        "line": 17,
+        "declaration": "function findUpdate(releases, current, platform, arch) {"
+      },
+      {
+        "line": 64,
+        "declaration": "function verifyManifest(info, target) {"
+      },
+      {
+        "line": 77,
+        "declaration": "class Updates {"
+      },
+      {
+        "line": 270,
+        "declaration": "module.exports = { findUpdate, verifyManifest, Updates };"
+      }
+    ]
+  },
+  {
+    "source": "app/vercel.js",
+    "line_count": 54,
+    "sha256": "deb0064da6e07061ba2c52bd74fed6702520c37e76bab791749aa5d0b072d5f5",
+    "status": "partial",
+    "rust_target_or_gap": "catalog.rs + chat_protocol.rs: model filters, custom endpoint and request codec; live HTTP and local Whisper transport open",
+    "declarations": [
+      {
+        "line": 6,
+        "declaration": "async function gatewayModels(request = fetch) {"
+      },
+      {
+        "line": 27,
+        "declaration": "class WhisperGateway extends ChatCompletions {"
+      },
+      {
+        "line": 40,
+        "declaration": "class Vercel extends WhisperGateway {"
+      },
+      {
+        "line": 45,
+        "declaration": "class CustomGateway extends WhisperGateway {"
+      },
+      {
+        "line": 54,
+        "declaration": "module.exports = { Vercel, CustomGateway, gatewayModels };"
+      }
+    ]
+  },
+  {
+    "source": "app/visibility.js",
+    "line_count": 29,
+    "sha256": "96515461bbf3d7ae43996d3a90f36034d2dcbd42ff431f67839ab525bb5378ed",
+    "status": "draft",
+    "rust_target_or_gap": "visibility.rs: explicit host effects; Electron window adapter unported",
+    "declarations": [
+      {
+        "line": 2,
+        "declaration": "class Visibility {"
+      },
+      {
+        "line": 29,
+        "declaration": "module.exports = { Visibility };"
+      }
+    ]
+  }
+]

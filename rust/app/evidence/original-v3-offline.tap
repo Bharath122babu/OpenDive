@@ -1,0 +1,700 @@
+TAP version 13
+# Subtest: fast path uses exact commands and preserves literal content
+ok 1 - fast path uses exact commands and preserves literal content
+  ---
+  duration_ms: 13.55426
+  type: 'test'
+  ...
+# Subtest: reject malformed actions before executing a batch
+ok 2 - reject malformed actions before executing a batch
+  ---
+  duration_ms: 4.878617
+  type: 'test'
+  ...
+# Subtest: cold request queues behind configuration and batches feedback on same socket
+ok 3 - cold request queues behind configuration and batches feedback on same socket
+  ---
+  duration_ms: 5.578388
+  type: 'test'
+  ...
+# Subtest: voice interruption cancels pending actions and drops stale results
+ok 4 - voice interruption cancels pending actions and drops stale results
+  ---
+  duration_ms: 3.960331
+  type: 'test'
+  ...
+# Subtest: interrupting a running batch does not end its replacement
+ok 5 - interrupting a running batch does not end its replacement
+  ---
+  duration_ms: 0.575466
+  type: 'test'
+  ...
+# Subtest: a typed correction supersedes speech even if the audio commit arrives late
+ok 6 - a typed correction supersedes speech even if the audio commit arrives late
+  ---
+  duration_ms: 0.646271
+  type: 'test'
+  ...
+# Subtest: Realtime starts a completed call early and executes it only once
+ok 7 - Realtime starts a completed call early and executes it only once
+  ---
+  duration_ms: 0.762414
+  type: 'test'
+  ...
+# Subtest: speech preview uploads only the first and latest distinct views
+ok 8 - speech preview uploads only the first and latest distinct views
+  ---
+  duration_ms: 0.507485
+  type: 'test'
+  ...
+# Subtest: custom API roots accept HTTPS and loopback HTTP, never URL credentials or queries
+ok 9 - custom API roots accept HTTPS and loopback HTTP, never URL credentials or queries
+  ---
+  duration_ms: 18.77039
+  type: 'test'
+  ...
+# Subtest: a gateway change clears saved credentials and auto-listening, even on the same host
+ok 10 - a gateway change clears saved credentials and auto-listening, even on the same host
+  ---
+  duration_ms: 5.791455
+  type: 'test'
+  ...
+# Subtest: a custom environment key only works with its matching API root
+ok 11 - a custom environment key only works with its matching API root
+  ---
+  duration_ms: 1.177801
+  type: 'test'
+  ...
+# Subtest: a local gateway gets the transcript, tools and updated image, and cannot redirect the request
+ok 12 - a local gateway gets the transcript, tools and updated image, and cannot redirect the request
+  ---
+  duration_ms: 805.390017
+  type: 'test'
+  ...
+# Subtest: LocalVision transcribes locally during the pause and waits to act
+ok 13 - LocalVision transcribes locally during the pause and waits to act
+  ---
+  duration_ms: 156.780245
+  type: 'test'
+  ...
+# Subtest: LocalVision drops the first transcript when speech resumes
+ok 14 - LocalVision drops the first transcript when speech resumes
+  ---
+  duration_ms: 31.095813
+  type: 'test'
+  ...
+# Subtest: LocalVision cancels a late transcript before and after the pause
+ok 15 - LocalVision cancels a late transcript before and after the pause
+  ---
+  duration_ms: 32.032456
+  type: 'test'
+  ...
+# Subtest: Vercel transcribes locally during the pause and waits to act
+ok 16 - Vercel transcribes locally during the pause and waits to act
+  ---
+  duration_ms: 19.395479
+  type: 'test'
+  ...
+# Subtest: Vercel drops the first transcript when speech resumes
+ok 17 - Vercel drops the first transcript when speech resumes
+  ---
+  duration_ms: 194.958856
+  type: 'test'
+  ...
+# Subtest: Vercel cancels a late transcript before and after the pause
+ok 18 - Vercel cancels a late transcript before and after the pause
+  ---
+  duration_ms: 19.782979
+  type: 'test'
+  ...
+# Subtest: CustomGateway transcribes locally during the pause and waits to act
+ok 19 - CustomGateway transcribes locally during the pause and waits to act
+  ---
+  duration_ms: 5.987366
+  type: 'test'
+  ...
+# Subtest: CustomGateway drops the first transcript when speech resumes
+ok 20 - CustomGateway drops the first transcript when speech resumes
+  ---
+  duration_ms: 4.614804
+  type: 'test'
+  ...
+# Subtest: CustomGateway cancels a late transcript before and after the pause
+ok 21 - CustomGateway cancels a late transcript before and after the pause
+  ---
+  duration_ms: 7.913621
+  type: 'test'
+  ...
+# Subtest: a failed early request retries only the completed clip
+ok 22 - a failed early request retries only the completed clip
+  ---
+  duration_ms: 8.974849
+  type: 'test'
+  ...
+# Subtest: long speech and repeated pauses bound the amount of early local work
+ok 23 - long speech and repeated pauses bound the amount of early local work
+  ---
+  duration_ms: 247.737624
+  type: 'test'
+  ...
+# Subtest: a remote audio provider gets no speculative request
+ok 24 - a remote audio provider gets no speculative request
+  ---
+  duration_ms: 5.072715
+  type: 'test'
+  ...
+# Subtest: Google setup blocks media until handshake and typed input starts no background capture
+ok 25 - Google setup blocks media until handshake and typed input starts no background capture
+  ---
+  duration_ms: 37.182698
+  type: 'test'
+  ...
+# Subtest: live video suppresses duplicate frames and keeps streaming while a tool runs
+ok 26 - live video suppresses duplicate frames and keeps streaming while a tool runs
+  ---
+  duration_ms: 1011.434486
+  type: 'test'
+  ...
+# Subtest: OpenRouter uses a bearer key, 24 kHz and one tool reply per completed call
+ok 27 - OpenRouter uses a bearer key, 24 kHz and one tool reply per completed call
+  ---
+  duration_ms: 9.046731
+  type: 'test'
+  ...
+# Subtest: an invalid later call prevents the entire group from running
+ok 28 - an invalid later call prevents the entire group from running
+  ---
+  duration_ms: 15.284105
+  type: 'test'
+  ...
+# Subtest: tool cancellation aborts in-flight work and late tool feedback
+ok 29 - tool cancellation aborts in-flight work and late tool feedback
+  ---
+  duration_ms: 19.125096
+  type: 'test'
+  ...
+# Subtest: Stop discards in-flight frames, pending setup and later socket events
+ok 30 - Stop discards in-flight frames, pending setup and later socket events
+  ---
+  duration_ms: 8.973126
+  type: 'test'
+  ...
+# Subtest: Google refreshes only an idle session and ignores old socket messages
+ok 31 - Google refreshes only an idle session and ignores old socket messages
+  ---
+  duration_ms: 4.767922
+  type: 'test'
+  ...
+# Subtest: connection errors never echo upstream data or API keys
+ok 32 - connection errors never echo upstream data or API keys
+  ---
+  duration_ms: 19.108423
+  type: 'test'
+  ...
+# Subtest: OpenRouter uses its existing key and Google uses a separate key
+ok 33 - OpenRouter uses its existing key and Google uses a separate key
+  ---
+  duration_ms: 1.764455
+  type: 'test'
+  ...
+# Subtest: Gemini streams an answer to the bar before waiting for the audio turn to end
+ok 34 - Gemini streams an answer to the bar before waiting for the audio turn to end
+  ---
+  duration_ms: 6.883319
+  type: 'test'
+  ...
+# Subtest: a fresh tool ID cannot repeat a desktop input within a turn, but the next request can
+ok 35 - a fresh tool ID cannot repeat a desktop input within a turn, but the next request can
+  ---
+  duration_ms: 74.043204
+  type: 'test'
+  ...
+# Subtest: a final scroll transcript corrects direction, then closes the turn without a second input
+ok 36 - a final scroll transcript corrects direction, then closes the turn without a second input
+  ---
+  duration_ms: 9.084983
+  type: 'test'
+  ...
+# Subtest: exact OpenRouter voice actions return a result without another response request
+ok 37 - exact OpenRouter voice actions return a result without another response request
+  ---
+  duration_ms: 92.401668
+  type: 'test'
+  ...
+# Subtest: the label reader can relocate a mark but cannot authorize a click
+ok 38 - the label reader can relocate a mark but cannot authorize a click
+  ---
+  duration_ms: 9.433518
+  type: 'test'
+  ...
+# Subtest: Stop while checking a label prevents a late mark
+ok 39 - Stop while checking a label prevents a late mark
+  ---
+  duration_ms: 2.87099
+  type: 'test'
+  ...
+# Subtest: only unique, confident, whole lines can refine a label
+ok 40 - only unique, confident, whole lines can refine a label
+  ---
+  duration_ms: 8.315389
+  type: 'test'
+  ...
+# Subtest: Korean regional variants select Korean and unsupported UI locales fall back to English
+ok 41 - Korean regional variants select Korean and unsupported UI locales fall back to English
+  ---
+  duration_ms: 11.346026
+  type: 'test'
+  ...
+# Subtest: provider notices preserve dynamic values and privacy details
+ok 42 - provider notices preserve dynamic values and privacy details
+  ---
+  duration_ms: 1.836392
+  type: 'test'
+  ...
+# Subtest: static localization updates text and ARIA, but not option values or scripts
+ok 43 - static localization updates text and ARIA, but not option values or scripts
+  ---
+  duration_ms: 0.700142
+  type: 'test'
+  ...
+# Subtest: Windows gamepad state cannot masquerade as typing or mask real keys
+ok 44 - Windows gamepad state cannot masquerade as typing or mask real keys
+  ---
+  duration_ms: 2.277978
+  type: 'test'
+  ...
+# Subtest: pointer modes have bounded defaults even with malformed preferences
+ok 45 - pointer modes have bounded defaults even with malformed preferences
+  ---
+  duration_ms: 0.254018
+  type: 'test'
+  ...
+# Subtest: action drift is relative to the target, including diagonal movement
+ok 46 - action drift is relative to the target, including diagonal movement
+  ---
+  duration_ms: 0.386525
+  type: 'test'
+  ...
+# Subtest: standard tolerates seven pixels of stick drift, sensitive keeps the old thresholds
+ok 47 - standard tolerates seven pixels of stick drift, sensitive keeps the old thresholds
+  ---
+  duration_ms: 2.901126
+  type: 'test'
+  ...
+# Subtest: Controller tolerates slow drift while waiting but stops at the outer limit
+ok 48 - Controller tolerates slow drift while waiting but stops at the outer limit
+  ---
+  duration_ms: 4.406479
+  type: 'test'
+  ...
+# Subtest: Controller still catches deliberate jumps and sustained movement
+ok 49 - Controller still catches deliberate jumps and sustained movement
+  ---
+  duration_ms: 0.214129
+  type: 'test'
+  ...
+# Subtest: Windows realigns tolerated drift in physical coordinates and fails closed on a miss
+ok 50 - Windows realigns tolerated drift in physical coordinates and fails closed on a miss
+  ---
+  duration_ms: 3.695813
+  type: 'test'
+  ...
+# Subtest: Windows retries transient stick drift once and requires an exact final cursor position
+ok 51 - Windows retries transient stick drift once and requires an exact final cursor position
+  ---
+  duration_ms: 2.920644
+  type: 'test'
+  ...
+# Subtest: only supported language IDs reach prompts and saved preferences
+ok 52 - only supported language IDs reach prompts and saved preferences
+  ---
+  duration_ms: 60.865444
+  type: 'test'
+  ...
+# Subtest: every localized shortcut is exact in automatic and explicit language modes
+ok 53 - every localized shortcut is exact in automatic and explicit language modes
+  ---
+  duration_ms: 156.240718
+  type: 'test'
+  ...
+# Subtest: Whisper receives the correct token and keeps original scripts
+ok 54 - Whisper receives the correct token and keeps original scripts
+  ---
+  duration_ms: 208.978464
+  type: 'test'
+  ...
+# Subtest: the language index links every translated README and its examples work
+ok 55 - the language index links every translated README and its examples work
+  ---
+  duration_ms: 136.413678
+  type: 'test'
+  ...
+# Subtest: README demo cards link the play previews to their own players
+ok 56 - README demo cards link the play previews to their own players
+  ---
+  duration_ms: 74.330312
+  type: 'test'
+  ...
+# Subtest: translated READMEs keep installation, provider and support details current
+ok 57 - translated READMEs keep installation, provider and support details current
+  ---
+  duration_ms: 55.564879
+  type: 'test'
+  ...
+# Subtest: map a rotated, fractional-scale Hyprland monitor to logical coordinates
+ok 58 - map a rotated, fractional-scale Hyprland monitor to logical coordinates
+  ---
+  duration_ms: 3.447758
+  type: 'test'
+  ...
+# Subtest: Hyprland dispatch accepts integer coordinates only and keeps text on stdin
+ok 59 - Hyprland dispatch accepts integer coordinates only and keeps text on stdin
+  ---
+  duration_ms: 1.155168
+  type: 'test'
+  ...
+# Subtest: X11 uses xdotool, other Wayland compositors never fall through to X11 input
+ok 60 - X11 uses xdotool, other Wayland compositors never fall through to X11 input
+  ---
+  duration_ms: 1.654561
+  type: 'test'
+  ...
+# Subtest: setup verifies local vision metadata and prefers the tested small model
+ok 61 - setup verifies local vision metadata and prefers the tested small model
+  ---
+  duration_ms: 13.746247
+  type: 'test'
+  ...
+# Subtest: setup never suggests remote Ollama tags or a text-only model
+ok 62 - setup never suggests remote Ollama tags or a text-only model
+  ---
+  duration_ms: 3.485645
+  type: 'test'
+  ...
+# Subtest: local endpoints are restricted to IPv4 loopback and valid ports
+ok 63 - local endpoints are restricted to IPv4 loopback and valid ports
+  ---
+  duration_ms: 0.826189
+  type: 'test'
+  ...
+# Subtest: identify the running local service before sending input
+ok 64 - identify the running local service before sending input
+  ---
+  duration_ms: 5.954737
+  type: 'test'
+  ...
+# Subtest: Studio sends the current image and can only label a point request
+ok 65 - Studio sends the current image and can only label a point request
+  ---
+  duration_ms: 30.153006
+  type: 'test'
+  ...
+# Subtest: a model change or Stop during discovery prevents screen capture
+ok 66 - a model change or Stop during discovery prevents screen capture
+  ---
+  duration_ms: 16.970422
+  type: 'test'
+  ...
+# Subtest: local speech dispatches an exact built-in after 260 ms without capturing the screen
+ok 67 - local speech dispatches an exact built-in after 260 ms without capturing the screen
+  ---
+  duration_ms: 245.156356
+  type: 'test'
+  ...
+# Subtest: MiniCPM streams one second per frame, including silence, and never executes captions
+ok 68 - MiniCPM streams one second per frame, including silence, and never executes captions
+  ---
+  duration_ms: 26.31379
+  type: 'test'
+  ...
+# Subtest: Stop during a MiniCPM capture discards the pending input and all late replies
+ok 69 - Stop during a MiniCPM capture discards the pending input and all late replies
+  ---
+  duration_ms: 9.3181
+  type: 'test'
+  ...
+# Subtest: local vision sends only the latest frame and validates action feedback
+ok 70 - local vision sends only the latest frame and validates action feedback
+  ---
+  duration_ms: 36.676198
+  type: 'test'
+  ...
+# Subtest: local vision turns off thinking so the token budget goes to the answer
+ok 71 - local vision turns off thinking so the token budget goes to the answer
+  ---
+  duration_ms: 2.793275
+  type: 'test'
+  ...
+# Subtest: local vision rejects unsupported model actions without executing them
+ok 72 - local vision rejects unsupported model actions without executing them
+  ---
+  duration_ms: 5.924221
+  type: 'test'
+  ...
+# Subtest: discard late local results after manual takeover
+ok 73 - discard late local results after manual takeover
+  ---
+  duration_ms: 0.440796
+  type: 'test'
+  ...
+# Subtest: Gemini 4 defaults respect explicit model choices and provider credentials
+ok 74 - Gemini 4 defaults respect explicit model choices and provider credentials
+  ---
+  duration_ms: 18.382834
+  type: 'test'
+  ...
+# Subtest: ChatGPT local voice is opt-in and survives switching providers
+ok 75 - ChatGPT local voice is opt-in and survives switching providers
+  ---
+  duration_ms: 1.093136
+  type: 'test'
+  ...
+# Subtest: provider secrets, overrides and model selections stay independent
+ok 76 - provider secrets, overrides and model selections stay independent
+  ---
+  duration_ms: 0.7803
+  type: 'test'
+  ...
+# Subtest: block key mixups and insecure key storage
+ok 77 - block key mixups and insecure key storage
+  ---
+  duration_ms: 6.638094
+  type: 'test'
+  ...
+# Subtest: catalogs prefer voice, require vision, and exclude batch-only or tool-less routes
+ok 78 - catalogs prefer voice, require vision, and exclude batch-only or tool-less routes
+  ---
+  duration_ms: 1.071614
+  type: 'test'
+  ...
+# Subtest: permission checks represent the active OS and missing Omarchy tools
+ok 79 - permission checks represent the active OS and missing Omarchy tools
+  ---
+  duration_ms: 0.733732
+  type: 'test'
+  ...
+# Subtest: a covered target parks the bar once and restores it without taking focus
+ok 80 - a covered target parks the bar once and restores it without taking focus
+  ---
+  duration_ms: 2.747056
+  type: 'test'
+  ...
+# Subtest: OpenRouter voice, vision, action feedback and text use the selected model
+ok 81 - OpenRouter voice, vision, action feedback and text use the selected model
+  ---
+  duration_ms: 2.118391
+  type: 'test'
+  ...
+# Subtest: voice preparation overlaps the pause without submitting partial speech
+ok 82 - voice preparation overlaps the pause without submitting partial speech
+  ---
+  duration_ms: 20.422367
+  type: 'test'
+  ...
+# Subtest: macOS requests the microphone once and respects each permission state
+ok 83 - macOS requests the microphone once and respects each permission state
+  ---
+  duration_ms: 73.322007
+  type: 'test'
+  ...
+# Subtest: declining the native prompt does not bounce the user into Settings
+ok 84 - declining the native prompt does not bounce the user into Settings
+  ---
+  duration_ms: 6.499668
+  type: 'test'
+  ...
+# Subtest: Mac builds include microphone usage text and an audio-input entitlement for app and helpers
+ok 85 - Mac builds include microphone usage text and an audio-input entitlement for app and helpers
+  ---
+  duration_ms: 3.559094
+  type: 'test'
+  ...
+# Subtest: allow only named folders and apps, including polite spoken requests
+ok 86 - allow only named folders and apps, including polite spoken requests
+  ---
+  duration_ms: 23.751013
+  type: 'test'
+  ...
+# Subtest: navigation, selection and formatting send chords supported by each platform
+ok 87 - navigation, selection and formatting send chords supported by each platform
+  ---
+  duration_ms: 1.480883
+  type: 'test'
+  ...
+# Subtest: pointer actions use the current location and literals preserve punctuation
+ok 88 - pointer actions use the current location and literals preserve punctuation
+  ---
+  duration_ms: 2.269266
+  type: 'test'
+  ...
+# Subtest: exact shortcuts accept whitespace after sentence-final punctuation
+ok 89 - exact shortcuts accept whitespace after sentence-final punctuation
+  ---
+  duration_ms: 3.52922
+  type: 'test'
+  ...
+# Subtest: a little more follows only a recent, completed local scroll
+ok 90 - a little more follows only a recent, completed local scroll
+  ---
+  duration_ms: 0.656136
+  type: 'test'
+  ...
+# Subtest: LocalVision routes Whisper shortcuts without requesting a screen or a model
+ok 91 - LocalVision routes Whisper shortcuts without requesting a screen or a model
+  ---
+  duration_ms: 74.485803
+  type: 'test'
+  ...
+# Subtest: Vercel routes Whisper shortcuts without requesting a screen or a model
+ok 92 - Vercel routes Whisper shortcuts without requesting a screen or a model
+  ---
+  duration_ms: 22.484655
+  type: 'test'
+  ...
+# Subtest: no account means no screen capture or API fallback
+ok 93 - no account means no screen capture or API fallback
+  ---
+  duration_ms: 6.88463
+  type: 'test'
+  ...
+# Subtest: one ephemeral ChatGPT thread handles screen, tools, feedback and audio
+ok 94 - one ephemeral ChatGPT thread handles screen, tools, feedback and audio
+  ---
+  duration_ms: 15.661456
+  type: 'test'
+  ...
+# Subtest: no desktop action after interruption
+ok 95 - no desktop action after interruption
+  ---
+  duration_ms: 1.538589
+  type: 'test'
+  ...
+# Subtest: a vision-only ChatGPT connection can navigate by voice without a screenshot or model turn
+ok 96 - a vision-only ChatGPT connection can navigate by voice without a screenshot or model turn
+  ---
+  duration_ms: 378.434624
+  type: 'test'
+  ...
+# Subtest: other Whisper commands go to ChatGPT as text with a fresh frame, even on audio-capable models
+ok 97 - other Whisper commands go to ChatGPT as text with a fresh frame, even on audio-capable models
+  ---
+  duration_ms: 89.690169
+  type: 'test'
+  ...
+# Subtest: ChatGPT drops paused, corrected and stopped Whisper requests
+ok 98 - ChatGPT drops paused, corrected and stopped Whisper requests
+  ---
+  duration_ms: 99.113619
+  type: 'test'
+  ...
+# Subtest: an unavailable local server cannot switch ChatGPT back to uploading microphone audio
+ok 99 - an unavailable local server cannot switch ChatGPT back to uploading microphone audio
+  ---
+  duration_ms: 3.182513
+  type: 'test'
+  ...
+# Subtest: ChatGPT can correct an oversized batch once before any actions run
+ok 100 - ChatGPT can correct an oversized batch once before any actions run
+  ---
+  duration_ms: 5.927676
+  type: 'test'
+  ...
+# Subtest: local speech segmentation rejects short noises and sends a WAV after pause
+ok 101 - local speech segmentation rejects short noises and sends a WAV after pause
+  ---
+  duration_ms: 4.029343
+  type: 'test'
+  ...
+# Subtest: Fast requires an advertised tier and explicit selection
+ok 102 - Fast requires an advertised tier and explicit selection
+  ---
+  duration_ms: 66.528081
+  type: 'test'
+  ...
+# Subtest: updates select the newest stable platform and architecture, even for split releases
+ok 103 - updates select the newest stable platform and architecture, even for split releases
+  ---
+  duration_ms: 1.873256
+  type: 'test'
+  ...
+# Subtest: manifest must match the selected version, filename and SHA-512 format
+ok 104 - manifest must match the selected version, filename and SHA-512 format
+  ---
+  duration_ms: 0.650868
+  type: 'test'
+  ...
+# Subtest: download and restart are separate user choices
+ok 105 - download and restart are separate user choices
+  ---
+  duration_ms: 199.386963
+  type: 'test'
+  ...
+# Subtest: an active task blocks installation even if it starts inside the confirmation dialog
+ok 106 - an active task blocks installation even if it starts inside the confirmation dialog
+  ---
+  duration_ms: 1.327856
+  type: 'test'
+  ...
+# Subtest: a source build only opens the official release page
+ok 107 - a source build only opens the official release page
+  ---
+  duration_ms: 5.00218
+  type: 'test'
+  ...
+# Subtest: daily checks notify once and never trigger a download or modal
+ok 108 - daily checks notify once and never trigger a download or modal
+  ---
+  duration_ms: 1.968458
+  type: 'test'
+  ...
+# Subtest: gateway saves and removes only its own credential, with an environment override
+ok 109 - gateway saves and removes only its own credential, with an environment override
+  ---
+  duration_ms: 4.075702
+  type: 'test'
+  ...
+# Subtest: public catalog filters out text-only, batch and non-tool models without sending a key
+ok 110 - public catalog filters out text-only, batch and non-tool models without sending a key
+  ---
+  duration_ms: 163.231914
+  type: 'test'
+  ...
+# Subtest: Whisper gets the audio, the gateway gets text and one fresh image after each action
+ok 111 - Whisper gets the audio, the gateway gets text and one fresh image after each action
+  ---
+  duration_ms: 28.893535
+  type: 'test'
+  ...
+# Subtest: spoken built-ins never take a screenshot or contact Vercel
+ok 112 - spoken built-ins never take a screenshot or contact Vercel
+  ---
+  duration_ms: 9.043751
+  type: 'test'
+  ...
+# Subtest: Stop cancels transcription and blocks tool calls that arrive after cancellation
+ok 113 - Stop cancels transcription and blocks tool calls that arrive after cancellation
+  ---
+  duration_ms: 18.895153
+  type: 'test'
+  ...
+# Subtest: gateway failures surface actionable errors without falling back to another service
+ok 114 - gateway failures surface actionable errors without falling back to another service
+  ---
+  duration_ms: 11.736507
+  type: 'test'
+  ...
+# Subtest: a custom provider uses its own base URL and optional API key
+ok 115 - a custom provider uses its own base URL and optional API key
+  ---
+  duration_ms: 13.268436
+  type: 'test'
+  ...
+1..115
+# tests 115
+# suites 0
+# pass 115
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4132.878124

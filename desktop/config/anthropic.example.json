@@ -1,0 +1,1 @@
+{"protocol":"anthropic","endpoint":"https://api.anthropic.com/v1/messages","model":"YOUR_MODEL_ID","key_env":"OPENDIVE_API_KEY"}

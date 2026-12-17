@@ -1,0 +1,28 @@
+OpenDive actual execution log
+Tue Dec 15 17:08:51 UTC 2026
+--- original source and fixtures ---
+oracle.jsonl: 1106/1106 original-side matches
+extra.jsonl: 1150/1150 original-side matches
+held-out.jsonl: 900/900 original-side matches
+v3-sync.jsonl: 824/824 original-side matches
+v3-effects.jsonl: 226/226 original-side matches
+realtime-simulation.jsonl: 224/224 original-side matches
+Source hashes verified; 4430 original-side matches. This is not a Rust test.
+exit=0
+--- MiniCPM and OCR oracle ---
+20 MiniCPM scenarios, 128 event snapshots; 40 OCR bitmaps from original. Rust not executed.
+exit=0
+--- independent simulator (legacy behavior) ---
+Independent Python model: 224/224 scenarios; 2935 snapshots checked; 0 scenario mismatches
+Mutation stale-frame: 1 scenarios detect changed behavior
+Mutation stale-act: 2 scenarios detect changed behavior
+Mutation duplicate-act: 66 scenarios detect changed behavior
+Mutation preview-boundary: 2 scenarios detect changed behavior
+Mutation round-cap: 1 scenarios detect changed behavior
+exit=0
+--- toolchain ---
+cargo unavailable
+rustc unavailable
+rust-anything unavailable
+BLOCKED: cargo missing
+exit=2

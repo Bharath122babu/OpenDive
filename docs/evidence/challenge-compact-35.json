@@ -1,0 +1,245 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "fixture_seed": 48371,
+  "approval": "automated one-approval per plan",
+  "baseline_local_default": [
+    {
+      "case": "polar-relay",
+      "error": "No local match; explicitly enable the configured API"
+    },
+    {
+      "case": "cryogate",
+      "error": "No local match; explicitly enable the configured API"
+    },
+    {
+      "case": "nereid-lab",
+      "error": "No local match; explicitly enable the configured API"
+    }
+  ],
+  "rows": [
+    {
+      "case": "polar-relay",
+      "strict_pass": false,
+      "kind": "mesh salvage",
+      "plan_seconds": 7.2,
+      "planned_parts": 13,
+      "execution_seconds": 3.907,
+      "artifact": "polar-relay-repair\\Assembly-cdopmmkk",
+      "checks": {
+        "mesh_reuse_chassis_and_dish": true,
+        "mesh_reuse_distinct_nacelles": true,
+        "assembled_layout": true,
+        "nacelles_symmetric_explosion_and_return": true,
+        "dish_lifts_and_returns": true,
+        "deck_struts_and_forward_sensor": false,
+        "four_amber_corner_markers": true,
+        "leftover_stock_excluded": true,
+        "brief_part_count_and_frame": true,
+        "two_framed_cameras": true,
+        "hero_contains_full_geometry": true,
+        "editable_meshes": true,
+        "glb_names_and_visible_extent": true,
+        "decoded_visible_distinct_renders": true,
+        "original_source_unchanged": true
+      },
+      "pass_checks": 14,
+      "total_checks": 15,
+      "calls": 1,
+      "seconds_through_grade": 11.884
+    },
+    {
+      "case": "cryogate",
+      "strict_pass": true,
+      "kind": "original asset",
+      "plan_seconds": 6.343,
+      "planned_parts": 23,
+      "execution_seconds": 3.963,
+      "artifact": "cryogate-repair\\Assembly-em9j5mwa",
+      "checks": {
+        "main_ring_at_center_with_clear_hole": true,
+        "bilateral_support_and_platform": true,
+        "eight_even_cyan_beacons": true,
+        "inner_ring_animates_about_y": true,
+        "access_on_both_sides_and_ramp": true,
+        "warm_signal_accents": true,
+        "unobstructed_aperture": true,
+        "brief_part_count_and_frame": true,
+        "two_framed_cameras": true,
+        "hero_contains_full_geometry": true,
+        "editable_meshes": true,
+        "glb_names_and_visible_extent": true,
+        "decoded_visible_distinct_renders": true
+      },
+      "pass_checks": 13,
+      "total_checks": 13,
+      "calls": 1,
+      "seconds_through_grade": 11.133
+    },
+    {
+      "case": "nereid-lab",
+      "strict_pass": false,
+      "kind": "original asset",
+      "error": "Provider HTTP 503; no retry",
+      "calls": 1,
+      "seconds_through_grade": 3.536
+    }
+  ],
+  "first_pass_strict_successes": 0,
+  "attempts": [
+    [
+      {
+        "case": "polar-relay",
+        "strict_pass": false,
+        "kind": "mesh salvage",
+        "plan_seconds": 10.029,
+        "planned_parts": 13,
+        "execution_seconds": 4.792,
+        "artifact": "polar-relay\\Assembly-zlpy09f1",
+        "checks": {
+          "mesh_reuse_chassis_and_dish": true,
+          "mesh_reuse_distinct_nacelles": true,
+          "assembled_layout": true,
+          "nacelles_symmetric_explosion_and_return": true,
+          "dish_lifts_and_returns": true,
+          "deck_struts_and_forward_sensor": false,
+          "four_amber_corner_markers": true,
+          "leftover_stock_excluded": true,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": false,
+          "hero_contains_full_geometry": false,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true,
+          "original_source_unchanged": true
+        },
+        "pass_checks": 12,
+        "total_checks": 15,
+        "calls": 1,
+        "seconds_through_grade": 16.05
+      },
+      {
+        "case": "polar-relay",
+        "strict_pass": false,
+        "kind": "mesh salvage",
+        "plan_seconds": 7.2,
+        "planned_parts": 13,
+        "execution_seconds": 3.907,
+        "artifact": "polar-relay-repair\\Assembly-cdopmmkk",
+        "checks": {
+          "mesh_reuse_chassis_and_dish": true,
+          "mesh_reuse_distinct_nacelles": true,
+          "assembled_layout": true,
+          "nacelles_symmetric_explosion_and_return": true,
+          "dish_lifts_and_returns": true,
+          "deck_struts_and_forward_sensor": false,
+          "four_amber_corner_markers": true,
+          "leftover_stock_excluded": true,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": true,
+          "hero_contains_full_geometry": true,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true,
+          "original_source_unchanged": true
+        },
+        "pass_checks": 14,
+        "total_checks": 15,
+        "calls": 1,
+        "seconds_through_grade": 11.884
+      }
+    ],
+    [
+      {
+        "case": "cryogate",
+        "strict_pass": false,
+        "kind": "original asset",
+        "plan_seconds": 6.578,
+        "planned_parts": 21,
+        "execution_seconds": 4.039,
+        "artifact": "cryogate\\Assembly-zzwrpnp_",
+        "checks": {
+          "main_ring_at_center_with_clear_hole": true,
+          "bilateral_support_and_platform": true,
+          "eight_even_cyan_beacons": false,
+          "inner_ring_animates_about_y": true,
+          "access_on_both_sides_and_ramp": true,
+          "warm_signal_accents": true,
+          "unobstructed_aperture": true,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": false,
+          "hero_contains_full_geometry": false,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true
+        },
+        "pass_checks": 10,
+        "total_checks": 13,
+        "calls": 1,
+        "seconds_through_grade": 11.393
+      },
+      {
+        "case": "cryogate",
+        "strict_pass": true,
+        "kind": "original asset",
+        "plan_seconds": 6.343,
+        "planned_parts": 23,
+        "execution_seconds": 3.963,
+        "artifact": "cryogate-repair\\Assembly-em9j5mwa",
+        "checks": {
+          "main_ring_at_center_with_clear_hole": true,
+          "bilateral_support_and_platform": true,
+          "eight_even_cyan_beacons": true,
+          "inner_ring_animates_about_y": true,
+          "access_on_both_sides_and_ramp": true,
+          "warm_signal_accents": true,
+          "unobstructed_aperture": true,
+          "brief_part_count_and_frame": true,
+          "two_framed_cameras": true,
+          "hero_contains_full_geometry": true,
+          "editable_meshes": true,
+          "glb_names_and_visible_extent": true,
+          "decoded_visible_distinct_renders": true
+        },
+        "pass_checks": 13,
+        "total_checks": 13,
+        "calls": 1,
+        "seconds_through_grade": 11.133
+      }
+    ],
+    [
+      {
+        "case": "nereid-lab",
+        "strict_pass": false,
+        "kind": "original asset",
+        "error": "Provider HTTP 503; no retry",
+        "calls": 1,
+        "seconds_through_grade": 3.536
+      },
+      {
+        "case": "nereid-lab",
+        "strict_pass": false,
+        "kind": "original asset",
+        "error": "Keyframes need increasing frame numbers, positions and rotations.",
+        "calls": 1,
+        "seconds_through_grade": 5.833
+      }
+    ]
+  ],
+  "strict_successes": 1,
+  "completed_artifact_sets": 2,
+  "median_seconds_through_grade": 22.526,
+  "negative_wrong_export_rejected": true,
+  "usage": {
+    "calls": 6,
+    "image_bytes": 0,
+    "input_tokens": 7045,
+    "output_tokens": 5532,
+    "unknown_usage": 1,
+    "last_ms": 5831.8,
+    "request_bytes": 26180,
+    "reserved_output_tokens": 24576,
+    "reported_cost_credits": 0,
+    "cost_reports": 0
+  },
+  "estimated_paid_usd": null
+}

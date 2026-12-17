@@ -1,0 +1,6 @@
+Independent Python model: 224/224 scenarios; 2935 snapshots checked; 0 scenario mismatches
+Mutation stale-frame: 1 scenarios detect changed behavior
+Mutation stale-act: 2 scenarios detect changed behavior
+Mutation duplicate-act: 66 scenarios detect changed behavior
+Mutation preview-boundary: 2 scenarios detect changed behavior
+Mutation round-cap: 1 scenarios detect changed behavior

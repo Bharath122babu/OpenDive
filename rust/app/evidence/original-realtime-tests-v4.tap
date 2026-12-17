@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: fast path uses exact commands and preserves literal content
+ok 1 - fast path uses exact commands and preserves literal content
+  ---
+  duration_ms: 14.072973
+  type: 'test'
+  ...
+# Subtest: reject malformed actions before executing a batch
+ok 2 - reject malformed actions before executing a batch
+  ---
+  duration_ms: 0.619176
+  type: 'test'
+  ...
+# Subtest: cold request queues behind configuration and batches feedback on same socket
+ok 3 - cold request queues behind configuration and batches feedback on same socket
+  ---
+  duration_ms: 3.752912
+  type: 'test'
+  ...
+# Subtest: voice interruption cancels pending actions and drops stale results
+ok 4 - voice interruption cancels pending actions and drops stale results
+  ---
+  duration_ms: 0.819022
+  type: 'test'
+  ...
+# Subtest: interrupting a running batch does not end its replacement
+ok 5 - interrupting a running batch does not end its replacement
+  ---
+  duration_ms: 0.385951
+  type: 'test'
+  ...
+# Subtest: a typed correction supersedes speech even if the audio commit arrives late
+ok 6 - a typed correction supersedes speech even if the audio commit arrives late
+  ---
+  duration_ms: 0.361806
+  type: 'test'
+  ...
+# Subtest: Realtime starts a completed call early and executes it only once
+ok 7 - Realtime starts a completed call early and executes it only once
+  ---
+  duration_ms: 0.424258
+  type: 'test'
+  ...
+# Subtest: speech preview uploads only the first and latest distinct views
+ok 8 - speech preview uploads only the first and latest distinct views
+  ---
+  duration_ms: 0.335907
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 370.075755

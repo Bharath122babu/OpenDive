@@ -1,0 +1,900 @@
+{"query":{"op":"local","input":"hey opensky, scroll up 2165","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2165}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-39,"y":87}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"65902"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"scroll up 1434!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1434}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-12,"y":67}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"40107"}},"expected":{"ok":"http://127.0.0.1:40107"}}
+{"query":{"op":"local","input":"could you scroll down 2488","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2488}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-26,"y":78}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"5027"}},"expected":{"ok":"http://127.0.0.1:5027"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 902!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":902}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-11,"y":85}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"45582"}},"expected":{"ok":"http://127.0.0.1:45582"}}
+{"query":{"op":"local","input":"scroll up 457","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-457}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-9,"y":73}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"38892"}},"expected":{"ok":"http://127.0.0.1:38892"}}
+{"query":{"op":"local","input":"scroll up 1614","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1614}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-11,"y":81}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"54439"}},"expected":{"ok":"http://127.0.0.1:54439"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2392!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2392}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-5,"y":66}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"12541"}},"expected":{"ok":"http://127.0.0.1:12541"}}
+{"query":{"op":"local","input":"scroll down 2077","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2077}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-37,"y":75}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"5375"}},"expected":{"ok":"http://127.0.0.1:5375"}}
+{"query":{"op":"local","input":"could you scroll down 559","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":559}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-19,"y":68}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"36894"}},"expected":{"ok":"http://127.0.0.1:36894"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 256!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-256}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-3,"y":78}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"34229"}},"expected":{"ok":"http://127.0.0.1:34229"}}
+{"query":{"op":"local","input":"please scroll up 2412!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2412}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-19,"y":69}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"60676"}},"expected":{"ok":"http://127.0.0.1:60676"}}
+{"query":{"op":"local","input":"could you scroll up 0","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":0}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-30,"y":79}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17378"}},"expected":{"ok":"http://127.0.0.1:17378"}}
+{"query":{"op":"local","input":"could you scroll down 701!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":701}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-32,"y":93}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"27572"}},"expected":{"ok":"http://127.0.0.1:27572"}}
+{"query":{"op":"local","input":"please scroll down 2369","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2369}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-8,"y":69}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"47305"}},"expected":{"ok":"http://127.0.0.1:47305"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 448","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":448}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-21,"y":86}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"67475"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"could you scroll up 1326!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1326}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-26,"y":68}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"4833"}},"expected":{"ok":"http://127.0.0.1:4833"}}
+{"query":{"op":"local","input":"please scroll up 992!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-992}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-18,"y":60}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"56216"}},"expected":{"ok":"http://127.0.0.1:56216"}}
+{"query":{"op":"local","input":"could you scroll up 950!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-950}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-38,"y":81}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"35356"}},"expected":{"ok":"http://127.0.0.1:35356"}}
+{"query":{"op":"local","input":"could you scroll down 2967!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2967}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-31,"y":77}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"68717"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"could you scroll down 20","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":20}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-28,"y":97}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"22050"}},"expected":{"ok":"http://127.0.0.1:22050"}}
+{"query":{"op":"local","input":"please scroll down 795","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":795}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-11,"y":75}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"33058"}},"expected":{"ok":"http://127.0.0.1:33058"}}
+{"query":{"op":"local","input":"scroll down 1155","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":1155}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-26,"y":62}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"62041"}},"expected":{"ok":"http://127.0.0.1:62041"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 117!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":117}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-31,"y":60}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"49287"}},"expected":{"ok":"http://127.0.0.1:49287"}}
+{"query":{"op":"local","input":"could you scroll down 1335","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1335}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-27,"y":96}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"61088"}},"expected":{"ok":"http://127.0.0.1:61088"}}
+{"query":{"op":"local","input":"could you scroll up 251","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-251}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-39,"y":81}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"33890"}},"expected":{"ok":"http://127.0.0.1:33890"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1828","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1828}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-35,"y":88}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"62959"}},"expected":{"ok":"http://127.0.0.1:62959"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 1014!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1014}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-25,"y":99}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"20435"}},"expected":{"ok":"http://127.0.0.1:20435"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1125!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1125}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-5,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"683"}},"expected":{"ok":"http://127.0.0.1:683"}}
+{"query":{"op":"local","input":"please scroll up 1543!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1543}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-31,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"6038"}},"expected":{"ok":"http://127.0.0.1:6038"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1287","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1287}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-29,"y":76}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32639"}},"expected":{"ok":"http://127.0.0.1:32639"}}
+{"query":{"op":"local","input":"scroll down 1786!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":1786}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-20,"y":99}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"13702"}},"expected":{"ok":"http://127.0.0.1:13702"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 1367","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1367}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-2,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"46340"}},"expected":{"ok":"http://127.0.0.1:46340"}}
+{"query":{"op":"local","input":"please scroll up 281!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-281}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-5,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"29189"}},"expected":{"ok":"http://127.0.0.1:29189"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1764","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1764}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-37,"y":92}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"61215"}},"expected":{"ok":"http://127.0.0.1:61215"}}
+{"query":{"op":"local","input":"scroll up 520","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-520}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-5,"y":61}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"29806"}},"expected":{"ok":"http://127.0.0.1:29806"}}
+{"query":{"op":"local","input":"please scroll down 1988!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1988}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-15,"y":79}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"67999"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"scroll down 257!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":257}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-24,"y":83}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"58142"}},"expected":{"ok":"http://127.0.0.1:58142"}}
+{"query":{"op":"local","input":"please scroll up 2641","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2641}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-6,"y":83}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"929"}},"expected":{"ok":"http://127.0.0.1:929"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2446!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2446}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-38,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"68249"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"scroll up 207!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-207}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-14,"y":68}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"39169"}},"expected":{"ok":"http://127.0.0.1:39169"}}
+{"query":{"op":"local","input":"could you scroll up 1282","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1282}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-27,"y":94}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"51982"}},"expected":{"ok":"http://127.0.0.1:51982"}}
+{"query":{"op":"local","input":"could you scroll down 518!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":518}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-6,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"30124"}},"expected":{"ok":"http://127.0.0.1:30124"}}
+{"query":{"op":"local","input":"scroll up 1568","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1568}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-40,"y":73}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"30944"}},"expected":{"ok":"http://127.0.0.1:30944"}}
+{"query":{"op":"local","input":"could you scroll down 2228!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2228}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-5,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"18942"}},"expected":{"ok":"http://127.0.0.1:18942"}}
+{"query":{"op":"local","input":"please scroll up 891!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-891}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-31,"y":68}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"11724"}},"expected":{"ok":"http://127.0.0.1:11724"}}
+{"query":{"op":"local","input":"could you scroll up 2823","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2823}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-11,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"39886"}},"expected":{"ok":"http://127.0.0.1:39886"}}
+{"query":{"op":"local","input":"please scroll up 974","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-974}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-34,"y":71}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"10639"}},"expected":{"ok":"http://127.0.0.1:10639"}}
+{"query":{"op":"local","input":"could you scroll up 1697!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1697}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-8,"y":66}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"25805"}},"expected":{"ok":"http://127.0.0.1:25805"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 275!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":275}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-38,"y":70}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"25959"}},"expected":{"ok":"http://127.0.0.1:25959"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2254","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2254}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-20,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"55990"}},"expected":{"ok":"http://127.0.0.1:55990"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2353!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2353}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-9,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"22410"}},"expected":{"ok":"http://127.0.0.1:22410"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 527!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-527}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-33,"y":93}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"29629"}},"expected":{"ok":"http://127.0.0.1:29629"}}
+{"query":{"op":"local","input":"could you scroll down 2532","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2532}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-32,"y":72}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21522"}},"expected":{"ok":"http://127.0.0.1:21522"}}
+{"query":{"op":"local","input":"could you scroll up 1539","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1539}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-10,"y":93}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"6300"}},"expected":{"ok":"http://127.0.0.1:6300"}}
+{"query":{"op":"local","input":"could you scroll up 1354","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1354}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-2,"y":87}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"4019"}},"expected":{"ok":"http://127.0.0.1:4019"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 908","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-908}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-2,"y":85}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"25775"}},"expected":{"ok":"http://127.0.0.1:25775"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1135","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1135}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-37,"y":70}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"53728"}},"expected":{"ok":"http://127.0.0.1:53728"}}
+{"query":{"op":"local","input":"scroll down 1193!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":1193}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-22,"y":70}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"31290"}},"expected":{"ok":"http://127.0.0.1:31290"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2114","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2114}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-6,"y":94}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"18406"}},"expected":{"ok":"http://127.0.0.1:18406"}}
+{"query":{"op":"local","input":"could you scroll down 455!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":455}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-18,"y":92}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32687"}},"expected":{"ok":"http://127.0.0.1:32687"}}
+{"query":{"op":"local","input":"could you scroll up 2384","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2384}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-21,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"28194"}},"expected":{"ok":"http://127.0.0.1:28194"}}
+{"query":{"op":"local","input":"could you scroll up 2138","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2138}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-2,"y":68}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32832"}},"expected":{"ok":"http://127.0.0.1:32832"}}
+{"query":{"op":"local","input":"scroll down 1778!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1778}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-29,"y":80}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"49102"}},"expected":{"ok":"http://127.0.0.1:49102"}}
+{"query":{"op":"local","input":"could you scroll down 2098","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2098}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-20,"y":85}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"11919"}},"expected":{"ok":"http://127.0.0.1:11919"}}
+{"query":{"op":"local","input":"please scroll down 2993!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2993}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-19,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"3788"}},"expected":{"ok":"http://127.0.0.1:3788"}}
+{"query":{"op":"local","input":"could you scroll up 561","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-561}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-14,"y":70}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"43912"}},"expected":{"ok":"http://127.0.0.1:43912"}}
+{"query":{"op":"local","input":"could you scroll up 1999!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1999}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-16,"y":82}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"56844"}},"expected":{"ok":"http://127.0.0.1:56844"}}
+{"query":{"op":"local","input":"could you scroll up 2935!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2935}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-38,"y":95}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"6957"}},"expected":{"ok":"http://127.0.0.1:6957"}}
+{"query":{"op":"local","input":"could you scroll up 1191!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1191}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-11,"y":69}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"3728"}},"expected":{"ok":"http://127.0.0.1:3728"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1312","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1312}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-15,"y":79}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"9435"}},"expected":{"ok":"http://127.0.0.1:9435"}}
+{"query":{"op":"local","input":"could you scroll down 2755!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2755}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-16,"y":78}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"3171"}},"expected":{"ok":"http://127.0.0.1:3171"}}
+{"query":{"op":"local","input":"could you scroll down 2246","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2246}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-6,"y":73}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"44788"}},"expected":{"ok":"http://127.0.0.1:44788"}}
+{"query":{"op":"local","input":"please scroll down 110","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":110}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-31,"y":95}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"29374"}},"expected":{"ok":"http://127.0.0.1:29374"}}
+{"query":{"op":"local","input":"scroll up 1623","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1623}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-38,"y":76}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"35764"}},"expected":{"ok":"http://127.0.0.1:35764"}}
+{"query":{"op":"local","input":"scroll up 849","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-849}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-15,"y":99}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"54284"}},"expected":{"ok":"http://127.0.0.1:54284"}}
+{"query":{"op":"local","input":"scroll down 411","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":411}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-32,"y":69}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"61578"}},"expected":{"ok":"http://127.0.0.1:61578"}}
+{"query":{"op":"local","input":"scroll down 2081!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2081}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-7,"y":81}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"8727"}},"expected":{"ok":"http://127.0.0.1:8727"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 42!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-42}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-23,"y":92}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"14158"}},"expected":{"ok":"http://127.0.0.1:14158"}}
+{"query":{"op":"local","input":"could you scroll up 1111!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1111}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-24,"y":96}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"5955"}},"expected":{"ok":"http://127.0.0.1:5955"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 356","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":356}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-27,"y":88}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"61410"}},"expected":{"ok":"http://127.0.0.1:61410"}}
+{"query":{"op":"local","input":"could you scroll down 2263!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2263}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-3,"y":89}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"59184"}},"expected":{"ok":"http://127.0.0.1:59184"}}
+{"query":{"op":"local","input":"scroll up 1935!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1935}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-6,"y":84}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"60766"}},"expected":{"ok":"http://127.0.0.1:60766"}}
+{"query":{"op":"local","input":"could you scroll up 956","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-956}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-24,"y":67}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"67753"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2800","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2800}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-11,"y":60}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"34444"}},"expected":{"ok":"http://127.0.0.1:34444"}}
+{"query":{"op":"local","input":"could you scroll up 2822","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2822}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-21,"y":70}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"61570"}},"expected":{"ok":"http://127.0.0.1:61570"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2701","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2701}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-18,"y":67}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"13322"}},"expected":{"ok":"http://127.0.0.1:13322"}}
+{"query":{"op":"local","input":"please scroll down 2983","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2983}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-3,"y":85}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"52387"}},"expected":{"ok":"http://127.0.0.1:52387"}}
+{"query":{"op":"local","input":"please scroll down 2441!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2441}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-21,"y":73}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"18439"}},"expected":{"ok":"http://127.0.0.1:18439"}}
+{"query":{"op":"local","input":"scroll down 378!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":378}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-13,"y":85}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"9975"}},"expected":{"ok":"http://127.0.0.1:9975"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2823!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2823}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-39,"y":68}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"22214"}},"expected":{"ok":"http://127.0.0.1:22214"}}
+{"query":{"op":"local","input":"scroll up 2713!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2713}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-23,"y":73}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"53432"}},"expected":{"ok":"http://127.0.0.1:53432"}}
+{"query":{"op":"local","input":"please scroll down 1931","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1931}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-38,"y":84}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"5032"}},"expected":{"ok":"http://127.0.0.1:5032"}}
+{"query":{"op":"local","input":"scroll up 2567","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2567}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-25,"y":67}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"29444"}},"expected":{"ok":"http://127.0.0.1:29444"}}
+{"query":{"op":"local","input":"could you scroll up 1296!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1296}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-4,"y":84}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21069"}},"expected":{"ok":"http://127.0.0.1:21069"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1640","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1640}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-1,"y":77}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"42229"}},"expected":{"ok":"http://127.0.0.1:42229"}}
+{"query":{"op":"local","input":"please scroll up 1102","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1102}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-38,"y":79}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"39670"}},"expected":{"ok":"http://127.0.0.1:39670"}}
+{"query":{"op":"local","input":"could you scroll down 840","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":840}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-15,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21032"}},"expected":{"ok":"http://127.0.0.1:21032"}}
+{"query":{"op":"local","input":"please scroll down 1985!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1985}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-7,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"9516"}},"expected":{"ok":"http://127.0.0.1:9516"}}
+{"query":{"op":"local","input":"scroll down 218!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":218}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-13,"y":85}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32230"}},"expected":{"ok":"http://127.0.0.1:32230"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 887!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":887}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-35,"y":72}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"41617"}},"expected":{"ok":"http://127.0.0.1:41617"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2011","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2011}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-19,"y":78}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"31261"}},"expected":{"ok":"http://127.0.0.1:31261"}}
+{"query":{"op":"local","input":"scroll down 2028","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2028}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-19,"y":97}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"18287"}},"expected":{"ok":"http://127.0.0.1:18287"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1394!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1394}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-27,"y":96}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"26580"}},"expected":{"ok":"http://127.0.0.1:26580"}}
+{"query":{"op":"local","input":"please scroll down 1954","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1954}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-20,"y":91}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"7936"}},"expected":{"ok":"http://127.0.0.1:7936"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2033","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2033}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-1,"y":69}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"10522"}},"expected":{"ok":"http://127.0.0.1:10522"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1346","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1346}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-26,"y":74}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"44304"}},"expected":{"ok":"http://127.0.0.1:44304"}}
+{"query":{"op":"local","input":"scroll up 1886!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1886}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-38,"y":71}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32216"}},"expected":{"ok":"http://127.0.0.1:32216"}}
+{"query":{"op":"local","input":"please scroll down 2899","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2899}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-34,"y":61}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"22847"}},"expected":{"ok":"http://127.0.0.1:22847"}}
+{"query":{"op":"local","input":"please scroll down 2987!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2987}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-36,"y":94}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"22434"}},"expected":{"ok":"http://127.0.0.1:22434"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 883!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":883}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-10,"y":74}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"50914"}},"expected":{"ok":"http://127.0.0.1:50914"}}
+{"query":{"op":"local","input":"please scroll up 308!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-308}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-25,"y":69}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21252"}},"expected":{"ok":"http://127.0.0.1:21252"}}
+{"query":{"op":"local","input":"could you scroll up 576!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-576}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-1,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"1377"}},"expected":{"ok":"http://127.0.0.1:1377"}}
+{"query":{"op":"local","input":"please scroll down 435!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":435}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-21,"y":86}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"23711"}},"expected":{"ok":"http://127.0.0.1:23711"}}
+{"query":{"op":"local","input":"could you scroll up 39!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-39}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-32,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"5926"}},"expected":{"ok":"http://127.0.0.1:5926"}}
+{"query":{"op":"local","input":"scroll down 841","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":841}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-12,"y":84}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17946"}},"expected":{"ok":"http://127.0.0.1:17946"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 1936!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1936}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-20,"y":88}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"23701"}},"expected":{"ok":"http://127.0.0.1:23701"}}
+{"query":{"op":"local","input":"please scroll down 1474!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1474}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-30,"y":62}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"31546"}},"expected":{"ok":"http://127.0.0.1:31546"}}
+{"query":{"op":"local","input":"please scroll up 1542!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1542}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-5,"y":61}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17611"}},"expected":{"ok":"http://127.0.0.1:17611"}}
+{"query":{"op":"local","input":"could you scroll up 936","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-936}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-5,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17024"}},"expected":{"ok":"http://127.0.0.1:17024"}}
+{"query":{"op":"local","input":"scroll up 283","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-283}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-40,"y":65}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"34084"}},"expected":{"ok":"http://127.0.0.1:34084"}}
+{"query":{"op":"local","input":"scroll up 2149","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2149}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-1,"y":65}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"43066"}},"expected":{"ok":"http://127.0.0.1:43066"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2634","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2634}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-34,"y":68}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"16308"}},"expected":{"ok":"http://127.0.0.1:16308"}}
+{"query":{"op":"local","input":"scroll down 421","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":421}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-37,"y":70}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"16642"}},"expected":{"ok":"http://127.0.0.1:16642"}}
+{"query":{"op":"local","input":"scroll down 2073!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2073}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-22,"y":84}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"5825"}},"expected":{"ok":"http://127.0.0.1:5825"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1113","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1113}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-13,"y":61}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"68877"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"please scroll down 373","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":373}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-23,"y":69}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"56814"}},"expected":{"ok":"http://127.0.0.1:56814"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 938!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":938}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-27,"y":62}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"46771"}},"expected":{"ok":"http://127.0.0.1:46771"}}
+{"query":{"op":"local","input":"could you scroll up 1488","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1488}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-11,"y":67}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"11119"}},"expected":{"ok":"http://127.0.0.1:11119"}}
+{"query":{"op":"local","input":"could you scroll up 775!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-775}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-19,"y":89}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"30225"}},"expected":{"ok":"http://127.0.0.1:30225"}}
+{"query":{"op":"local","input":"could you scroll down 459!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":459}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-2,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"24191"}},"expected":{"ok":"http://127.0.0.1:24191"}}
+{"query":{"op":"local","input":"please scroll up 1498!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1498}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-13,"y":69}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21272"}},"expected":{"ok":"http://127.0.0.1:21272"}}
+{"query":{"op":"local","input":"please scroll down 2438","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2438}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-25,"y":70}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"2235"}},"expected":{"ok":"http://127.0.0.1:2235"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2081!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2081}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-40,"y":73}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"56821"}},"expected":{"ok":"http://127.0.0.1:56821"}}
+{"query":{"op":"local","input":"could you scroll down 1709!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1709}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-8,"y":82}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"63161"}},"expected":{"ok":"http://127.0.0.1:63161"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2689","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2689}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-23,"y":90}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"29470"}},"expected":{"ok":"http://127.0.0.1:29470"}}
+{"query":{"op":"local","input":"scroll up 1795","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1795}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-20,"y":74}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"37912"}},"expected":{"ok":"http://127.0.0.1:37912"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2870","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2870}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-18,"y":77}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"59845"}},"expected":{"ok":"http://127.0.0.1:59845"}}
+{"query":{"op":"local","input":"please scroll down 1270","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1270}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-37,"y":84}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"58744"}},"expected":{"ok":"http://127.0.0.1:58744"}}
+{"query":{"op":"local","input":"could you scroll up 2780","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2780}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-39,"y":73}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"20479"}},"expected":{"ok":"http://127.0.0.1:20479"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1906!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1906}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-18,"y":82}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"26401"}},"expected":{"ok":"http://127.0.0.1:26401"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1433","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1433}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-39,"y":88}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"62169"}},"expected":{"ok":"http://127.0.0.1:62169"}}
+{"query":{"op":"local","input":"could you scroll up 210!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-210}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-5,"y":88}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"13289"}},"expected":{"ok":"http://127.0.0.1:13289"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2762","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2762}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-3,"y":88}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21077"}},"expected":{"ok":"http://127.0.0.1:21077"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 788!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":788}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-26,"y":80}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"34026"}},"expected":{"ok":"http://127.0.0.1:34026"}}
+{"query":{"op":"local","input":"scroll down 1673","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":1673}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-15,"y":76}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"55326"}},"expected":{"ok":"http://127.0.0.1:55326"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1922","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1922}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-11,"y":97}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32555"}},"expected":{"ok":"http://127.0.0.1:32555"}}
+{"query":{"op":"local","input":"scroll up 2051","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2051}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-5,"y":73}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"15407"}},"expected":{"ok":"http://127.0.0.1:15407"}}
+{"query":{"op":"local","input":"please scroll down 2484!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2484}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-20,"y":69}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"55703"}},"expected":{"ok":"http://127.0.0.1:55703"}}
+{"query":{"op":"local","input":"could you scroll up 1920","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1920}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-10,"y":80}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"60265"}},"expected":{"ok":"http://127.0.0.1:60265"}}
+{"query":{"op":"local","input":"please scroll down 2530!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2530}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-14,"y":70}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"51012"}},"expected":{"ok":"http://127.0.0.1:51012"}}
+{"query":{"op":"local","input":"please scroll up 412","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-412}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-5,"y":61}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32281"}},"expected":{"ok":"http://127.0.0.1:32281"}}
+{"query":{"op":"local","input":"scroll down 494!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":494}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-9,"y":63}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"51302"}},"expected":{"ok":"http://127.0.0.1:51302"}}
+{"query":{"op":"local","input":"could you scroll up 1441","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1441}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-30,"y":94}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"36407"}},"expected":{"ok":"http://127.0.0.1:36407"}}
+{"query":{"op":"local","input":"scroll down 352!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":352}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-12,"y":80}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"3993"}},"expected":{"ok":"http://127.0.0.1:3993"}}
+{"query":{"op":"local","input":"please scroll down 1358!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1358}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-10,"y":80}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"23385"}},"expected":{"ok":"http://127.0.0.1:23385"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2339","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2339}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-8,"y":81}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"19265"}},"expected":{"ok":"http://127.0.0.1:19265"}}
+{"query":{"op":"local","input":"please scroll up 2172","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2172}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-34,"y":75}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"1049"}},"expected":{"ok":"http://127.0.0.1:1049"}}
+{"query":{"op":"local","input":"could you scroll up 1030","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1030}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-39,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"51876"}},"expected":{"ok":"http://127.0.0.1:51876"}}
+{"query":{"op":"local","input":"scroll up 979","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-979}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-3,"y":80}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"43134"}},"expected":{"ok":"http://127.0.0.1:43134"}}
+{"query":{"op":"local","input":"please scroll up 1522","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1522}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-32,"y":93}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"36385"}},"expected":{"ok":"http://127.0.0.1:36385"}}
+{"query":{"op":"local","input":"please scroll down 2085!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2085}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-30,"y":72}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"38639"}},"expected":{"ok":"http://127.0.0.1:38639"}}
+{"query":{"op":"local","input":"scroll down 1741!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1741}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-22,"y":97}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"58944"}},"expected":{"ok":"http://127.0.0.1:58944"}}
+{"query":{"op":"local","input":"could you scroll up 1108","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1108}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-5,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"68499"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"scroll up 2568","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2568}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-12,"y":75}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"158"}},"expected":{"ok":"http://127.0.0.1:158"}}
+{"query":{"op":"local","input":"scroll down 1375!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1375}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-6,"y":92}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"36959"}},"expected":{"ok":"http://127.0.0.1:36959"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 1842","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":1842}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-20,"y":60}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"67075"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"please scroll up 2175","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2175}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-27,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"4551"}},"expected":{"ok":"http://127.0.0.1:4551"}}
+{"query":{"op":"local","input":"scroll down 894!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":894}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-3,"y":91}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17608"}},"expected":{"ok":"http://127.0.0.1:17608"}}
+{"query":{"op":"local","input":"please scroll up 1306!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1306}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-36,"y":86}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"54734"}},"expected":{"ok":"http://127.0.0.1:54734"}}
+{"query":{"op":"local","input":"scroll up 770!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-770}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-37,"y":84}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21927"}},"expected":{"ok":"http://127.0.0.1:21927"}}
+{"query":{"op":"local","input":"could you scroll up 1117!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1117}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-25,"y":70}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"19030"}},"expected":{"ok":"http://127.0.0.1:19030"}}
+{"query":{"op":"local","input":"please scroll up 608!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-608}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-36,"y":87}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21988"}},"expected":{"ok":"http://127.0.0.1:21988"}}
+{"query":{"op":"local","input":"scroll up 369!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-369}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-15,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"2722"}},"expected":{"ok":"http://127.0.0.1:2722"}}
+{"query":{"op":"local","input":"please scroll up 1965!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1965}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-33,"y":76}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"36762"}},"expected":{"ok":"http://127.0.0.1:36762"}}
+{"query":{"op":"local","input":"please scroll up 2374","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2374}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-6,"y":84}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"36697"}},"expected":{"ok":"http://127.0.0.1:36697"}}
+{"query":{"op":"local","input":"could you scroll down 598","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":598}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-9,"y":83}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"16272"}},"expected":{"ok":"http://127.0.0.1:16272"}}
+{"query":{"op":"local","input":"scroll up 2183","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2183}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-38,"y":82}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"67786"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"could you scroll up 197!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-197}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-16,"y":83}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"46582"}},"expected":{"ok":"http://127.0.0.1:46582"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2605","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2605}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-11,"y":95}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"41773"}},"expected":{"ok":"http://127.0.0.1:41773"}}
+{"query":{"op":"local","input":"could you scroll down 388","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":388}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-39,"y":61}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"49846"}},"expected":{"ok":"http://127.0.0.1:49846"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2184!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2184}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-14,"y":71}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"37012"}},"expected":{"ok":"http://127.0.0.1:37012"}}
+{"query":{"op":"local","input":"could you scroll up 2660!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2660}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-20,"y":87}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32718"}},"expected":{"ok":"http://127.0.0.1:32718"}}
+{"query":{"op":"local","input":"scroll up 824","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-824}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-28,"y":79}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"54231"}},"expected":{"ok":"http://127.0.0.1:54231"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2786!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2786}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-32,"y":60}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32284"}},"expected":{"ok":"http://127.0.0.1:32284"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2139!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2139}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-37,"y":83}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"36371"}},"expected":{"ok":"http://127.0.0.1:36371"}}
+{"query":{"op":"local","input":"could you scroll up 2523!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2523}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-38,"y":65}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"55533"}},"expected":{"ok":"http://127.0.0.1:55533"}}
+{"query":{"op":"local","input":"could you scroll up 2098","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2098}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-16,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"63225"}},"expected":{"ok":"http://127.0.0.1:63225"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 94","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-94}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-2,"y":92}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"65646"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"please scroll up 2978!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2978}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-19,"y":84}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"35985"}},"expected":{"ok":"http://127.0.0.1:35985"}}
+{"query":{"op":"local","input":"could you scroll down 1964!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":1964}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-22,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"50405"}},"expected":{"ok":"http://127.0.0.1:50405"}}
+{"query":{"op":"local","input":"scroll up 1799!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1799}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-32,"y":86}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"8443"}},"expected":{"ok":"http://127.0.0.1:8443"}}
+{"query":{"op":"local","input":"please scroll down 644!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":644}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-6,"y":97}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"34178"}},"expected":{"ok":"http://127.0.0.1:34178"}}
+{"query":{"op":"local","input":"scroll up 2411","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2411}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-17,"y":89}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"41514"}},"expected":{"ok":"http://127.0.0.1:41514"}}
+{"query":{"op":"local","input":"could you scroll down 1853","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1853}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-10,"y":65}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"59625"}},"expected":{"ok":"http://127.0.0.1:59625"}}
+{"query":{"op":"local","input":"scroll up 1323!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1323}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-36,"y":96}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"57656"}},"expected":{"ok":"http://127.0.0.1:57656"}}
+{"query":{"op":"local","input":"could you scroll up 2699!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2699}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-23,"y":75}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"7830"}},"expected":{"ok":"http://127.0.0.1:7830"}}
+{"query":{"op":"local","input":"scroll down 479!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":479}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-31,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"38690"}},"expected":{"ok":"http://127.0.0.1:38690"}}
+{"query":{"op":"local","input":"could you scroll down 2451!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2451}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-24,"y":91}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"50393"}},"expected":{"ok":"http://127.0.0.1:50393"}}
+{"query":{"op":"local","input":"could you scroll up 1638!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1638}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-6,"y":95}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"46254"}},"expected":{"ok":"http://127.0.0.1:46254"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1053!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1053}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-1,"y":81}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"23509"}},"expected":{"ok":"http://127.0.0.1:23509"}}
+{"query":{"op":"local","input":"could you scroll up 1909","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1909}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-40,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"35545"}},"expected":{"ok":"http://127.0.0.1:35545"}}
+{"query":{"op":"local","input":"could you scroll down 18","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":18}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-10,"y":76}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"26539"}},"expected":{"ok":"http://127.0.0.1:26539"}}
+{"query":{"op":"local","input":"scroll down 2993","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2993}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-2,"y":69}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"42045"}},"expected":{"ok":"http://127.0.0.1:42045"}}
+{"query":{"op":"local","input":"scroll down 1097!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1097}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-26,"y":90}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"65449"}},"expected":{"ok":"http://127.0.0.1:65449"}}
+{"query":{"op":"local","input":"could you scroll up 1849!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1849}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-6,"y":93}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"4353"}},"expected":{"ok":"http://127.0.0.1:4353"}}
+{"query":{"op":"local","input":"please scroll down 1107","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1107}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-28,"y":76}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"39158"}},"expected":{"ok":"http://127.0.0.1:39158"}}
+{"query":{"op":"local","input":"please scroll up 801","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-801}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-13,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"26095"}},"expected":{"ok":"http://127.0.0.1:26095"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 787","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-787}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-33,"y":94}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"33626"}},"expected":{"ok":"http://127.0.0.1:33626"}}
+{"query":{"op":"local","input":"scroll up 2546!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2546}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-37,"y":91}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"32816"}},"expected":{"ok":"http://127.0.0.1:32816"}}
+{"query":{"op":"local","input":"please scroll up 1822","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1822}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-40,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"68780"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"please scroll up 1511","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1511}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-18,"y":75}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"57900"}},"expected":{"ok":"http://127.0.0.1:57900"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 1044","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1044}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-6,"y":83}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"66619"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"could you scroll up 898","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-898}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-38,"y":96}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"31538"}},"expected":{"ok":"http://127.0.0.1:31538"}}
+{"query":{"op":"local","input":"scroll up 474!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-474}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-5,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"49262"}},"expected":{"ok":"http://127.0.0.1:49262"}}
+{"query":{"op":"local","input":"scroll up 1820!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1820}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-5,"y":66}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"661"}},"expected":{"ok":"http://127.0.0.1:661"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 523!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":523}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-10,"y":83}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"62812"}},"expected":{"ok":"http://127.0.0.1:62812"}}
+{"query":{"op":"local","input":"please scroll up 1966","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1966}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-35,"y":88}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"42299"}},"expected":{"ok":"http://127.0.0.1:42299"}}
+{"query":{"op":"local","input":"scroll up 1443!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1443}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-39,"y":89}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"41038"}},"expected":{"ok":"http://127.0.0.1:41038"}}
+{"query":{"op":"local","input":"could you scroll down 1708!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1708}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-7,"y":80}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"69950"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"scroll down 652","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":652}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-12,"y":74}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"61358"}},"expected":{"ok":"http://127.0.0.1:61358"}}
+{"query":{"op":"local","input":"scroll up 2884","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2884}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-22,"y":75}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"39181"}},"expected":{"ok":"http://127.0.0.1:39181"}}
+{"query":{"op":"local","input":"please scroll up 1921!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1921}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-8,"y":65}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"18897"}},"expected":{"ok":"http://127.0.0.1:18897"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2164!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2164}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-26,"y":65}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"56543"}},"expected":{"ok":"http://127.0.0.1:56543"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2482","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2482}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-13,"y":73}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"11805"}},"expected":{"ok":"http://127.0.0.1:11805"}}
+{"query":{"op":"local","input":"scroll down 757","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":757}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-1,"y":99}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"22059"}},"expected":{"ok":"http://127.0.0.1:22059"}}
+{"query":{"op":"local","input":"please scroll up 2133!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2133}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-27,"y":76}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"16931"}},"expected":{"ok":"http://127.0.0.1:16931"}}
+{"query":{"op":"local","input":"please scroll up 2399!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2399}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-13,"y":85}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"61709"}},"expected":{"ok":"http://127.0.0.1:61709"}}
+{"query":{"op":"local","input":"please scroll down 1667!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1667}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-33,"y":60}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"68788"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"scroll up 591","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-591}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-12,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"29503"}},"expected":{"ok":"http://127.0.0.1:29503"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2105!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2105}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-38,"y":77}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"60820"}},"expected":{"ok":"http://127.0.0.1:60820"}}
+{"query":{"op":"local","input":"could you scroll up 93","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-93}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-34,"y":77}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"726"}},"expected":{"ok":"http://127.0.0.1:726"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 738","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-738}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-40,"y":98}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"45695"}},"expected":{"ok":"http://127.0.0.1:45695"}}
+{"query":{"op":"local","input":"scroll up 73!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-73}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-7,"y":67}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"65606"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2997!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":2997}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-3,"y":94}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"35112"}},"expected":{"ok":"http://127.0.0.1:35112"}}
+{"query":{"op":"local","input":"could you scroll up 1949!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1949}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-10,"y":76}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"47918"}},"expected":{"ok":"http://127.0.0.1:47918"}}
+{"query":{"op":"local","input":"could you scroll up 1372!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1372}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-9,"y":91}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"38719"}},"expected":{"ok":"http://127.0.0.1:38719"}}
+{"query":{"op":"local","input":"could you scroll up 1017!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1017}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-18,"y":62}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"22791"}},"expected":{"ok":"http://127.0.0.1:22791"}}
+{"query":{"op":"local","input":"could you scroll up 1670","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1670}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-32,"y":66}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"644"}},"expected":{"ok":"http://127.0.0.1:644"}}
+{"query":{"op":"local","input":"please scroll down 1443!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1443}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-7,"y":79}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"13975"}},"expected":{"ok":"http://127.0.0.1:13975"}}
+{"query":{"op":"local","input":"scroll up 302","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-302}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-35,"y":81}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"50189"}},"expected":{"ok":"http://127.0.0.1:50189"}}
+{"query":{"op":"local","input":"please scroll down 1695","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":1695}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-10,"y":95}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"50109"}},"expected":{"ok":"http://127.0.0.1:50109"}}
+{"query":{"op":"local","input":"please scroll up 1009!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1009}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-35,"y":75}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"24765"}},"expected":{"ok":"http://127.0.0.1:24765"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 1774!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1774}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-28,"y":76}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"3862"}},"expected":{"ok":"http://127.0.0.1:3862"}}
+{"query":{"op":"local","input":"scroll down 1242","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":1242}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-35,"y":76}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"27606"}},"expected":{"ok":"http://127.0.0.1:27606"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 320!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-320}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-19,"y":93}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"14063"}},"expected":{"ok":"http://127.0.0.1:14063"}}
+{"query":{"op":"local","input":"could you scroll up 2091","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2091}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-3,"y":69}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"4522"}},"expected":{"ok":"http://127.0.0.1:4522"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 273","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":273}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-15,"y":70}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"31080"}},"expected":{"ok":"http://127.0.0.1:31080"}}
+{"query":{"op":"local","input":"please scroll up 1785!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1785}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-34,"y":72}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"2261"}},"expected":{"ok":"http://127.0.0.1:2261"}}
+{"query":{"op":"local","input":"scroll up 1513","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1513}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-28,"y":70}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"6502"}},"expected":{"ok":"http://127.0.0.1:6502"}}
+{"query":{"op":"local","input":"please scroll down 2246","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2246}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-38,"y":90}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"50460"}},"expected":{"ok":"http://127.0.0.1:50460"}}
+{"query":{"op":"local","input":"please scroll up 1747","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1747}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-15,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"61563"}},"expected":{"ok":"http://127.0.0.1:61563"}}
+{"query":{"op":"local","input":"scroll up 2227","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2227}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-12,"y":86}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"28881"}},"expected":{"ok":"http://127.0.0.1:28881"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 346","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-346}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-18,"y":92}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21599"}},"expected":{"ok":"http://127.0.0.1:21599"}}
+{"query":{"op":"local","input":"could you scroll up 2701","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2701}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-26,"y":85}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"56192"}},"expected":{"ok":"http://127.0.0.1:56192"}}
+{"query":{"op":"local","input":"could you scroll up 2581!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2581}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-21,"y":74}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17996"}},"expected":{"ok":"http://127.0.0.1:17996"}}
+{"query":{"op":"local","input":"could you scroll down 2809!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2809}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-28,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"65166"}},"expected":{"ok":"http://127.0.0.1:65166"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 502!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":502}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-17,"y":68}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21453"}},"expected":{"ok":"http://127.0.0.1:21453"}}
+{"query":{"op":"local","input":"scroll up 202!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-202}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-16,"y":62}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"36397"}},"expected":{"ok":"http://127.0.0.1:36397"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 2566!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2566}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-15,"y":70}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"62841"}},"expected":{"ok":"http://127.0.0.1:62841"}}
+{"query":{"op":"local","input":"scroll down 1740","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1740}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-36,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17660"}},"expected":{"ok":"http://127.0.0.1:17660"}}
+{"query":{"op":"local","input":"could you scroll up 509!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-509}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-26,"y":99}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17352"}},"expected":{"ok":"http://127.0.0.1:17352"}}
+{"query":{"op":"local","input":"scroll down 923","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":923}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-9,"y":75}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"33406"}},"expected":{"ok":"http://127.0.0.1:33406"}}
+{"query":{"op":"local","input":"please scroll down 2807!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2807}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-15,"y":97}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"25837"}},"expected":{"ok":"http://127.0.0.1:25837"}}
+{"query":{"op":"local","input":"please scroll down 1096","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1096}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-20,"y":68}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"57838"}},"expected":{"ok":"http://127.0.0.1:57838"}}
+{"query":{"op":"local","input":"please scroll down 83!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":83}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-27,"y":62}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21210"}},"expected":{"ok":"http://127.0.0.1:21210"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2449!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2449}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-38,"y":76}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"20019"}},"expected":{"ok":"http://127.0.0.1:20019"}}
+{"query":{"op":"local","input":"could you scroll up 38","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-38}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-7,"y":97}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"9263"}},"expected":{"ok":"http://127.0.0.1:9263"}}
+{"query":{"op":"local","input":"could you scroll up 1365","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-1365}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-9,"y":72}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"69826"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"could you scroll down 1150!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1150}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-16,"y":84}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"19234"}},"expected":{"ok":"http://127.0.0.1:19234"}}
+{"query":{"op":"local","input":"could you scroll up 1718!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-1718}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-36,"y":81}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"33730"}},"expected":{"ok":"http://127.0.0.1:33730"}}
+{"query":{"op":"local","input":"scroll down 410","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":410}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-18,"y":89}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"21759"}},"expected":{"ok":"http://127.0.0.1:21759"}}
+{"query":{"op":"local","input":"scroll up 2276","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2276}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-7,"y":68}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"48659"}},"expected":{"ok":"http://127.0.0.1:48659"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2939!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2939}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-4,"y":92}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"67327"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"please scroll up 294","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-294}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-33,"y":82}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"24997"}},"expected":{"ok":"http://127.0.0.1:24997"}}
+{"query":{"op":"local","input":"please scroll down 1367","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1367}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-20,"y":63}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"8953"}},"expected":{"ok":"http://127.0.0.1:8953"}}
+{"query":{"op":"local","input":"scroll down 1205","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1205}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-27,"y":67}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"65483"}},"expected":{"ok":"http://127.0.0.1:65483"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 305!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":305}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-36,"y":76}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"65279"}},"expected":{"ok":"http://127.0.0.1:65279"}}
+{"query":{"op":"local","input":"could you scroll down 129!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":129}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-15,"y":92}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"39720"}},"expected":{"ok":"http://127.0.0.1:39720"}}
+{"query":{"op":"local","input":"could you scroll up 2323","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2323}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-2,"y":66}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"56715"}},"expected":{"ok":"http://127.0.0.1:56715"}}
+{"query":{"op":"local","input":"please scroll down 2289!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":2289}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-32,"y":79}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"43603"}},"expected":{"ok":"http://127.0.0.1:43603"}}
+{"query":{"op":"local","input":"hey opensky, scroll down 1233!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":1233}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-9,"y":96}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"44261"}},"expected":{"ok":"http://127.0.0.1:44261"}}
+{"query":{"op":"local","input":"scroll down 1836","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1836}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-38,"y":72}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"43594"}},"expected":{"ok":"http://127.0.0.1:43594"}}
+{"query":{"op":"local","input":"could you scroll up 245!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-245}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-25,"y":87}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"287"}},"expected":{"ok":"http://127.0.0.1:287"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 1948!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1948}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-19,"y":94}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"26791"}},"expected":{"ok":"http://127.0.0.1:26791"}}
+{"query":{"op":"local","input":"please scroll down 1959!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1959}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-24,"y":76}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"69671"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"hey opensky, scroll down 133","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":133}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-11,"y":65}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"43471"}},"expected":{"ok":"http://127.0.0.1:43471"}}
+{"query":{"op":"local","input":"hey opensky, scroll up 2287","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2287}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-23,"y":80}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"84"}},"expected":{"ok":"http://127.0.0.1:84"}}
+{"query":{"op":"local","input":"scroll down 1582!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1582}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-38,"y":91}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"28754"}},"expected":{"ok":"http://127.0.0.1:28754"}}
+{"query":{"op":"local","input":"please scroll down 369!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":369}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-30,"y":86}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"68842"}},"expected":{"error":"Invalid local port for whisper."}}
+{"query":{"op":"local","input":"could you scroll up 2007","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2007}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-38,"y":80}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"58408"}},"expected":{"ok":"http://127.0.0.1:58408"}}
+{"query":{"op":"local","input":"scroll down 1043!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":1043}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-21,"y":76}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"22456"}},"expected":{"ok":"http://127.0.0.1:22456"}}
+{"query":{"op":"local","input":"please scroll up 2601","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-2601}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-15,"y":86}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"40172"}},"expected":{"ok":"http://127.0.0.1:40172"}}
+{"query":{"op":"local","input":"could you scroll down 2655!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":2655}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-15,"y":77}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"50661"}},"expected":{"ok":"http://127.0.0.1:50661"}}
+{"query":{"op":"local","input":"could you scroll up 579","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-579}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-14,"y":64}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"545"}},"expected":{"ok":"http://127.0.0.1:545"}}
+{"query":{"op":"local","input":"scroll up 236!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":-236}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-35,"y":67}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"31170"}},"expected":{"ok":"http://127.0.0.1:31170"}}
+{"query":{"op":"local","input":"please scroll up 2943","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-2943}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-36,"y":70}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"17206"}},"expected":{"ok":"http://127.0.0.1:17206"}}
+{"query":{"op":"local","input":"could you scroll up 60","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-60}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-20,"y":65}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"11623"}},"expected":{"ok":"http://127.0.0.1:11623"}}
+{"query":{"op":"local","input":"please scroll down 946!","language":"en","platform":"linux"},"expected":{"ok":{"action":"scroll","dy":946}}}
+{"query":{"op":"moved","mode":"sensitive","expected":{"x":-20,"y":80},"current":{"x":-39,"y":71}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"33478"}},"expected":{"ok":"http://127.0.0.1:33478"}}
+{"query":{"op":"local","input":"could you scroll up 1805!","language":"en","platform":"win32"},"expected":{"ok":{"action":"scroll","dy":-1805}}}
+{"query":{"op":"moved","mode":"standard","expected":{"x":-20,"y":80},"current":{"x":-29,"y":62}},"expected":{"ok":true}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"52913"}},"expected":{"ok":"http://127.0.0.1:52913"}}
+{"query":{"op":"local","input":"scroll up 2932!","language":"en","platform":"darwin"},"expected":{"ok":{"action":"scroll","dy":-2932}}}
+{"query":{"op":"moved","mode":"controller","expected":{"x":-20,"y":80},"current":{"x":-17,"y":80}},"expected":{"ok":false}}
+{"query":{"op":"endpoint","name":"whisper","env":{"OPENSKY_WHISPER_PORT":"42893"}},"expected":{"ok":"http://127.0.0.1:42893"}}

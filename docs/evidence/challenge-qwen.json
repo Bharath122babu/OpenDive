@@ -1,0 +1,96 @@
+{
+  "model": "qwen3-vl-2b-instruct",
+  "fixture_seed": 48371,
+  "approval": "automated one-approval per plan",
+  "structured": false,
+  "baseline_local_default": [
+    {
+      "case": "polar-relay",
+      "error": "No local match; explicitly enable the configured API"
+    },
+    {
+      "case": "cryogate",
+      "error": "No local match; explicitly enable the configured API"
+    },
+    {
+      "case": "nereid-lab",
+      "error": "No local match; explicitly enable the configured API"
+    }
+  ],
+  "rows": [
+    {
+      "case": "polar-relay",
+      "strict_pass": false,
+      "kind": "mesh salvage",
+      "error": "Supply two distinct camera positions with targets and orthographic widths.",
+      "calls": 1,
+      "seconds_through_grade": 4.596
+    },
+    {
+      "case": "cryogate",
+      "strict_pass": false,
+      "kind": "original asset",
+      "error": "Incomplete or tool response",
+      "calls": 1,
+      "seconds_through_grade": 30.651
+    },
+    {
+      "case": "nereid-lab",
+      "strict_pass": false,
+      "kind": "original asset",
+      "error": "Incomplete or tool response",
+      "calls": 1,
+      "seconds_through_grade": 30.921
+    }
+  ],
+  "first_pass_strict_successes": 0,
+  "attempts": [
+    [
+      {
+        "case": "polar-relay",
+        "strict_pass": false,
+        "kind": "mesh salvage",
+        "error": "Supply two distinct camera positions with targets and orthographic widths.",
+        "calls": 1,
+        "seconds_through_grade": 4.596
+      }
+    ],
+    [
+      {
+        "case": "cryogate",
+        "strict_pass": false,
+        "kind": "original asset",
+        "error": "Incomplete or tool response",
+        "calls": 1,
+        "seconds_through_grade": 30.651
+      }
+    ],
+    [
+      {
+        "case": "nereid-lab",
+        "strict_pass": false,
+        "kind": "original asset",
+        "error": "Incomplete or tool response",
+        "calls": 1,
+        "seconds_through_grade": 30.921
+      }
+    ]
+  ],
+  "strict_successes": 0,
+  "completed_artifact_sets": 0,
+  "median_seconds_through_grade": 30.651,
+  "negative_wrong_export_rejected": null,
+  "usage": {
+    "calls": 3,
+    "image_bytes": 0,
+    "input_tokens": 2697,
+    "output_tokens": 8815,
+    "unknown_usage": 0,
+    "last_ms": 30920.1,
+    "request_bytes": 10558,
+    "reserved_output_tokens": 12288,
+    "reported_cost_credits": 0,
+    "cost_reports": 0
+  },
+  "estimated_paid_usd": 0.0
+}

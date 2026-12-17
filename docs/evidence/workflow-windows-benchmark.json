@@ -1,0 +1,207 @@
+{
+  "source": "Workflow fixture.blend",
+  "automated_approvals": true,
+  "runs": [
+    {
+      "route": "local commands",
+      "verified": 4,
+      "cases": 4,
+      "median_success_seconds": 2.2605,
+      "usage": {
+        "calls": 0
+      },
+      "estimated_api_usd": 0.0,
+      "estimated_api_usd_per_verified_job": 0.0,
+      "rows": [
+        {
+          "case": "note-1",
+          "passed": true,
+          "prepare_seconds": 0.002,
+          "approvals": 1,
+          "output": "note-1\\brief-1.txt",
+          "calls": 0,
+          "seconds": 3.128
+        },
+        {
+          "case": "note-2",
+          "passed": true,
+          "prepare_seconds": 0.0,
+          "approvals": 1,
+          "output": "note-2\\brief-2.txt",
+          "calls": 0,
+          "seconds": 3.079
+        },
+        {
+          "case": "mesh-1",
+          "passed": true,
+          "prepare_seconds": 0.002,
+          "approvals": 1,
+          "checks": {
+            "name": true,
+            "scene": true,
+            "geometry": true,
+            "glb": true
+          },
+          "output": "mesh-1\\Mesh-export-v_0zpxwc",
+          "calls": 0,
+          "seconds": 1.385
+        },
+        {
+          "case": "mesh-2",
+          "passed": true,
+          "prepare_seconds": 0.001,
+          "approvals": 1,
+          "checks": {
+            "name": true,
+            "scene": true,
+            "geometry": true,
+            "glb": true
+          },
+          "output": "mesh-2\\Mesh-export-kf8mfotw",
+          "calls": 0,
+          "seconds": 1.442
+        }
+      ]
+    },
+    {
+      "route": "qwen3-vl-2b-instruct",
+      "verified": 4,
+      "cases": 4,
+      "median_success_seconds": 2.67,
+      "usage": {
+        "calls": 4,
+        "image_bytes": 0,
+        "input_tokens": 903,
+        "output_tokens": 163,
+        "unknown_usage": 0,
+        "last_ms": 370.2,
+        "request_bytes": 4666,
+        "reserved_output_tokens": 1024,
+        "reported_cost_credits": 0,
+        "cost_reports": 0
+      },
+      "estimated_api_usd": 0.0,
+      "estimated_api_usd_per_verified_job": 0.0,
+      "rows": [
+        {
+          "case": "note-1",
+          "passed": true,
+          "prepare_seconds": 0.363,
+          "approvals": 1,
+          "output": "note-1\\brief-1.txt",
+          "calls": 1,
+          "seconds": 3.365
+        },
+        {
+          "case": "note-2",
+          "passed": true,
+          "prepare_seconds": 0.353,
+          "approvals": 1,
+          "output": "note-2\\brief-2.txt",
+          "calls": 1,
+          "seconds": 3.391
+        },
+        {
+          "case": "mesh-1",
+          "passed": true,
+          "prepare_seconds": 0.594,
+          "approvals": 1,
+          "checks": {
+            "name": true,
+            "scene": true,
+            "geometry": true,
+            "glb": true
+          },
+          "output": "mesh-1\\Mesh-export-ht3xhs4i",
+          "calls": 1,
+          "seconds": 1.975
+        },
+        {
+          "case": "mesh-2",
+          "passed": true,
+          "prepare_seconds": 0.372,
+          "approvals": 1,
+          "checks": {
+            "name": true,
+            "scene": true,
+            "geometry": true,
+            "glb": true
+          },
+          "output": "mesh-2\\Mesh-export-7p2n88fb",
+          "calls": 1,
+          "seconds": 1.765
+        }
+      ]
+    },
+    {
+      "route": "gemini-3.1-flash-lite",
+      "verified": 4,
+      "cases": 4,
+      "median_success_seconds": 3.0825,
+      "usage": {
+        "calls": 4,
+        "image_bytes": 0,
+        "input_tokens": 884,
+        "output_tokens": 195,
+        "unknown_usage": 0,
+        "last_ms": 1180.0,
+        "request_bytes": 6070,
+        "reserved_output_tokens": 1024,
+        "reported_cost_credits": 0,
+        "cost_reports": 0
+      },
+      "estimated_api_usd": 0.0005135,
+      "estimated_api_usd_per_verified_job": 0.000128375,
+      "rows": [
+        {
+          "case": "note-1",
+          "passed": true,
+          "prepare_seconds": 0.84,
+          "approvals": 1,
+          "output": "note-1\\brief-1.txt",
+          "calls": 1,
+          "seconds": 3.796
+        },
+        {
+          "case": "note-2",
+          "passed": true,
+          "prepare_seconds": 0.611,
+          "approvals": 1,
+          "output": "note-2\\brief-2.txt",
+          "calls": 1,
+          "seconds": 3.649
+        },
+        {
+          "case": "mesh-1",
+          "passed": true,
+          "prepare_seconds": 0.96,
+          "approvals": 1,
+          "checks": {
+            "name": true,
+            "scene": true,
+            "geometry": true,
+            "glb": true
+          },
+          "output": "mesh-1\\Mesh-export-nggbcwye",
+          "calls": 1,
+          "seconds": 2.395
+        },
+        {
+          "case": "mesh-2",
+          "passed": true,
+          "prepare_seconds": 1.183,
+          "approvals": 1,
+          "checks": {
+            "name": true,
+            "scene": true,
+            "geometry": true,
+            "glb": true
+          },
+          "output": "mesh-2\\Mesh-export-hsrztike",
+          "calls": 1,
+          "seconds": 2.516
+        }
+      ]
+    }
+  ]
+}

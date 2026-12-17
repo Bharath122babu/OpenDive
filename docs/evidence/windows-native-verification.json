@@ -1,0 +1,53 @@
+{
+  "windows_smoke": {
+    "primary_pixels": [
+      1920,
+      1080
+    ],
+    "captured_window_pixels": [
+      480,
+      300
+    ],
+    "approved_click_and_duplicate_rejection": true,
+    "changed_screen_rejection": true,
+    "out_of_window_scroll_rejection": true,
+    "moved_window_rejection": true,
+    "changed_foreground_rejection": true,
+    "typing_punctuation_key_and_scroll": true,
+    "approval_to_pointer_dispatch_ms": {
+      "samples": 15,
+      "median": 67.8,
+      "maximum": 70.5
+    },
+    "tk_approval_to_click_ms": 397.0,
+    "tk_prepare_approve_and_stop": true,
+    "global_stop_with_fixture_foreground_ms": 104.5,
+    "installed_launch_targets": [
+      "C:\\WINDOWS\\System32\\calc.exe",
+      "C:\\WINDOWS\\System32\\notepad.exe"
+    ]
+  },
+  "windows_accessibility_smoke": {
+    "fixture": "native WinForms",
+    "approved_label_click": true,
+    "matching_status_read": true,
+    "duplicate_rejected": true,
+    "cold_lookup_with_capture_ms": 767.9,
+    "cloud_calls": 0
+  },
+  "reviewed_screenshot_gate": true,
+  "tested_modal_stop_prevents_send": true,
+  "microphone_capture": {
+    "sample_rate_hz": 16000,
+    "bits_per_sample": 16,
+    "duration_s": 1,
+    "frames": 16000,
+    "channels": 1
+  },
+  "local_whisper_public_fixture": {
+    "matched": true,
+    "wall_ms": 352.8,
+    "expected_word": "country"
+  },
+  "installed_entry_point_open_and_close": true
+}

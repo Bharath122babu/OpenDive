@@ -1,0 +1,41 @@
+name: OpenDive development build and core parity
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  parity:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: rust/app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate candidate lock only if missing (development only)
+        shell: bash
+        run: if [ ! -f Cargo.lock ]; then cargo generate-lockfile; fi
+      - run: python simulation/check.py
+      - run: cargo check --locked --all-targets --all-features
+      - run: cargo test --locked --all-targets --all-features
+      - run: cargo clippy --locked --all-targets --all-features
+      - run: cargo build --locked --release --all-features --bins
+      - run: node tools/replay-binary.cjs target/release/opensky-core${{ runner.os == 'Windows' && '.exe' || '' }}
+      - run: cargo run --locked --release --features live-minicpm --bin opendive -- preview en 'scroll down'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: opendive-development-${{ matrix.os }}
+          path: |
+            rust/app/Cargo.lock
+            rust/app/target/release/opendive${{ runner.os == 'Windows' && '.exe' || '' }}

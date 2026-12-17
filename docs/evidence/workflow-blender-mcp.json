@@ -1,0 +1,30 @@
+{
+  "upstream_commit": "4cae3ff6fd797c89a04a954a27f837d7dbcebc78",
+  "source_sha256": "6c03d1185345ba2aaaca21fbb66d5f0f2adc551f10cff46759e9bba61e7c73f7",
+  "source_unchanged": true,
+  "mode": "Hand-scripted add-on handlers called in-process, without MCP transport or agent planning",
+  "rows": [
+    {
+      "case": 1,
+      "passed": true,
+      "seconds_including_verification": 1.678,
+      "checks": {
+        "name": true,
+        "scene": true,
+        "geometry": true,
+        "glb": true
+      }
+    },
+    {
+      "case": 2,
+      "passed": true,
+      "seconds_including_verification": 1.622,
+      "checks": {
+        "name": true,
+        "scene": true,
+        "geometry": true,
+        "glb": true
+      }
+    }
+  ]
+}

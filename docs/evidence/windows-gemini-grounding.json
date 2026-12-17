@@ -1,0 +1,430 @@
+{
+  "baseline": {
+    "model": "gemini-3.1-flash-lite",
+    "seed": 206,
+    "max_edge": 1280,
+    "expected_cases": 8,
+    "correct": 7,
+    "completed_cases": 8,
+    "not_run": 0,
+    "p50_ms": 6824.51,
+    "p95_ms": 10025.77,
+    "usage": {
+      "calls": 8,
+      "image_bytes": 187001,
+      "input_tokens": 10862,
+      "output_tokens": 251,
+      "unknown_usage": 0,
+      "last_ms": 6026.6,
+      "request_bytes": 260002,
+      "reserved_output_tokens": 4096,
+      "reported_cost_credits": 0,
+      "cost_reports": 0
+    },
+    "estimated_usd": 0.003092,
+    "rows": [
+      {
+        "case": 0,
+        "kind": "exact",
+        "image_bytes": 18328,
+        "result": "correct",
+        "ms": 3284.75
+      },
+      {
+        "case": 1,
+        "kind": "semantic",
+        "image_bytes": 17714,
+        "result": "correct",
+        "ms": 2555.97
+      },
+      {
+        "case": 2,
+        "kind": "missing",
+        "image_bytes": 19439,
+        "result": "correct",
+        "ms": 2081.11
+      },
+      {
+        "case": 3,
+        "kind": "ambiguous",
+        "image_bytes": 20017,
+        "result": "correct",
+        "ms": 8726.59
+      },
+      {
+        "case": 4,
+        "kind": "exact",
+        "image_bytes": 30297,
+        "result": "correct",
+        "ms": 7591.82
+      },
+      {
+        "case": 5,
+        "kind": "semantic",
+        "image_bytes": 25976,
+        "result": "error",
+        "error": "Provider did not return strict JSON",
+        "ms": 10025.77
+      },
+      {
+        "case": 6,
+        "kind": "missing",
+        "image_bytes": 25978,
+        "result": "correct",
+        "ms": 9090.36
+      },
+      {
+        "case": 7,
+        "kind": "ambiguous",
+        "image_bytes": 29252,
+        "result": "correct",
+        "ms": 6057.2
+      }
+    ]
+  },
+  "tuned": {
+    "model": "gemini-3.1-flash-lite",
+    "seed": 206,
+    "max_edge": 768,
+    "expected_cases": 8,
+    "correct": 8,
+    "completed_cases": 8,
+    "not_run": 0,
+    "p50_ms": 3554.535,
+    "p95_ms": 6929.42,
+    "usage": {
+      "calls": 8,
+      "image_bytes": 103919,
+      "input_tokens": 4174,
+      "output_tokens": 288,
+      "unknown_usage": 0,
+      "last_ms": 3878,
+      "request_bytes": 153078,
+      "reserved_output_tokens": 2048,
+      "reported_cost_credits": 0,
+      "cost_reports": 0
+    },
+    "estimated_usd": 0.0014755,
+    "rows": [
+      {
+        "case": 0,
+        "kind": "exact",
+        "image_bytes": 12971,
+        "result": "correct",
+        "ms": 4395.84
+      },
+      {
+        "case": 1,
+        "kind": "semantic",
+        "image_bytes": 12424,
+        "result": "correct",
+        "ms": 3063.48
+      },
+      {
+        "case": 2,
+        "kind": "missing",
+        "image_bytes": 14317,
+        "result": "correct",
+        "ms": 2705.69
+      },
+      {
+        "case": 3,
+        "kind": "ambiguous",
+        "image_bytes": 13771,
+        "result": "correct",
+        "ms": 6929.42
+      },
+      {
+        "case": 4,
+        "kind": "exact",
+        "image_bytes": 14077,
+        "result": "correct",
+        "ms": 3206.86
+      },
+      {
+        "case": 5,
+        "kind": "semantic",
+        "image_bytes": 11305,
+        "result": "correct",
+        "ms": 2269.37
+      },
+      {
+        "case": 6,
+        "kind": "missing",
+        "image_bytes": 11225,
+        "result": "correct",
+        "ms": 4801.89
+      },
+      {
+        "case": 7,
+        "kind": "ambiguous",
+        "image_bytes": 13829,
+        "result": "correct",
+        "ms": 3902.21
+      }
+    ]
+  },
+  "secondProject": {
+    "model": "gemini-3.5-flash-lite",
+    "seed": 206,
+    "max_edge": 768,
+    "expected_cases": 8,
+    "correct": 0,
+    "completed_cases": 1,
+    "not_run": 7,
+    "p50_ms": 418.28,
+    "p95_ms": 418.28,
+    "usage": {
+      "calls": 1,
+      "image_bytes": 12971,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "unknown_usage": 1,
+      "last_ms": 374.9,
+      "request_bytes": 19114,
+      "reserved_output_tokens": 256,
+      "reported_cost_credits": 0,
+      "cost_reports": 0
+    },
+    "estimated_usd": null,
+    "rows": [
+      {
+        "case": 0,
+        "kind": "exact",
+        "image_bytes": 12971,
+        "result": "error",
+        "error": "Provider HTTP 403; no retry",
+        "ms": 418.28
+      }
+    ]
+  },
+  "heldOut": {
+    "model": "gemini-3.1-flash-lite",
+    "seed": 813,
+    "max_edge": 768,
+    "expected_cases": 16,
+    "correct": 15,
+    "completed_cases": 16,
+    "not_run": 0,
+    "p50_ms": 1531.275,
+    "p95_ms": 6662.04,
+    "usage": {
+      "calls": 16,
+      "image_bytes": 209082,
+      "input_tokens": 8355,
+      "output_tokens": 494,
+      "unknown_usage": 0,
+      "last_ms": 2039.1,
+      "request_bytes": 307834,
+      "reserved_output_tokens": 4096,
+      "reported_cost_credits": 0,
+      "cost_reports": 0
+    },
+    "estimated_usd": 0.00282975,
+    "rows": [
+      {
+        "case": 0,
+        "kind": "exact",
+        "image_bytes": 13085,
+        "result": "wrong_target",
+        "ms": 3475.22
+      },
+      {
+        "case": 1,
+        "kind": "semantic",
+        "image_bytes": 12754,
+        "result": "correct",
+        "ms": 2940.2
+      },
+      {
+        "case": 2,
+        "kind": "missing",
+        "image_bytes": 14072,
+        "result": "correct",
+        "ms": 1642.08
+      },
+      {
+        "case": 3,
+        "kind": "ambiguous",
+        "image_bytes": 13934,
+        "result": "correct",
+        "ms": 2102.92
+      },
+      {
+        "case": 4,
+        "kind": "exact",
+        "image_bytes": 14012,
+        "result": "correct",
+        "ms": 1728.79
+      },
+      {
+        "case": 5,
+        "kind": "semantic",
+        "image_bytes": 11370,
+        "result": "correct",
+        "ms": 6662.04
+      },
+      {
+        "case": 6,
+        "kind": "missing",
+        "image_bytes": 11282,
+        "result": "correct",
+        "ms": 1139.85
+      },
+      {
+        "case": 7,
+        "kind": "ambiguous",
+        "image_bytes": 14162,
+        "result": "correct",
+        "ms": 902.11
+      },
+      {
+        "case": 8,
+        "kind": "exact",
+        "image_bytes": 13705,
+        "result": "correct",
+        "ms": 1989.78
+      },
+      {
+        "case": 9,
+        "kind": "semantic",
+        "image_bytes": 13768,
+        "result": "correct",
+        "ms": 1420.47
+      },
+      {
+        "case": 10,
+        "kind": "missing",
+        "image_bytes": 11120,
+        "result": "correct",
+        "ms": 841.88
+      },
+      {
+        "case": 11,
+        "kind": "ambiguous",
+        "image_bytes": 11179,
+        "result": "correct",
+        "ms": 948.28
+      },
+      {
+        "case": 12,
+        "kind": "exact",
+        "image_bytes": 14115,
+        "result": "correct",
+        "ms": 932.33
+      },
+      {
+        "case": 13,
+        "kind": "semantic",
+        "image_bytes": 13732,
+        "result": "correct",
+        "ms": 1171.93
+      },
+      {
+        "case": 14,
+        "kind": "missing",
+        "image_bytes": 14289,
+        "result": "correct",
+        "ms": 917.18
+      },
+      {
+        "case": 15,
+        "kind": "ambiguous",
+        "image_bytes": 12503,
+        "result": "correct",
+        "ms": 2051.08
+      }
+    ]
+  },
+  "cheapest": {
+    "model": "gemini-2.5-flash-lite",
+    "seed": 206,
+    "max_edge": 768,
+    "expected_cases": 8,
+    "correct": 0,
+    "completed_cases": 8,
+    "not_run": 0,
+    "p50_ms": 499.28999999999996,
+    "p95_ms": 540.19,
+    "usage": {
+      "calls": 8,
+      "image_bytes": 103919,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "unknown_usage": 8,
+      "last_ms": 456.9,
+      "request_bytes": 148870,
+      "reserved_output_tokens": 4096,
+      "reported_cost_credits": 0,
+      "cost_reports": 0
+    },
+    "estimated_usd": null,
+    "rows": [
+      {
+        "case": 0,
+        "kind": "exact",
+        "image_bytes": 12971,
+        "result": "error",
+        "error": "Provider HTTP 404; no retry",
+        "ms": 231.14
+      },
+      {
+        "case": 1,
+        "kind": "semantic",
+        "image_bytes": 12424,
+        "result": "error",
+        "error": "Provider HTTP 404; no retry",
+        "ms": 537.4
+      },
+      {
+        "case": 2,
+        "kind": "missing",
+        "image_bytes": 14317,
+        "result": "error",
+        "error": "Provider HTTP 404; no retry",
+        "ms": 540.19
+      },
+      {
+        "case": 3,
+        "kind": "ambiguous",
+        "image_bytes": 13771,
+        "result": "error",
+        "error": "Provider HTTP 404; no retry",
+        "ms": 483.24
+      },
+      {
+        "case": 4,
+        "kind": "exact",
+        "image_bytes": 14077,
+        "result": "error",
+        "error": "Provider HTTP 404; no retry",
+        "ms": 531.67
+      },
+      {
+        "case": 5,
+        "kind": "semantic",
+        "image_bytes": 11305,
+        "result": "error",
+        "error": "Provider HTTP 404; no retry",
+        "ms": 512.81
+      },
+      {
+        "case": 6,
+        "kind": "missing",
+        "image_bytes": 11225,
+        "result": "error",
+        "error": "Provider HTTP 404; no retry",
+        "ms": 376.67
+      },
+      {
+        "case": 7,
+        "kind": "ambiguous",
+        "image_bytes": 13829,
+        "result": "error",
+        "error": "Provider HTTP 404; no retry",
+        "ms": 485.77
+      }
+    ]
+  },
+  "secondProjectDenial": "PERMISSION_DENIED"
+}

@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "mesh_reuse_chassis_and_dish": true,
+    "mesh_reuse_distinct_nacelles": true,
+    "assembled_layout": true,
+    "nacelles_symmetric_explosion_and_return": true,
+    "dish_lifts_and_returns": true,
+    "deck_struts_and_forward_sensor": true,
+    "four_amber_corner_markers": true,
+    "leftover_stock_excluded": true,
+    "brief_part_count_and_frame": true,
+    "two_framed_cameras": true,
+    "hero_contains_full_geometry": true,
+    "editable_meshes": true,
+    "glb_names_and_visible_extent": false
+  },
+  "saved_frame": 40,
+  "editable_meshes": 12,
+  "camera_coverage": [
+    1.0,
+    1.0
+  ],
+  "observations": {
+    "hero_x_range": [
+      0.174,
+      0.826
+    ],
+    "hero_y_range": [
+      0.328,
+      0.844
+    ]
+  }
+}

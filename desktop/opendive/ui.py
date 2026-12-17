@@ -1,0 +1,680 @@
+"""Small explicit desktop control panel. GUI and screen I/O are separated from inference."""
+import io, os, queue, subprocess, sys, threading, time, tkinter as tk
+from tkinter import messagebox
+from . import speech
+from PIL import Image, ImageTk, ImageDraw
+from .core import Engine, DiveError, local
+from .voice import record, transcribe
+from .ocr import query
+
+
+
+def describe_action(action):
+    if action.kind in ('click', 'point'):
+        return f'{action.kind.capitalize()} at ({action.x}, {action.y}) on the reviewed image.'
+    if action.kind == 'scroll':
+        direction = 'up' if action.amount > 0 else 'down'
+        return f'Scroll {direction} {abs(action.amount)} tick(s).'
+    if action.kind == 'press':
+        return f'Press {action.key}.'
+    if action.kind == 'type':
+        return f'Type this exact text:\n{action.text}'
+    if action.kind == 'open':
+        return f'Open the {action.app}.'
+    return ''
+
+
+class App:
+    def __init__(self, root, backend, provider=None, whisper=None, *, live=None, voice_engine=None):
+        self.root=root; self.backend=backend; self.provider=provider; self.whisper=whisper
+        self.voice_engine = voice_engine or speech
+        self.live = live
+        self.live_staged = None
+        self.live_button = None
+        self.engine=Engine(backend,provider); self.events=queue.Queue(maxsize=8); self.proposal=None; self.worker=None; self.seq=0; self.closed=False; self.timer=None; self.staged=None
+        self.keyboard_stop = threading.Event()
+        self.stop_hotkey = None
+        self.worker_kind = None
+        self.blender_result = None
+        self.workflow_result = None
+        self.preview_data = None
+
+        if getattr(backend, 'windows', None):
+            from .windows import StopHotkey
+            self.stop_hotkey = StopHotkey(self.stop_from_keyboard)
+        self.build_workspace()
+        root.protocol('WM_DELETE_WINDOW',self.close)
+        root.bind('<Escape>', lambda event: self.stop())
+        root.bind('<Control-Return>', self.prepare_shortcut)
+        self.poll_id = root.after(50, self.poll)
+
+    def build_workspace(self):
+        root=self.root
+        root.title('OpenDive')
+        root.overrideredirect(True)
+        root.attributes('-topmost',True)
+        bg,ink,mint='#131620','#f5f7ff','#66edce'
+        key='#010203' if sys.platform=='win32' else bg
+        root.configure(bg=key)
+        if sys.platform=='win32': root.attributes('-transparentcolor',key)
+        self.phase=tk.StringVar(value='OpenDive')
+        self.status=tk.StringVar(value='Say “open calculator” or type a request.')
+        self.route=tk.StringVar(value='Local commands')
+        self.usage=tk.StringVar(value='0 HTTP model calls')
+        self.api,self.screen,self.workflow_cloud,self.live_window=[tk.BooleanVar() for _ in range(4)]
+        self.read_aloud=tk.BooleanVar(value=sys.platform=='win32')
+        self.speaker=None
+        self.silence=threading.Event()
+        self.from_voice=False
+        font=('Segoe UI',10)
+        bar=tk.Canvas(root,height=54,bg=key,highlightthickness=0)
+        bar.pack(fill='x')
+        row=tk.Frame(bar,bg=bg)
+        def button(parent,label,fn,color=ink,fill=bg):
+            return tk.Button(parent,text=label,command=fn,bg=fill,fg=color,relief='flat',
+                             activebackground='#364259',activeforeground='white',bd=0,
+                             highlightthickness=0,padx=9,pady=5,cursor='hand2',font=font)
+        self.wave=tk.Canvas(row,width=32,height=32,bg=bg,highlightthickness=0,cursor='fleur')
+        self.wave.pack(side='left',padx=(0,5))
+        state=tk.Label(row,textvariable=self.phase,width=12,anchor='w',font=('Segoe UI Semibold',10),
+                       bg=bg,fg=ink,cursor='fleur')
+        state.pack(side='left')
+        for widget in (self.wave,state,bar):
+            widget.bind('<Button-1>',self.drag_start)
+            widget.bind('<B1-Motion>',self.drag_move)
+        self.voice_btn=button(row,'Talk',self.voice,bg,mint)
+        self.voice_btn.pack(side='left',padx=4)
+        self.toggle=button(row,'Type',self.toggle_panel)
+        self.toggle.pack(side='left')
+        button(row,'Stop',self.stop,'#ff9eab').pack(side='left')
+        button(row,'×',self.close,'#c2c7da').pack(side='left')
+        row.update_idletasks()
+        width=row.winfo_reqwidth()+38
+        bar.configure(width=width)
+        for x in (0,width-54):
+            bar.create_oval(x,0,x+54,54,fill=bg,outline='')
+        bar.create_rectangle(27,0,width-27,54,fill=bg,outline='')
+        bar.create_window(width//2,27,window=row)
+        root.geometry(f'+{max(0,(root.winfo_screenwidth()-width)//2)}+16')
+        panel=self.panel=tk.Frame(root,bg=bg,padx=14,pady=12)
+        def label(parent,var):
+            tk.Label(parent,textvariable=var,font=('Segoe UI',9),fg='#bac5de',bg=bg,
+                     wraplength=width-32,justify='left',anchor='w').pack(fill='x')
+        label(panel,self.route)
+        self.text=tk.Text(panel,width=1,height=2,wrap='word',bg='#262b38',fg=ink,insertbackground=mint,
+                          font=('Segoe UI',11),bd=0,padx=8,pady=7,highlightthickness=0)
+        self.text.pack(fill='x',pady=8)
+        self.text.bind('<Return>',self.prepare_shortcut)
+        tools=tk.Frame(panel,bg=bg)
+        tools.pack(fill='x')
+        self.plan_btn=button(tools,'Prepare',self.prepare,bg,mint)
+        self.plan_btn.pack(side='right')
+        button(tools,'Options',self.toggle_model_options).pack(side='left')
+        button(tools,'Read',self.read_reply,mint).pack(side='left')
+        if self.live:
+            self.live_button=button(tools,'Live',self.start_live,mint)
+            self.live_button.pack(side='left')
+        self.model_options=tk.Frame(panel,bg=bg)
+        def check(text,var,command=None):
+            tk.Checkbutton(self.model_options,text=text,variable=var,command=command,anchor='w',
+                           bg=bg,fg=ink,selectcolor='#273347',activebackground=bg,activeforeground=mint,
+                           font=font).pack(fill='x')
+        if sys.platform=='win32': check('Speak replies after Talk',self.read_aloud)
+        if self.provider:
+            check('Use model for other requests',self.api,self.update_route)
+            check('Review a screenshot before sharing',self.screen)
+            check('Interpret file workflows from text',self.workflow_cloud)
+            label(self.model_options,self.usage)
+        if self.live: check('Include reviewed window in Live',self.live_window,self.live_scope_changed)
+        if not self.provider:
+            self.model_hint=tk.StringVar(value='For general questions, start with --config and enable your model here.')
+            label(self.model_options,self.model_hint)
+        self.keys=tk.StringVar(value='Stop anywhere · Ctrl+Alt+Esc' if self.stop_hotkey and self.stop_hotkey.registered else 'Stop · Esc')
+        label(self.model_options,self.keys)
+        self.details=tk.Frame(panel,bg=bg)
+        self.details.pack(fill='x')
+        self.detail=tk.Text(self.details,width=1,wrap='word',font=font,bg=bg,fg=ink,bd=0,highlightthickness=0)
+        self.detail.pack(fill='x',pady=8)
+        self.actions=tk.Frame(self.details,bg=bg)
+        self.actions.pack(fill='x')
+        self.approve_btn=button(self.actions,'Approve',self.approve,bg,mint)
+        self.share_btn=button(self.actions,'Send reviewed screen',self.send_screen,bg,mint)
+        self.output_button=button(self.actions,'Open folder',self.open_workflow_output,mint)
+        self.project_button=button(self.actions,'Open project',self.open_orrery,mint)
+        self.preview_caption=tk.Label(self.details,bg=bg,fg=mint,font=('Segoe UI',9))
+        stage=tk.Frame(self.details,height=min(210,root.winfo_screenheight()//4),bg=bg)
+        stage.pack_propagate(False)
+        self.preview=tk.Label(stage,bg=bg,fg=ink)
+        self.preview.pack(fill='both',expand=True)
+        stage.bind('<Configure>',self.resize_preview)
+        self.update_status()
+        self.status.trace_add('write',self.update_status)
+        self.busy(False)
+        self.animate()
+
+    def animate(self):
+        import math
+        self.wave.delete('all')
+        speaking=self.speaker and self.speaker.is_alive()
+        if speaking and not self.active(): self.phase.set('Speaking')
+        elif self.phase.get()=='Speaking': self.busy(False)
+        for i,h in enumerate((4,8,13,7,10,5)):
+            if self.active() or speaking: h=3+abs(math.sin(time.monotonic()*7+i*.9))*10
+            x=3+i*5
+            self.wave.create_line(x,16-h,x,16+h,width=3,capstyle='round',fill='#66ebcd' if i<3 else '#91a6ff')
+        self.animation=self.root.after(85 if self.active() or speaking else 220,self.animate)
+
+    def drag_start(self,event):
+        self.offset=event.x_root-self.root.winfo_x(),event.y_root-self.root.winfo_y()
+
+    def drag_move(self,event):
+        self.root.geometry(f'+{max(0,event.x_root-self.offset[0])}+{max(0,event.y_root-self.offset[1])}')
+
+    def expand(self):
+        self.panel.pack(fill='x',pady=(5,0))
+        self.toggle.configure(text='Hide')
+        self.root.update_idletasks()
+        y=max(0,min(self.root.winfo_y(),self.root.winfo_screenheight()-self.root.winfo_reqheight()-52))
+        x=max(0,min(self.root.winfo_x(),self.root.winfo_screenwidth()-self.root.winfo_reqwidth()))
+        self.root.geometry(f'+{x}+{y}')
+
+    def toggle_panel(self):
+        if self.panel.winfo_manager():
+            self.panel.pack_forget()
+            self.toggle.configure(text='Type')
+        else:
+            self.expand()
+            self.text.focus_force()
+
+    def read_reply(self):
+        if self.active(): return
+        self.silence.set()
+        cancel=self.silence=threading.Event()
+        text=self.status.get()
+        if self.proposal and self.proposal.action and self.proposal.action.kind=='open':
+            text=f'Open {self.proposal.action.app}? Please confirm.'
+        def play():
+            try: self.voice_engine.speak(text,cancel.is_set)
+            except DiveError as exc:
+                if not cancel.is_set(): self.events.put_nowait((cancel,'speech_error',str(exc),None))
+        self.speaker=threading.Thread(target=play,daemon=True)
+        self.speaker.start()
+
+    def prepare_shortcut(self, event):
+        self.prepare()
+        return 'break'
+
+    def toggle_model_options(self):
+        if self.model_options.winfo_manager():
+            self.model_options.pack_forget()
+        else:
+            self.model_options.pack(fill='x',before=self.details)
+            self.expand()
+
+    def update_route(self):
+        if not self.provider or not self.api.get():
+            self.route.set('Local commands')
+        else:
+            self.route.set(f'Model enabled · {self.provider.cfg.model}')
+
+    def update_status(self, *_):
+        message = self.status.get()
+        self.detail.configure(state='normal', height=min(5, max(2, message.count('\n') + 1 + len(message)//39)))
+        self.detail.delete('1.0', 'end')
+        self.detail.insert('1.0', message)
+        self.detail.configure(state='disabled')
+        if hasattr(self,'animation'): self.expand()
+
+    def update_usage(self):
+        if not self.provider: return
+        usage = self.provider.usage
+        label = f'{usage.calls} HTTP model call' + ('' if usage.calls == 1 else 's')
+        if usage.input_tokens or usage.output_tokens:
+            label += f'   ·   {usage.input_tokens:,} in / {usage.output_tokens:,} out'
+        cost = self.provider.estimated_known_usd()
+        if cost is not None:
+            label += f'   ·   ${cost:.4f} estimated'
+        self.usage.set(label)
+    def active(self): return self.worker is not None or self.timer is not None
+    def busy(self, flag):
+        state = 'disabled' if flag else 'normal'
+        self.plan_btn.config(state=state)
+        self.voice_btn.config(state='normal' if not flag and (self.whisper or sys.platform=='win32') else 'disabled')
+        if not flag and self.proposal and self.proposal.action:
+            self.approve_btn.pack(side='right')
+        else:
+            self.approve_btn.pack_forget()
+        self.approve_btn.config(state='normal' if not flag and self.proposal and self.proposal.action else 'disabled',
+                                text='Approve workflow' if self.proposal and self.proposal.workflow else 'Approve one action')
+        self.share_btn.config(state='normal' if not flag and self.staged else 'disabled')
+        if not flag and self.staged:
+            self.share_btn.pack(side='right', padx=6)
+        else:
+            self.share_btn.pack_forget()
+        if flag:
+            self.phase.set('Working')
+        elif self.staged or self.live_staged:
+            self.phase.set('Review')
+        elif self.proposal and self.proposal.action:
+            self.phase.set('Approve?')
+        elif self.workflow_result or self.blender_result:
+            self.phase.set('Done')
+        else:
+            self.phase.set('OpenDive')
+        if self.live_button:
+            self.live_button.config(state=state,
+                                    text='Talk live' if self.live_staged else 'Live')
+    def clear(self):
+        self.proposal = None
+        self.staged = None
+        self.preview_data = None
+        self.preview.master.pack_forget()
+        self.preview_caption.pack_forget()
+        self.preview.configure(image='', text='')
+        self.preview.image = None
+        self.preview_caption.configure(text='')
+        self.share_btn.config(state='disabled')
+        self.share_btn.pack_forget()
+        self.blender_result = None
+        self.project_button.pack_forget()
+        self.workflow_result = None
+        self.output_button.pack_forget()
+        self.live_staged = None
+        if self.live_button:
+            self.live_button.config(text='Live')
+
+    def live_scope_changed(self):
+        if self.live_staged:
+            self.stop()
+            self.status.set('Screen review cleared. Start a new Gemini Live turn to continue.')
+
+    def prepare_text(self, text):
+        self.text.delete('1.0', 'end')
+        self.text.insert('1.0', text)
+        self.prepare()
+
+    def open_workflow_output(self):
+        if self.active(): return
+        if self.workflow_result:
+            path = self.workflow_result.path
+        elif self.blender_result:
+            path = self.blender_result.folder
+        else:
+            return
+        folder = path if path.is_dir() else path.parent
+        try:
+            if sys.platform == 'win32':
+                os.startfile(str(folder))
+            else:
+                subprocess.Popen(['open' if sys.platform == 'darwin' else 'xdg-open', str(folder)])
+        except OSError:
+            self.status.set(f'Could not open the output folder for {path}')
+
+    def open_orrery(self):
+        if self.active(): return
+        from .blender_job import open_blender_project, open_project
+
+        try:
+            if self.blender_result:
+                open_project(self.blender_result)
+            elif self.workflow_result and self.workflow_result.path.is_dir():
+                folder = self.workflow_result.path
+                project = folder / 'scene.blend'
+                if not project.is_file():
+                    project = folder / 'edited.blend'
+                if project.is_file():
+                    open_blender_project(project, getattr(self.backend, 'blender', None))
+        except DiveError as error:
+            self.status.set(str(error))
+
+    def show_workflow(self, result):
+        self.workflow_result = result
+        path = result.path
+        self.output_button.pack(side='left', padx=(6, 0))
+        if path.is_dir():
+            if any((path / name).is_file() for name in ('scene.blend', 'edited.blend')):
+                self.project_button.pack(side='left', padx=(6, 0))
+            hero = path / 'hero.png'
+            try:
+                with Image.open(hero) as image:
+                    self.show_image(image, caption='Blender output · Hero render')
+            except OSError:
+                self.preview.configure(text='\n'.join(
+                    name for name in ('edited.blend', 'mesh.glb', 'inspection.json') if (path / name).is_file()))
+                self.preview_caption.configure(text='Deliverables')
+        else:
+            try:
+                self.preview.configure(text=path.read_text(encoding='utf-8-sig'), wraplength=500)
+                self.preview_caption.configure(text='Verified text')
+            except (OSError, UnicodeError):
+                self.preview_caption.configure(text=path.name)
+        self.preview_caption.pack()
+        self.preview.master.pack(fill='x')
+        self.status.set(result.message)
+    def launch(self, fn, tag):
+        token=self.seq
+        def job():
+            try:
+                if self.keyboard_stop.is_set(): raise DiveError('Cancelled')
+                self.events.put_nowait((token,tag,fn(),None))
+            except Exception as e: self.events.put_nowait((token,tag,None,str(e) if isinstance(e,DiveError) else 'Operation failed'))
+        self.worker_kind = tag
+        self.worker=threading.Thread(target=job,daemon=True); self.worker.start()
+    def hide_then(self, fn, tag, target=None):
+        self.root.withdraw()
+        wait_for_target = sys.platform == 'win32' and target is not None
+        deadline = time.monotonic() + 1.5
+        target_since = None
+        def start():
+            nonlocal target_since
+            if wait_for_target:
+                now = time.monotonic()
+                if self.backend.target() == target:
+                    target_since = now if target_since is None else target_since
+                else:
+                    target_since = None
+                if now < deadline and (target_since is None or now - target_since < 0.125):
+                    self.timer = self.root.after(25, start)
+                    return
+            self.timer=None; self.launch(fn,tag)
+        self.timer=self.root.after(25 if wait_for_target else 1500,start)
+    def show_frame(self, frame, action=None):
+        with Image.open(io.BytesIO(frame.payload)) as image:
+            self.show_image(image, action, caption='Foreground screenshot · Review before continuing')
+
+    def show_image(self, im, action=None, *, caption='Blender output · Hero render'):
+        self.preview_caption.pack()
+        self.preview.master.pack(fill="x")
+        self.expand()
+        self.preview_data = (im.convert('RGB'), action)
+        self.preview_caption.configure(text=caption)
+        self.resize_preview()
+
+    def resize_preview(self, event=None):
+        if self.preview_data is None:
+            return
+        source, action = self.preview_data
+        stage = self.preview.master
+        width = stage.winfo_width()
+        height = stage.winfo_height()
+        if width < 20 or height < 20:
+            return
+        im = source.copy()
+        im.thumbnail((width - 12, height - 12), Image.Resampling.LANCZOS)
+        if action and action.x is not None:
+            x=round(action.x*(im.width-1)/1000); y=round(action.y*(im.height-1)/1000)
+            draw = ImageDraw.Draw(im)
+            draw.ellipse((x-11, y-11, x+11, y+11), outline='#112127', width=5)
+            draw.ellipse((x-10, y-10, x+10, y+10), outline='#66edce', width=3)
+        self.preview.image = ImageTk.PhotoImage(im)
+        self.preview.configure(image=self.preview.image, text='')
+    def prepare(self, *, spoken=False):
+        if self.active(): return
+        self.silence.set()
+        self.from_voice = spoken
+        self.engine.cancel(); self.seq+=1; self.clear()
+        self.busy(False)
+        seq=self.seq
+        text=self.text.get('1.0','end-1c').strip(); cloud=self.api.get(); screen=self.screen.get()
+        if not text: self.status.set('Enter a request.'); return
+        try: command=local(text); label=query(text)
+        except DiveError as e: self.status.set(str(e)); return
+        is_local=bool(command or label)
+        workflow_cloud = not is_local and self.workflow_cloud.get()
+        if not is_local and (not cloud or not self.provider):
+            self.status.set('No local match. Try “open calculator” or enable a configured model in Options.')
+            self.busy(False)
+            return
+        needs_frame=bool(label or (command and command.needs_frame) or (not is_local and screen and not workflow_cloud))
+        if needs_frame and not is_local and not self.provider.cfg.vision:
+            self.status.set('Selected provider is text-only. Disable screen sharing.'); return
+        if not is_local and not needs_frame and not messagebox.askyesno(
+            'Send request?', f'Send your request to {self.provider.cfg.url()}? This request sends text only.',
+            parent=self.root,
+        ):
+            return
+        if seq != self.seq or self.keyboard_stop.is_set(): return
+        self.busy(True); self.status.set('Switch to the intended window now. Capture in 1.5 seconds.' if needs_frame else 'Preparing…')
+        def task():
+            if seq!=self.seq or self.keyboard_stop.is_set(): raise DiveError('Cancelled')
+            target=self.backend.target() if needs_frame else None
+            if label and getattr(self.backend,'max_edge',1280) < 1280:
+                frame = self.backend.capture(max_edge=1280)
+            else:
+                frame = self.backend.capture() if needs_frame else None
+            if frame and (not target or self.backend.target()!=target): raise DiveError('Window changed during capture')
+            if needs_frame and not is_local: return (text,frame,target)
+            return self.engine.plan(text,frame=frame,target=target,cloud=cloud,workflow_cloud=workflow_cloud,
+                                    cancelled=lambda:seq!=self.seq or self.keyboard_stop.is_set())
+        if needs_frame: self.hide_then(task,'share' if not is_local else 'plan')
+        else: self.launch(task,'plan')
+    def send_screen(self):
+        if self.active() or not self.staged: return
+        staged=self.staged
+        text,frame,target=staged
+        token=self.seq
+        if not messagebox.askyesno('Share this exact screenshot?',
+                                   f'Send your request and the reviewed screenshot to {self.provider.cfg.url()}?',
+                                   parent=self.root):
+            return
+        if token != self.seq or self.staged is not staged or self.keyboard_stop.is_set(): return
+        self.staged=None; self.busy(True)
+        self.status.set('Requesting model. Stop discards any pending result.')
+        self.route.set(f'Sending screenshot · {self.provider.cfg.model}')
+        self.launch(lambda:self.engine.plan(text,frame=frame,target=target,cloud=True,
+                                           cancelled=lambda:token!=self.seq or self.keyboard_stop.is_set()),'plan')
+    def approve(self):
+        self.silence.set()
+        if self.active() or not self.proposal or not self.proposal.action: return
+        p=self.proposal
+        token=self.seq
+        if p.workflow is not None:
+            if not messagebox.askyesno('Approve local workflow?', p.message, parent=self.root): return
+            if token != self.seq or self.keyboard_stop.is_set(): return
+            self.clear(); self.busy(True)
+            self.status.set('Running the local workflow and checking its output…')
+            self.launch(lambda:self.engine.approve(p),'workflow'); return
+        if p.action.kind == 'blender':
+            if not messagebox.askyesno('Create Blender project?', p.message, parent=self.root): return
+            if token != self.seq or self.keyboard_stop.is_set(): return
+            self.clear(); self.busy(True)
+            self.status.set('Building the Blender project and rendering two views…')
+            self.launch(lambda:self.engine.approve(p),'blender'); return
+        if p.action.kind=='open':
+            if not messagebox.askyesno('Open application?', f'Open {p.action.app} locally?', parent=self.root): return
+            if token != self.seq or self.keyboard_stop.is_set(): return
+            self.clear(); self.busy(True); self.launch(lambda:self.engine.approve(p),'action'); return
+        if not messagebox.askyesno(
+            'Approve desktop action?',
+            f'{describe_action(p.action)}\n\nSwitch to the reviewed window after confirming. OpenDive checks it again before acting.',
+            parent=self.root,
+        ): return
+        if token != self.seq or self.keyboard_stop.is_set(): return
+        self.clear(); self.busy(True); self.hide_then(lambda:self.engine.approve(p),'action',p.target)
+    def voice(self):
+        if self.active(): return
+        self.silence.set()
+        self.engine.cancel(); self.seq+=1; self.clear(); self.busy(True)
+        self.route.set('Local microphone')
+        self.phase.set('Listening')
+        self.panel.pack_forget()
+        self.toggle.configure(text='Type')
+        token=self.seq
+        def task():
+            if not self.whisper:
+                return self.voice_engine.listen(lambda:token!=self.seq or self.keyboard_stop.is_set())
+            audio=record(5,cancelled=lambda:token!=self.seq)
+            if token!=self.seq: raise DiveError('Cancelled')
+            return transcribe(audio,self.whisper)
+        self.launch(task,'voice')
+    def start_live(self):
+        self.silence.set()
+        if self.active() or not self.live:
+            return
+        staged = self.live_staged if self.live_window.get() else None
+        self.engine.cancel(); self.seq += 1
+        token = self.seq
+
+        def cancelled():
+            return token != self.seq or self.keyboard_stop.is_set()
+
+        if self.live_window.get() and staged is None:
+            self.clear()
+            self.status.set('Switch to the window you want to review for Gemini Live.')
+            self.busy(True)
+
+            def preview():
+                target = self.backend.target()
+                frame = self.backend.capture(max_edge=768)
+                if cancelled() or not target or self.backend.target() != target:
+                    raise DiveError('The foreground window changed during review.')
+                return frame, target
+
+            self.hide_then(preview, 'live_review')
+            return
+
+        scope = ('Gemini also receives frames from the reviewed window while it remains in focus. '
+                 'Anything covering that window may be visible in its capture.'
+                 if staged else 'Your screen stays local.')
+        if not messagebox.askyesno('Start Gemini Live?', f'Send up to 8 seconds of microphone audio to Google? {scope}',
+                                   parent=self.root):
+            self.busy(False)
+            return
+        if cancelled():
+            return
+        self.clear()
+        self.from_voice=False
+        self.status.set('Connecting to Gemini Live…')
+        self.route.set('Gemini Live · Mic + screen' if staged else 'Gemini Live · Mic')
+        self.busy(True)
+
+        def phase(message):
+            if staged and message.startswith('Speak now') and sys.platform == 'win32':
+                import winsound
+                winsound.MessageBeep()
+            self.events.put_nowait((token, 'live_status', message, None))
+
+        def live_frame():
+            reviewed, target = staged
+            if self.backend.target() != target:
+                raise DiveError('Gemini Live stopped when the reviewed window lost focus.')
+            current = self.backend.capture(max_edge=768)
+            if (self.backend.target() != target or current.origin != reviewed.origin
+                    or current.size != reviewed.size or current.display_size != reviewed.display_size):
+                raise DiveError('Gemini Live stopped because the reviewed window moved or changed.')
+            return current.mime, current.payload
+
+        def talk():
+            if staged and self.backend.target() != staged[1]:
+                raise DiveError('Switch back to the reviewed window before talking.')
+            result = self.live.talk(window_frame=live_frame if staged else None,
+                                    cancelled=cancelled, on_phase=phase)
+            proposal = self.engine.plan(result.orrery.command(), cancelled=cancelled) if result.orrery else None
+            return result, proposal
+
+        if staged:
+            self.hide_then(talk, 'live_turn', staged[1])
+        else:
+            self.launch(talk, 'live_turn')
+    def stop(self):
+        self.silence.set()
+        self.seq+=1; self.engine.cancel(); self.clear()
+        if self.timer is not None: self.root.after_cancel(self.timer); self.timer=None; self.root.deiconify()
+        if self.worker_kind == 'blender':
+            self.status.set('Stopping Blender and discarding incomplete output…')
+        elif self.worker_kind == 'workflow':
+            self.status.set('Stopping the workflow…')
+        elif self.worker_kind == 'live_turn':
+            self.status.set('Stopping Gemini Live…')
+        else:
+            self.status.set('Stopped. Pending results discarded.')
+        if not self.active():
+            self.update_route()
+        self.busy(self.active())
+    def stop_from_keyboard(self):
+        self.engine.cancel()
+        self.keyboard_stop.set()
+    def poll(self):
+        self.poll_id = None
+        if self.closed: return
+        if self.keyboard_stop.is_set():
+            self.keyboard_stop.clear()
+            self.stop()
+        try:
+            while True:
+                seq,tag,result,error=self.events.get_nowait()
+                if tag == 'speech_error':
+                    if seq is self.silence and not seq.is_set(): self.status.set(result)
+                    continue
+                if tag == 'live_status':
+                    if seq == self.seq: self.status.set(result)
+                    continue
+                self.worker=None; self.worker_kind=None; self.root.deiconify()
+                self.update_route()
+                self.update_usage()
+                if seq!=self.seq:
+                    if tag == 'blender': self.status.set('Blender job stopped.')
+                    if tag == 'workflow':
+                        self.status.set(result.message if result else 'Workflow stopped.')
+                    if tag == 'live_turn': self.status.set('Gemini Live stopped.')
+                    self.busy(False); continue
+                if error: self.status.set(error)
+                elif tag=='share':
+                    text,frame,target=result; self.show_frame(frame); self.staged=result
+                    self.status.set('Review captured image (scaled preview). Click Send reviewed screen to transmit, or Stop to discard.')
+                elif tag=='plan':
+                    self.proposal=result
+                    detail = describe_action(result.action) if result.action and not result.workflow else ''
+                    self.status.set(f'Awaiting approval. {detail}' if detail else result.message)
+                    if result.frame: self.show_frame(result.frame,result.action)
+                elif tag == 'live_review':
+                    frame, _ = result
+                    self.live_staged = result
+                    self.show_frame(frame)
+                    self.status.set('Review this window, then select Talk live.')
+                elif tag == 'live_turn':
+                    reply, proposal = result
+                    self.proposal = proposal
+                    if proposal:
+                        self.text.delete('1.0','end')
+                        self.text.insert('1.0', reply.orrery.command())
+                    self.status.set(proposal.message if proposal else (reply.text or 'Gemini Live finished.'))
+                elif tag=='blender':
+                    self.blender_result = result
+                    with Image.open(result.hero) as image:
+                        self.show_image(image)
+                    self.project_button.pack(side='left', padx=8)
+                    self.output_button.pack(side='left', padx=(6, 0))
+                    self.status.set(f'Project and two renders saved in {result.folder}')
+                elif tag == 'workflow':
+                    self.show_workflow(result)
+                elif tag=='action': self.status.set('Done. You can ask for another action.')
+                elif tag=='voice':
+                    self.text.delete('1.0','end')
+                    self.text.insert('1.0',result)
+                    self.expand()
+                    self.prepare(spoken=True)
+                    continue
+                self.busy(False)
+                if not error and self.from_voice and self.read_aloud.get() and tag in ('plan','action'):
+                    self.read_reply()
+                if error:
+                    self.phase.set('Try again')
+        except queue.Empty: pass
+        self.poll_id = self.root.after(50, self.poll)
+    def close(self):
+        self.stop()
+        self.finish_close()
+    def finish_close(self):
+        if self.closed: return
+        if self.worker_kind in ('blender', 'live_turn', 'workflow') and self.worker and self.worker.is_alive():
+            self.root.after(75, self.finish_close)
+            return
+        self.root.after_cancel(self.animation)
+        self.closed=True
+        if self.poll_id is not None:
+            self.root.after_cancel(self.poll_id)
+            self.poll_id = None
+        if self.stop_hotkey: self.stop_hotkey.close()
+        if self.provider and not self.active(): self.provider.close()
+        self.root.destroy()
