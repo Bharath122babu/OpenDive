@@ -8,8 +8,7 @@ import sys
 from .core import Action, DiveError
 
 
-def locate(frame, hwnd, label):
-    """Return one point, defer to OCR if unavailable, or reject ambiguity."""
+def query(hwnd,label):
     try:
         result = subprocess.run(
             [sys.executable, '-m', 'opendive.accessibility'],
@@ -21,6 +20,12 @@ def locate(frame, hwnd, label):
         rectangles = json.loads(result.stdout)
     except (OSError, subprocess.SubprocessError, ValueError):
         return None
+    return rectangles
+
+
+def locate(frame, hwnd, label):
+    """Return one point, defer to OCR if unavailable, or reject ambiguity."""
+    rectangles=query(hwnd,label)
     if rectangles is None:
         return None
 
@@ -58,11 +63,22 @@ def read_rectangles(hwnd, label):
     root = automation.ControlFromHandle(hwnd)
     if root is None:
         return None
-    wanted = ' '.join(label.casefold().split())
+    wanted = ' '.join(label.casefold().split()) if label is not None else None
     seen = []
     for index, (control, _) in enumerate(automation.WalkControl(root, maxDepth=16)):
         if index >= 600:
-            return None
+            return seen if wanted is None else None
+        if wanted is None:
+            if control.ControlTypeName not in ('ButtonControl','MenuItemControl','TabItemControl',
+                                               'CheckBoxControl','ComboBoxControl','HyperlinkControl','EditControl'):
+                continue
+            name=control.Name.strip()
+            if name and not control.IsOffscreen:
+                box=control.BoundingRectangle
+                if box.right>box.left and box.bottom>box.top:
+                    seen.append([name[:64],box.left,box.top,box.right,box.bottom])
+            if len(seen)>=48: break
+            continue
         if ' '.join(control.Name.casefold().split()) != wanted or control.IsOffscreen:
             continue
         box = control.BoundingRectangle

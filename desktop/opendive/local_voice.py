@@ -6,6 +6,37 @@ import threading
 from .core import DiveError
 
 
+def interruptible(goal,plan):
+    """A spoken correction can veto a plan, never approve or execute it."""
+    done=threading.Event()
+    def cancel():
+        return goal.cancelled() or (done.is_set() and not goal.interrupted)
+    def heard():
+        if not done.is_set() and not goal.cancelled():
+            goal.interrupted=True
+            goal.engine.cancel()
+    def watch():
+        while not cancel():
+            try:
+                goal.correction=goal.listen(cancel,heard)
+                return
+            except DiveError as error:
+                if goal.interrupted or cancel(): return
+                if str(error).startswith('No clear speech'): continue
+                goal.mic_error=str(error)
+                heard()
+                return
+    monitor=threading.Thread(target=watch,daemon=True)
+    monitor.start()
+    try:
+        return plan()
+    finally:
+        done.set()
+        monitor.join()
+        if goal.interrupted:
+            raise DiveError(goal.mic_error or 'Planning interrupted. Review the correction before continuing.')
+
+
 class LocalVoice:
     def __init__(self, directory):
         self.directory = Path(directory)

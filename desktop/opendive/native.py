@@ -69,6 +69,10 @@ class Desktop:
     def open_app(self, app):
         from .launcher import launch
         launch(app)
+    def open_verified(self,app,cancelled):
+        from .launcher import launch
+        launch(app,cancelled=cancelled)
+
     def create_orrery(self, spec, *, cancelled):
         from .blender_job import build_orrery
         return build_orrery(spec, executable=self.blender, output=self.blender_output, cancelled=cancelled)
@@ -117,7 +121,18 @@ class Desktop:
                 x=frame.origin[0]+round(a.x*(size[0]-1)/1000)
                 y=frame.origin[1]+round(a.y*(size[1]-1)/1000)
                 if (x,y) in g.FAILSAFE_POINTS: raise DiveError('Corner fail-safe active')
-                if a.kind=='point': g.moveTo(x,y)
+                if a.kind=='point':
+                    import time
+                    start=last=tuple(g.position())
+                    for i in range(1,17):
+                        if cancelled(): raise DiveError('Stopped')
+                        if tuple(g.position())!=last: raise DiveError('Pointer taken over.')
+                        t=i/16
+                        t=t*t*(3-2*t)
+                        last=(round(start[0]+t*(x-start[0])),round(start[1]+t*(y-start[1])))
+                        g.moveTo(*last,_pause=False)
+                        time.sleep(.016)
+                    if tuple(g.position())!=(x,y): raise DiveError('Pointer position not verified.')
                 else:
                     if self.windows: self.windows.require_foreground_at(x,y)
                     if cancelled(): raise DiveError('Cancelled')
@@ -130,7 +145,9 @@ class Desktop:
                     self.windows.scroll(a.amount)
                 else:
                     g.scroll(a.amount)
-            elif a.kind=='press': g.press(a.key)
+            elif a.kind=='press':
+                if '+' in a.key: g.hotkey(*a.key.split('+'))
+                else: g.press(a.key)
             elif a.kind=='type':
                 if not self.windows and not a.text.isascii():
                     raise DiveError('Native Unicode typing currently requires Windows.')

@@ -8,7 +8,7 @@ Follow the [quick start](../README.md). Use a regular desktop account. Install y
 
 Drag the waveform to move OpenDive. Tap **Talk** and speak once. Windows listens for a phrase using the default microphone and an installed speech recognizer. Try “open calculator”. The bar expands with the transcript and a proposed action. Check it before approving. Use **Stop** to discard a mistake or interrupt speech.
 
-**Type** opens the editor. Press Enter or choose **Prepare**. **Read** speaks the current reply on Windows. Under **Options**, turn off **Speak replies after Talk** for silent responses. **Hide** collapses the panel and **×** closes OpenDive.
+**Chat** opens the editor. Press Enter or choose **Send**. **Read** speaks the current reply on Windows. Under **Options**, turn off **Speak replies after Talk** for silent responses. **Hide** collapses the panel and **×** closes OpenDive.
 
 Windows dictation and playback use System.Speech through Windows PowerShell. Local commands work without a key. General questions require a configured model. Talk prepares the transcript automatically, with a separate confirmation before sending text or sharing an image. By default, each tap starts one turn. [Conversation, corrections, memory, highlights and sequences](LOCAL-VOICE.md) are available under Options. Gemini Live is optional.
 
@@ -49,7 +49,7 @@ python -m pip install '.[audio]'
 python -m opendive --whisper http://127.0.0.1:8080/inference
 ```
 
-A compatible local Whisper server must accept whisper.cpp-style multipart WAV requests and return JSON containing `text`. Start the server first and confirm that your microphone is available to PortAudio. With --whisper, **Talk** captures five seconds and prepares the returned transcript. Audio is held in memory by OpenDive. The local server has its own data-handling behavior. Windows tests exercised the microphone and a local whisper.cpp server separately. [Windows baseline](WINDOWS-BASELINE.md)
+A compatible local Whisper server must accept whisper.cpp-style multipart WAV requests and return JSON containing `text`. Start the server first and confirm that your microphone is available to PortAudio. With --whisper, **Talk** captures five seconds and prepares the returned transcript. Audio is held in memory by OpenDive. The local server has its own data-handling behavior. Windows tests exercised the microphone and a local whisper.cpp server separately.
 
 ## Troubleshooting
 

@@ -4,19 +4,19 @@ OpenDive shows the text, paths and requested changes for each supported workflow
 
 ## Notepad on Windows 11
 
-Choose **Type** and enter `Open Notepad, type Café ✓, and save it as notes.txt`. Select **Prepare**, review the destination and choose **Approve workflow**.
+Choose **Chat** and enter `Open Notepad, type Café ✓, and save it as notes.txt`. Select **Send**, review the destination and choose **Approve workflow**.
 
 OpenDive opens a uniquely named temporary tab in Windows 11 Notepad, verifies that tab through UI Automation, enters the text, invokes Save, and reads the file back independently. It publishes the verified file under `Documents/OpenDive/Notes` by default. Use `--notes-output PATH` to choose a different folder. The workflow accepts one line of printable text and a new `.txt` filename. Earlier Notepad versions may lack the required tab, editor, and Save controls. If interrupted while Notepad is open, a temporary tab may remain in the app.
 
 ## Edit an existing Blender mesh
 
-Choose **Type** and enter the full request with the current and new object names.
+Choose **Chat** and enter the full request with the current and new object names.
 
 ```text
 Open Blender project "C:\Projects\Housing.blend", rename object "Old Housing" to "New Housing", and export GLB
 ```
 
-Select **Prepare** and **Approve workflow**. OpenDive checks the source fingerprint, creates an editable `edited.blend` copy, and exports the approved mesh as a static `mesh.glb` using the saved scene frame. The input must contain an editable, visible mesh with faces in the active view layer. The original file is read-only for this operation. The result folder also contains `inspection.json`.
+Select **Send** and **Approve workflow**. OpenDive checks the source fingerprint, creates an editable `edited.blend` copy, and exports the approved mesh as a static `mesh.glb` using the saved scene frame. The input must contain an editable, visible mesh with faces in the active view layer. The original file is read-only for this operation. The result folder also contains `inspection.json`.
 
 A second Blender process opens the saved copy and imports the GLB. It checks the renamed object, scene object inventory, frame, and exported mesh geometry using triangle count, world-space bounds and surface measurements. The GLB check covers geometry. Appearance after export depends on Blender's glTF material support. The default output folder is `Documents/OpenDive/Blender`. Set `--blender-output PATH` or `--blender PATH` to override the defaults. [Blender glTF exporter documentation](https://docs.blender.org/api/4.5/bpy.ops.export_scene.html)
 
@@ -24,7 +24,7 @@ A second Blender process opens the saved copy and imports the GLB. It checks the
 
 Enter `Build Blender scene from plan "C:\Projects\plan.json"` for a standalone plan. Review the destination and choose **Approve workflow**.
 
-[Complex challenges](CHALLENGE-BENCHMARK.md) run separately from the assistant.
+Complex challenges run separately from the assistant.
 
 ## Natural phrasing
 

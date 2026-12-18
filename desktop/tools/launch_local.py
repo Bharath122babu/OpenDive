@@ -1,6 +1,7 @@
 """Windows launcher for the local models in this folder. Server exits with the UI."""
 from pathlib import Path
 import json
+from contextlib import contextmanager
 import os, secrets
 import socket
 import subprocess
@@ -13,7 +14,8 @@ base = Path(os.environ.get('OPENDIVE_MODELS', Path.home()/'.opendive'/'models'))
 sys.path.insert(0, str(desktop))
 config = desktop / 'config/qwen-local.json'
 
-def main():
+@contextmanager
+def server():
     with socket.socket() as sock:
         sock.bind(('127.0.0.1',18765))
     cmd = [str(base/'llama/llama-server.exe'),
@@ -40,13 +42,17 @@ def main():
                     time.sleep(.5)
             else:
                 raise RuntimeError('Local server timed out.')
-            from opendive.__main__ import main as app
-            sys.argv = ['opendive','--config',str(config),'--local-voice',str(base)]
-            return app()
+            yield
         finally:
             if proc.poll() is None:
                 proc.terminate()
                 proc.wait(timeout=10)
+
+def main():
+    from opendive.__main__ import main as app
+    with server():
+        sys.argv = ['opendive','--config',str(config),'--local-voice',str(base)]
+        return app()
 
 if __name__=='__main__':
     sys.exit(main())

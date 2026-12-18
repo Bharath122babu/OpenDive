@@ -1,5 +1,5 @@
 """Small explicit desktop control panel. GUI and screen I/O are separated from inference."""
-import io, os, queue, subprocess, sys, threading, time, tkinter as tk
+import io, os, queue, re, subprocess, sys, threading, time, tkinter as tk
 from tkinter import messagebox
 from . import speech
 from PIL import Image, ImageTk, ImageDraw
@@ -7,6 +7,8 @@ from .core import Engine, DiveError, local
 from .voice import record, transcribe
 from .ocr import query
 from . import session, settings
+from .agent import DesktopSession, is_local_vision
+from .applications import split_request
 from .local_voice import LocalVoice
 from .guide import highlight
 
@@ -31,11 +33,16 @@ class App:
     def __init__(self, root, backend, provider=None, whisper=None, *, live=None, voice_engine=None):
         self.root=root; self.backend=backend; self.provider=provider; self.whisper=whisper
         self.voice_engine = voice_engine or speech
+        self.goal=None
+        self.desktop_session=DesktopSession()
         self.http_voice=whisper
         self.dialogue=session.Dialogue()
         self.history=tk.BooleanVar()
         self.continuous=tk.BooleanVar()
         self.automatic=tk.BooleanVar()
+        self.tools_mode=tk.BooleanVar()
+        self.barge_in=tk.BooleanVar()
+        self.quick_point=tk.BooleanVar()
         self.conversing=False
         self.context_request=None
         self.queue_steps=[]
@@ -68,12 +75,12 @@ class App:
         root.title('OpenDive')
         root.overrideredirect(True)
         root.attributes('-topmost',True)
-        bg,ink,mint='#131620','#f5f7ff','#66edce'
+        bg,ink,mint='#101521','#f2f6ff','#72efcf'
         key='#010203' if sys.platform=='win32' else bg
         root.configure(bg=key)
         if sys.platform=='win32': root.attributes('-transparentcolor',key)
         self.phase=tk.StringVar(value='OpenDive')
-        self.status=tk.StringVar(value='Say “open calculator” or type a request.')
+        self.status=tk.StringVar(value='What would you like to do?')
         self.route=tk.StringVar(value='Local commands')
         self.usage=tk.StringVar(value='0 HTTP model calls')
         self.api,self.screen,self.workflow_cloud,self.live_window=[tk.BooleanVar() for _ in range(4)]
@@ -99,7 +106,7 @@ class App:
             widget.bind('<B1-Motion>',self.drag_move)
         self.voice_btn=button(row,'Talk',self.voice,bg,mint)
         self.voice_btn.pack(side='left',padx=4)
-        self.toggle=button(row,'Type',self.toggle_panel)
+        self.toggle=button(row,'Chat',self.toggle_panel)
         self.toggle.pack(side='left')
         button(row,'Stop',self.stop,'#ff9eab').pack(side='left')
         button(row,'×',self.close,'#c2c7da').pack(side='left')
@@ -116,16 +123,23 @@ class App:
             tk.Label(parent,textvariable=var,font=('Segoe UI',9),fg='#bac5de',bg=bg,
                      wraplength=width-32,justify='left',anchor='w').pack(fill='x')
         label(panel,self.route)
+        self.trace=tk.StringVar(value='Ready · No task in progress')
+        self.meter=tk.Canvas(panel,height=5,bg=bg,highlightthickness=0)
+        self.meter.pack(fill='x',pady=(9,5))
+        self.segments=[self.meter.create_rectangle(i*(width-30)/8,0,(i+1)*(width-30)/8-3,5,
+                       fill='#343c50',outline='') for i in range(8)]
+        tk.Label(panel,textvariable=self.trace,bg=bg,fg=mint,font=('Segoe UI',9),anchor='w').pack(fill='x')
         self.text=tk.Text(panel,width=1,height=2,wrap='word',bg='#262b38',fg=ink,insertbackground=mint,
                           font=('Segoe UI',11),bd=0,padx=8,pady=7,highlightthickness=0)
         self.text.pack(fill='x',pady=8)
         self.text.bind('<Return>',self.prepare_shortcut)
         tools=tk.Frame(panel,bg=bg)
         tools.pack(fill='x')
-        self.plan_btn=button(tools,'Prepare',self.prepare,bg,mint)
+        self.plan_btn=button(tools,'Send',self.prepare,bg,mint)
         self.plan_btn.pack(side='right')
         button(tools,'Options',self.toggle_model_options).pack(side='left')
         button(tools,'Read',self.read_reply,mint).pack(side='left')
+        self.continue_btn=button(tools,'Resume',lambda:self.prepare_text('continue'),mint)
         if self.live:
             self.live_button=button(tools,'Live',self.start_live,mint)
             self.live_button.pack(side='left')
@@ -135,12 +149,18 @@ class App:
                            bg=bg,fg=ink,selectcolor='#273347',activebackground=bg,activeforeground=mint,
                            font=font).pack(fill='x')
         if sys.platform=='win32': check('Speak replies after Talk',self.read_aloud)
-        check('Use model for other requests',self.api,self.update_route)
+        if is_local_vision(self.provider):
+            check('Manual tools and file workflows',self.tools_mode,self.change_mode)
+        else:
+            check('Use model for other requests',self.api,self.update_route)
         check('Review a screenshot before sharing',self.screen)
         check('Interpret file workflows from text',self.workflow_cloud)
         check('Remember four text turns',self.history,self.memory_changed)
         check('Conversation · use headphones',self.continuous,self.end_conversation)
         check('Run reviewed scroll / point sequence',self.automatic)
+        if isinstance(self.voice_engine,LocalVoice):
+            check('Listen for corrections during local planning',self.barge_in)
+        check('Allow named pointer moves after consent',self.quick_point)
         more=tk.Frame(self.model_options,bg=bg)
         more.pack(fill='x')
         button(more,'Voice & models',lambda:settings.setup(self),mint).pack(side='left')
@@ -175,15 +195,23 @@ class App:
 
     def animate(self):
         import math
-        self.wave.delete('all')
+        now=time.monotonic()
         speaking=self.speaker and self.speaker.is_alive()
         if speaking and not self.active(): self.phase.set('Speaking')
         elif self.phase.get()=='Speaking': self.busy(False)
-        for i,h in enumerate((4,8,13,7,10,5)):
-            if self.active() or speaking: h=3+abs(math.sin(time.monotonic()*7+i*.9))*10
-            x=3+i*5
-            self.wave.create_line(x,16-h,x,16+h,width=3,capstyle='round',fill='#66ebcd' if i<3 else '#91a6ff')
-        self.animation=self.root.after(85 if self.active() or speaking else 220,self.animate)
+        live=self.active() or speaking
+        if not hasattr(self,'bands'):
+            self.bands=[self.wave.create_line(4+i*4,14,4+i*4,18,width=2.7,capstyle='round',
+                        fill=color) for i,color in enumerate(('#70efd1','#69e0db','#72d1ee',
+                        '#79bdfa','#979eff','#b496ff','#cea8ff'))]
+            self.energy=0
+        self.energy+=((1 if live else 0)-self.energy)*.18
+        for i,line in enumerate(self.bands):
+            envelope=1-abs(3-i)*.19
+            pulse=.5+.5*math.sin(now*(9 if speaking else 6)-i*.95)
+            h=2+envelope*(3+math.sin(now*2-i*.55)+self.energy*(1+8*pulse))
+            self.wave.coords(line,4+i*4,16-h,4+i*4,16+h)
+        self.animation=self.root.after(32 if live or self.energy>.03 else 95,self.animate)
 
     def drag_start(self,event):
         self.offset=event.x_root-self.root.winfo_x(),event.y_root-self.root.winfo_y()
@@ -202,7 +230,7 @@ class App:
     def toggle_panel(self):
         if self.panel.winfo_manager():
             self.panel.pack_forget()
-            self.toggle.configure(text='Type')
+            self.toggle.configure(text='Chat')
         else:
             self.expand()
             self.text.focus_force()
@@ -225,6 +253,7 @@ class App:
         if not self.history.get(): self.dialogue.clear()
 
     def forget(self):
+        self.stop()
         self.dialogue.clear()
         self.context_request=None
         self.status.set('Conversation memory cleared.')
@@ -251,7 +280,7 @@ class App:
             if self.backend.target()!=p.target: raise DiveError('Return to the reviewed window.')
             current=self.backend.capture(encode=False)
             if self.backend.target()!=p.target or not session.same_window(p.frame,current) or current.digest!=p.frame.digest:
-                raise DiveError('Screen changed. Prepare again.')
+                raise DiveError('Screen changed. Send again.')
             return p
         self.hide_then(verify,'mark',p.target)
 
@@ -278,8 +307,14 @@ class App:
             self.model_options.pack(fill='x',before=self.details)
             self.expand()
 
+    def change_mode(self):
+        self.stop()
+        self.update_route()
+
     def update_route(self):
-        if not self.provider or not self.api.get():
+        if is_local_vision(self.provider):
+            self.route.set('Manual tools' if self.tools_mode.get() else 'Qwen  ·  On device  ·  Screen access by consent')
+        elif not self.provider or not self.api.get():
             self.route.set('Local commands · '+('Whisper + Kokoro' if isinstance(self.voice_engine,LocalVoice) else ('Whisper HTTP' if self.whisper else 'Windows speech' if sys.platform=='win32' else 'Keyboard')))
         else:
             self.route.set(f'Model enabled · {self.provider.cfg.model}')
@@ -303,7 +338,24 @@ class App:
             label += f'   ·   ${cost:.4f} estimated'
         self.usage.set(label)
     def active(self): return self.worker is not None or self.timer is not None
+    def update_task(self,working):
+        goal=self.desktop_session.last
+        self.continue_btn.pack_forget()
+        count=len(goal.history) if goal else 0
+        for index,segment in enumerate(self.segments):
+            color='#66ebcd' if index<count else '#91a6ff' if goal and index==count and working else '#343c50'
+            self.meter.itemconfigure(segment,fill=color)
+        if not goal:
+            self.trace.set('Ready · No desktop task')
+            return
+        calls=goal.engine.provider.usage.calls-goal.calls_at_start
+        self.trace.set(f'{count}/8 inputs   ·   {calls} calls   ·   {goal.replans} replans   ·   {time.monotonic()-goal.started:.1f}s')
+        if (not working and goal.target and not goal.finished and not goal.reference and
+                not (self.proposal and self.proposal.action) and count<8 and time.monotonic()<goal.deadline):
+            self.continue_btn.pack(side='left')
+
     def busy(self, flag):
+        self.update_task(flag)
         state = 'disabled' if flag else 'normal'
         self.plan_btn.config(state=state)
         self.guide_btn.pack_forget()
@@ -482,6 +534,39 @@ class App:
             draw.ellipse((x-10, y-10, x+10, y+10), outline='#66edce', width=3)
         self.preview.image = ImageTk.PhotoImage(im)
         self.preview.configure(image=self.preview.image, text='')
+    def inspect_window(self):
+        seq=self.seq
+        original=self.goal.goal
+        listen=self.barge_in.get() and isinstance(self.voice_engine,LocalVoice)
+        quick=self.quick_point.get()
+        scope=(' The local microphone listens for corrections while planning.' if listen else '')
+        if quick: scope+=' Allow a named pointer-only move without a second prompt. Clicks still require approval.'
+        if not messagebox.askyesno('Work in one window?',
+                f'Use local Qwen for “{original}”? Switch to the intended window. '
+                'OpenDive will inspect that window after each approved input. '
+                'Anything covering it can be visible. Stop ends the task.'+scope,parent=self.root):
+            self.goal=None
+            self.busy(False)
+            return
+        if seq!=self.seq or self.keyboard_stop.is_set(): return
+        if listen: self.goal.listen=self.voice_engine.listen
+        self.goal.auto_point=quick
+        self.desktop_session.remember(self.goal)
+        self.busy(True)
+        self.phase.set('Looking')
+        self.status.set('Switch to the target window. Local inspection starts in 1.5 seconds.')
+        goal=self.goal
+        def start_goal():
+            windows=getattr(self.backend,'windows',None)
+            stamp=windows.last_input() if windows and goal.auto_point else None
+            p=goal.start()
+            if (goal.auto_point and goal.show_only and goal.label and p.action and
+                    p.action.kind=='point' and not goal.history and windows and
+                    stamp==windows.last_input()):
+                return goal.advance(p)
+            return p
+        self.hide_then(start_goal,'plan')
+        return
     def prepare(self, *, spoken=False):
         if self.active(): return
         if not spoken: self.end_conversation()
@@ -489,12 +574,26 @@ class App:
         self.queue_steps=[]
         self.context_request=None
         self.silence.set()
+        self.goal=None
         self.from_voice = spoken
         self.engine.cancel(); self.seq+=1; self.clear()
         self.busy(False)
         seq=self.seq
         text=self.text.get('1.0','end-1c').strip(); cloud=self.api.get(); screen=self.screen.get()
         if not text: self.status.set('Enter a request.'); return
+        if is_local_vision(self.provider) and not self.tools_mode.get():
+            try:
+                goal=self.desktop_session.begin(self.engine,text,lambda:seq!=self.seq or self.keyboard_stop.is_set())
+            except DiveError as error:
+                self.status.set(str(error))
+                return
+            self.goal=goal
+            self.text.delete('1.0','end')
+            self.busy(True)
+            self.phase.set('Thinking')
+            self.status.set('You  ·  '+text)
+            self.launch(lambda:self.engine.plan(text,cloud=True,task=goal,cancelled=goal.cancelled),'intent')
+            return
         if text.casefold().startswith('plan ') and cloud and self.provider:
             self.end_conversation()
             if not messagebox.askyesno('Draft navigation steps?',
@@ -506,16 +605,27 @@ class App:
             self.launch(lambda:session.outline(self.provider,text[5:]),'outline')
             return
         try:
+            original=text
+            opening=split_request(text)
+            remainder=opening[1] if opening else ''
+            if remainder and sys.platform=='win32' and not local(original):
+                if not is_local_vision(self.provider):
+                    raise DiveError('For a combined launch and desktop request, select local Qwen in Voice & models.')
+                self.desktop_session.clear()
+                self.goal=self.desktop_session.begin(self.engine,remainder,lambda:seq!=self.seq or self.keyboard_stop.is_set())
+                text='open '+('notepad' if opening[0]=='editor' else opening[0])
             self.queue_steps=session.steps(text)
             text=self.queue_steps[0]
             command=local(text)
             label=query(text)
         except DiveError as e: self.status.set(str(e)); return
         is_local=bool(command or label)
+        if is_local and not self.goal:
+            self.desktop_session.clear()
         workflow_cloud = not is_local and self.workflow_cloud.get()
         if not is_local and (not cloud or not self.provider):
             self.end_conversation()
-            self.status.set('No local match. Try “open calculator” or choose a profile under Options → Voice & models.')
+            self.status.set('Choose a model under Options → Voice & models, or switch off manual tools for local Qwen.')
             self.busy(False)
             return
         needs_frame=bool(label or (command and command.needs_frame) or (not is_local and screen and not workflow_cloud))
@@ -584,13 +694,32 @@ class App:
             self.status.set('Building the Blender project and rendering two views…')
             self.launch(lambda:self.engine.approve(p),'blender'); return
         if p.action.kind=='open':
-            if not messagebox.askyesno('Open application?', f'Open {p.action.app} locally?', parent=self.root): return
+            goal=self.goal if self.goal and not self.goal.launch_only else None
+            if goal: goal.listen=None
+            note=(f' Then use local Qwen to inspect its foreground window for “{goal.goal}”. '
+                  'Each input requires approval. Content covering the window may be visible.') if goal else ''
+            if goal and self.barge_in.get() and isinstance(self.voice_engine,LocalVoice):
+                goal.listen=self.voice_engine.listen
+                note+=' The microphone listens for corrections during local planning.'
+            if not messagebox.askyesno('Open application?', f'Open {p.action.app} locally?'+note, parent=self.root): return
             if token != self.seq or self.keyboard_stop.is_set(): return
-            self.clear(); self.busy(True); self.launch(lambda:self.engine.approve(p),'action'); return
+            self.clear()
+            self.busy(True)
+            def open_and_continue():
+                self.engine.approve(p)
+                if goal:
+                    if token!=self.seq or self.keyboard_stop.is_set(): raise DiveError('Cancelled')
+                    from .applications import confirm_window
+                    return goal.start(expected_process=confirm_window(p.action.app,goal.cancelled))
+            self.root.withdraw()
+            self.launch(open_and_continue,'plan' if goal else 'action')
+            return
         commands=tuple(self.queue_steps)
         auto=(len(commands)>1 and self.automatic.get() and
               all((a:=local(cmd)) and a.kind in ('scroll','point') for cmd in commands))
         review='Run these steps in order: '+ ' → '.join(commands) if auto else describe_action(p.action)
+        if self.goal:
+            review=f'Goal: {self.goal.goal}\n{p.message}\nProposed input: {review}'
         if not messagebox.askyesno(
             'Approve desktop action?',
             f'{review}\n\nSwitch to the reviewed window after confirming. OpenDive checks it again before acting.',
@@ -599,7 +728,10 @@ class App:
         if token != self.seq or self.keyboard_stop.is_set(): return
         self.clear()
         self.busy(True)
-        if len(commands)>1:
+        if self.goal:
+            goal=self.goal
+            self.hide_then(lambda:goal.advance(p),'plan',p.target)
+        elif len(commands)>1:
             self.hide_then(lambda:session.execute_steps(self.engine,p,commands,auto,
                            lambda:token!=self.seq or self.keyboard_stop.is_set()),'sequence',p.target)
         else:
@@ -624,7 +756,7 @@ class App:
         self.phase.set('Listening')
         if not followup:
             self.panel.pack_forget()
-            self.toggle.configure(text='Type')
+            self.toggle.configure(text='Chat')
         token=self.seq
         interrupt=self.silence.set if followup and isinstance(self.voice_engine,LocalVoice) else None
         def task():
@@ -636,12 +768,14 @@ class App:
             return transcribe(audio,self.whisper)
         self.launch(task,'voice')
     def start_live(self):
+        if self.active() or not self.live:
+            return
+        self.desktop_session.clear()
+        self.goal=None
         self.end_conversation()
         self.queue_steps=[]
         self.progress=None
         self.silence.set()
-        if self.active() or not self.live:
-            return
         staged = self.live_staged if self.live_window.get() else None
         self.engine.cancel(); self.seq += 1
         token = self.seq
@@ -708,6 +842,8 @@ class App:
         else:
             self.launch(talk, 'live_turn')
     def stop(self):
+        self.desktop_session.clear()
+        self.goal=None
         self.end_conversation()
         self.queue_steps=[]
         self.progress=None
@@ -754,12 +890,24 @@ class App:
                     if tag == 'live_turn': self.status.set('Gemini Live stopped.')
                     self.busy(False); continue
                 if error:
+                    if tag=='intent' and self.goal and not self.text.get('1.0','end-1c').strip():
+                        self.text.insert('1.0',self.goal.goal)
                     self.end_conversation()
                     self.status.set(error)
+                    if self.goal and self.goal.interrupted and self.goal.correction:
+                        said=self.goal.correction
+                        mode='cancel' if re.match(r'^(?:stop|cancel|never mind|hold on)\b',said.strip(),re.I) else 'ready'
+                        if mode=='cancel':
+                            self.stop()
+                            continue
+                        self.expand()
+                        self.text.delete('1.0','end')
+                        self.text.insert('1.0',said)
+                        self.status.set('Interrupted. Edit the correction or choose Send. No new input approved.')
                 elif tag=='outline':
                     self.text.delete('1.0','end')
                     self.text.insert('1.0',result)
-                    self.status.set('Draft only. Review each step, edit and select Prepare.\n'+result)
+                    self.status.set('Draft only. Review each step, edit and select Send.\n'+result)
                 elif tag=='mark':
                     self.marker=highlight(self.root,result.frame,result.action)
                     self.status.set('Target marked for 2.5 seconds. No input sent.')
@@ -771,10 +919,25 @@ class App:
                 elif tag=='share':
                     text,frame,target=result; self.show_frame(frame); self.staged=result
                     self.status.set('Review captured image (scaled preview). Click Send reviewed screen to transmit, or Stop to discard.')
-                elif tag=='plan':
+                elif tag in ('plan','intent'):
+                    if tag=='intent':
+                        self.goal.previous=None
+                        if self.goal.needs_window:
+                            self.goal.needs_window=False
+                            self.inspect_window()
+                            continue
+                        self.desktop_session.record(self.goal.goal,result.message)
+                        if not self.goal.finished or not self.desktop_session.last or not self.desktop_session.last.target:
+                            self.desktop_session.remember(self.goal)
+                        if self.goal.launch_only: self.goal.finished=True
                     self.proposal=result
                     detail = describe_action(result.action) if result.action and not result.workflow else ''
                     self.status.set(f'Awaiting approval. {detail}' if detail else result.message)
+                    if self.goal and result.action:
+                        self.status.set('Goal · '+self.goal.goal+'\n'+result.message+'\n'+self.status.get())
+                    if tag=='plan' and self.goal and not result.action:
+                        self.desktop_session.record(self.goal.goal,result.message)
+                    if not result.action: self.goal=None
                     if len(self.queue_steps)>1:
                         self.status.set(self.status.get()+'\nSequence: '+' → '.join(self.queue_steps))
                     if self.context_request and not result.action and not result.frame and self.history.get():
@@ -802,12 +965,15 @@ class App:
                     self.status.set(f'Project and two renders saved in {result.folder}')
                 elif tag == 'workflow':
                     self.show_workflow(result)
-                elif tag=='action': self.status.set('Done. You can ask for another action.')
+                elif tag=='action': self.status.set('Input sent. Check the active window.')
                 elif tag=='voice':
                     if self.fragment:
                         result=self.fragment+' '+result
                         self.fragment=''
-                    mode,result=session.repair(result)
+                    if is_local_vision(self.provider) and not self.tools_mode.get():
+                        mode='cancel' if re.match(r'^(?:stop|cancel|never mind|hold on)\b',result.strip(),re.I) else 'ready'
+                    else:
+                        mode,result=session.repair(result)
                     if mode=='cancel':
                         self.stop()
                         continue
@@ -828,9 +994,9 @@ class App:
                     self.prepare(spoken=True)
                     continue
                 self.busy(False)
-                if not error and self.from_voice and self.read_aloud.get() and tag in ('plan','action'):
+                if not error and self.from_voice and self.read_aloud.get() and tag in ('intent','plan','action'):
                     self.read_reply()
-                if not error and self.conversing and tag=='plan' and not result.action and not result.frame:
+                if not error and self.conversing and tag in ('plan','intent') and not result.action and (not result.frame or self.desktop_session.last and self.desktop_session.last.read_only):
                     self.resume_job=self.root.after(180,self.continue_voice)
                 elif tag!='voice':
                     self.end_conversation()

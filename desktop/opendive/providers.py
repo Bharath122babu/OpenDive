@@ -149,7 +149,10 @@ class Provider:
                 parts=[{'type':'text','text':text}]
                 if img: parts.append({'type':'image_url','image_url':{'url':'data:'+frame.mime+';base64,'+img}})
                 payload={'model':c.model,'messages':[{'role':'system','content':system},{'role':'user','content':parts if img else text}],c.token_field:c.max_output,'stream':False}
-                if c.chat_json_mode:
+                if json_schema and url=='http://127.0.0.1:18765/v1/chat/completions':
+                    payload['response_format']={'type':'json_object','schema':json_schema}
+                    payload['temperature']=0
+                elif c.chat_json_mode:
                     payload['response_format'] = {'type':'json_object'}
             elif c.protocol=='responses':
                 if key: headers['Authorization']='Bearer '+key

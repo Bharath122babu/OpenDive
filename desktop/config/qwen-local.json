@@ -7,5 +7,10 @@
   "chat_json_mode": true,
   "read_timeout_seconds": 60,
   "capture_max_edge": 768,
+  "max_calls": 48,
+  "max_input_chars": 8000,
+  "max_session_image_bytes": 12000000,
+  "max_session_request_bytes": 18000000,
+  "max_session_output_tokens": 12288,
   "max_output": 256
 }
