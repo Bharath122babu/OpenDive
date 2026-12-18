@@ -1,0 +1,38 @@
+sequenceDiagram
+    autonumber
+    actor U as You
+    participant B as OpenDive
+    participant M as Local Qwen
+    participant W as Windows
+    rect rgb(219, 234, 254)
+    U->>B: Show me Guest mode
+    B->>M: Interpret the request
+    M-->>B: Locate only
+    B->>U: Ask to inspect the picker
+    U-->>B: Allow inspection
+    B->>W: Read visible controls
+    W-->>B: Labels and bounds
+    B->>M: Match the requested control
+    M-->>B: Guest mode
+    end
+    rect rgb(209, 250, 229)
+    B->>U: Review pointer move
+    U-->>B: Approve
+    B->>W: Recheck and move
+    Note over U,W: The profile is still unopened
+    end
+    rect rgb(237, 233, 254)
+    U->>B: Click that
+    B->>M: Resolve the follow-up
+    M-->>B: Use the previous named target
+    B->>U: Request fresh inspection
+    U-->>B: Allow
+    B->>W: Locate the label again
+    alt Unique target in the same window
+        B->>U: Review click
+        U-->>B: Approve
+        B->>W: Recheck before sending one click
+    else Target missing or ambiguous
+        B-->>U: Pause without clicking
+    end
+    end

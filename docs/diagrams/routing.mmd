@@ -1,0 +1,28 @@
+flowchart TD
+    V([Talk]) --> W[Whisper]
+    T([Chat]) --> Q
+    W --> Q{Qwen interprets the goal}
+    Q -->|Conversation| A[Answer or clarify]
+    Q -->|Open an app| L[Propose installed app]
+    Q -->|Use this window| C{Allow inspection?}
+    L -->|Approved| O[Launch on Windows]
+    O -->|More work requested and authorized| F
+    C -->|Yes| F[Observe window and controls]
+    C -->|No| S([Stop])
+    F -->|Question| A
+    F -->|Action| P[Propose one input]
+    P -->|Review| R{Approved and current?}
+    R -->|No| S
+    R -->|Yes| E[Send input]
+    E -->|More steps| F
+    E -->|Final pointer move| D([Report movement])
+    classDef mint fill:#d1fae5,stroke:#059669,color:#064e3b
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef violet fill:#ede9fe,stroke:#7c3aed,color:#3b0764
+    classDef gold fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef coral fill:#ffe4e6,stroke:#e11d48,color:#881337
+    class V,T,A,D mint
+    class W,F,O,E blue
+    class Q,L,P violet
+    class C,R gold
+    class S coral

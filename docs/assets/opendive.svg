@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 320" width="1120" height="320" role="img" aria-labelledby="title desc">
+<title id="title">OpenDive</title>
+<desc id="desc">A wave of voice signals crosses a sonar display and leads to a desktop pointer.</desc>
+<defs>
+ <linearGradient id="sea" x2="1" y2=".35"><stop stop-color="#07142c"/><stop offset=".65" stop-color="#10274a"/><stop offset="1" stop-color="#291858"/></linearGradient>
+ <linearGradient id="tide"><stop stop-color="#42f5ce"/><stop offset=".58" stop-color="#6dbfff"/><stop offset="1" stop-color="#bf96ff"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bacfff" opacity=".17"/></pattern>
+ <style>
+ text{font-family:Segoe UI,Arial,sans-serif}
+ .flow{stroke-dasharray:4 12;animation:flow 6s linear infinite}
+ .sound{transform-box:fill-box;transform-origin:center;animation:sound 1.45s ease-in-out infinite alternate}
+ .ring{animation:ring 4s ease-out infinite;transform-origin:889px 153px}
+ @keyframes flow{to{stroke-dashoffset:-160}}
+ @keyframes sound{to{transform:scaleY(.36)}}
+ @keyframes ring{from{transform:scale(.55);opacity:.85}to{transform:scale(1.25);opacity:0}}
+ @media (prefers-reduced-motion:reduce){.flow,.sound,.ring{animation:none}}
+ </style>
+</defs>
+<rect width="1120" height="320" rx="24" fill="url(#sea)"/>
+<rect width="1120" height="320" rx="24" fill="url(#dots)"/>
+<g fill="none" stroke="url(#tide)">
+ <path opacity="0.10" d="M0 273 C300 232 420 430 668 201 S932 284 1120 78"/>
+ <path opacity="0.11" d="M0 276 C300 238 420 425 668 205 S932 278 1120 87"/>
+ <path opacity="0.12" d="M0 279 C300 244 420 420 668 209 S932 272 1120 96"/>
+ <path opacity="0.14" d="M0 282 C300 250 420 415 668 213 S932 266 1120 105"/>
+ <path opacity="0.15" d="M0 285 C300 256 420 410 668 217 S932 260 1120 114"/>
+ <path opacity="0.16" d="M0 288 C300 262 420 405 668 221 S932 254 1120 123"/>
+ <path opacity="0.17" d="M0 291 C300 268 420 400 668 225 S932 248 1120 132"/>
+ <path opacity="0.18" d="M0 294 C300 274 420 395 668 229 S932 242 1120 141"/>
+ <path opacity="0.20" d="M0 297 C300 280 420 390 668 233 S932 236 1120 150"/>
+ <path opacity="0.21" d="M0 300 C300 286 420 385 668 237 S932 230 1120 159"/>
+ <path opacity="0.22" d="M0 303 C300 292 420 380 668 241 S932 224 1120 168"/>
+ <path opacity="0.23" d="M0 306 C300 298 420 375 668 245 S932 218 1120 177"/>
+ <path opacity="0.24" d="M0 309 C300 304 420 370 668 249 S932 212 1120 186"/>
+ <path opacity="0.26" d="M0 312 C300 310 420 365 668 253 S932 206 1120 195"/>
+ <path opacity="0.27" d="M0 315 C300 316 420 360 668 257 S932 200 1120 204"/>
+ <path opacity="0.28" d="M0 318 C300 322 420 355 668 261 S932 194 1120 213"/>
+ <path opacity="0.29" d="M0 321 C300 328 420 350 668 265 S932 188 1120 222"/>
+ <path opacity="0.30" d="M0 324 C300 334 420 345 668 269 S932 182 1120 231"/>
+ <path opacity="0.32" d="M0 327 C300 340 420 340 668 273 S932 176 1120 240"/>
+ <path opacity="0.33" d="M0 330 C300 346 420 335 668 277 S932 170 1120 249"/>
+ <path class="flow" stroke-width="2" d="M0 273 C300 232 420 430 668 201 S932 284 1120 78"/>
+ <g opacity=".48"><circle cx="889" cy="153" r="65"/><circle cx="889" cy="153" r="111"/><circle cx="889" cy="153" r="154" stroke-dasharray="2 6"/></g>
+ <circle class="ring" cx="889" cy="153" r="135" stroke-width="2"/>
+</g>
+<rect x="653" y="113" width="249" height="80" rx="40" fill="#08162f" stroke="url(#tide)" stroke-width="2"/>
+<g stroke-linecap="round" stroke-width="6">
+ <path class="sound" style="animation-delay:-0.00s" stroke="#61f1ce" d="M684 147v12"/>
+ <path class="sound" style="animation-delay:-0.23s" stroke="#61f1ce" d="M696 141v24"/>
+ <path class="sound" style="animation-delay:-0.46s" stroke="#61f1ce" d="M708 131v44"/>
+ <path class="sound" style="animation-delay:-0.69s" stroke="#61f1ce" d="M720 143v20"/>
+ <path class="sound" style="animation-delay:-0.92s" stroke="#69dce8" d="M732 136v34"/>
+ <path class="sound" style="animation-delay:-1.15s" stroke="#69dce8" d="M744 125v56"/>
+ <path class="sound" style="animation-delay:-1.38s" stroke="#69dce8" d="M756 138v30"/>
+ <path class="sound" style="animation-delay:-1.61s" stroke="#69dce8" d="M768 146v14"/>
+ <path class="sound" style="animation-delay:-1.84s" stroke="#8ebaff" d="M780 140v26"/>
+ <path class="sound" style="animation-delay:-2.07s" stroke="#8ebaff" d="M792 130v46"/>
+ <path class="sound" style="animation-delay:-2.30s" stroke="#8ebaff" d="M804 143v20"/>
+ <path class="sound" style="animation-delay:-2.53s" stroke="#8ebaff" d="M816 148v10"/>
+ <path class="sound" style="animation-delay:-2.76s" stroke="#c49aff" d="M828 140v26"/>
+ <path class="sound" style="animation-delay:-2.99s" stroke="#c49aff" d="M840 135v36"/>
+ <path class="sound" style="animation-delay:-3.22s" stroke="#c49aff" d="M852 146v14"/>
+</g>
+<path d="M883 147l73 32-33 10 18 33-15 8-18-34-20 26z" fill="#f8fbff" stroke="#0b1532" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#72efd5"><circle cx="65" cy="65" r="5"/><circle cx="1000" cy="153" r="4"/><circle cx="889" cy="42" r="4"/></g>
+<text x="83" y="71" fill="#8ffbe3" font-size="17" font-weight="600" letter-spacing="4">WINDOWS  /  LOCAL AI</text>
+<text x="54" y="172" fill="#fff" font-size="100" font-weight="700" letter-spacing="-5">Open<tspan fill="url(#tide)">Dive</tspan></text>
+<text x="62" y="222" fill="#d7e4ff" font-size="25">Talk through a task. Review each move.</text>
+</svg>

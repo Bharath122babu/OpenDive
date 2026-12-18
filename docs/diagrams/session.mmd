@@ -1,0 +1,47 @@
+classDiagram
+    direction TB
+    class DesktopSession {
+        turns
+        last
+        until
+        begin()
+        clear()
+    }
+    class DesktopGoal {
+        goal
+        target
+        history
+        deadline
+        advance()
+        verify()
+    }
+    class Engine {
+        generation
+        pending
+        plan()
+        approve()
+        cancel()
+    }
+    class Proposal {
+        generation
+        created
+        target
+        message
+    }
+    class Frame {
+        digest
+        size
+        origin
+    }
+    class Action {
+        kind
+        x
+        y
+        key
+        text
+    }
+    DesktopSession "1" --> "0..1" DesktopGoal : remembers
+    DesktopGoal --> Engine : requests planning
+    Engine --> "0..1" Proposal : holds pending
+    Proposal --> "0..1" Frame : reviewed window
+    Proposal --> "0..1" Action : proposed input
